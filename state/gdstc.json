@@ -2,7 +2,7 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-11-29T00:34:20.888211+00:00",
+  "last_success": "2026-11-29T08:29:45.970709+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
@@ -461,5 +461,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "a4f9994d288de65aba92f26b56979faa8697ef6f9f5887af16f8b500977c1299"
+  "feed_sha256": "5414c497ef2d1f59a5146e9d5689525036a0808963c549e4268874aa33cfee18"
 }
