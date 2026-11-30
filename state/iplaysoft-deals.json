@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-11-30T00:36:44.933989+00:00",
+  "last_success": "2026-11-30T09:39:48.312258+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -3107,6 +3107,38 @@
       "kind": "link",
       "price": "239.00",
       "currency": "CNY"
+    },
+    "8fa0328a7fac305cc234d5c1742e7160f6c62c8ceeb9de17a6394cb2333bafaf": {
+      "product_url": "https://deals.iplaysoft.com/vip/115",
+      "product": "115 网盘",
+      "option_id": "offer-138-dNKcpL",
+      "title": "115 网盘 1 年 VIP 会员",
+      "period": "/年",
+      "channel": "京东旗舰店",
+      "store": "115 网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "none",
+      "kind": "link",
+      "price": "150.00",
+      "currency": "CNY"
+    },
+    "9ac2d550ffe3454c6e401cb511fe88b6e2325fb990f018d5c3bd153f41e6a90e": {
+      "product_url": "https://deals.iplaysoft.com/vip/115",
+      "product": "115 网盘",
+      "option_id": "offer-139-DsqdIR",
+      "title": "115 网盘 1 年 VIP 会员 + 6TB空间",
+      "period": "/年",
+      "channel": "京东旗舰店",
+      "store": "115 网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "none",
+      "kind": "link",
+      "price": "200.00",
+      "currency": "CNY"
     }
   },
   "events": [
@@ -4180,7 +4212,21 @@
       "title": "[降价] Apple 苹果 iCloud+ 订阅 2TB 空间年卡｜¥816.00 → ¥693.60/年",
       "link": "https://deals.iplaysoft.com/vip/icloud",
       "summary": "同一方案上次成功观测报价 ¥816.00/年，本次 ¥693.60/年。iCloud+；Apple 苹果 iCloud+ 订阅 2TB 空间年卡；¥693.60/年；京东旗舰店；Apple产品京东自营旗舰店；店铺类型由编辑标记，不代表本站认证；支持家庭共享"
+    },
+    {
+      "kind": "new",
+      "at": "2026-11-30T09:39:48.312258+00:00",
+      "title": "[新增优惠] 115 网盘 1 年 VIP 会员｜¥150.00/年",
+      "link": "https://deals.iplaysoft.com/vip/115",
+      "summary": "115 网盘；115 网盘 1 年 VIP 会员；¥150.00/年；京东旗舰店；115 网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-11-30T09:39:48.312258+00:00",
+      "title": "[新增优惠] 115 网盘 1 年 VIP 会员 + 6TB空间｜¥200.00/年",
+      "link": "https://deals.iplaysoft.com/vip/115",
+      "summary": "115 网盘；115 网盘 1 年 VIP 会员 + 6TB空间；¥200.00/年；京东旗舰店；115 网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "94eba36c05b04629db4ccf4ee1a856ff01b6cd6fe39f6e11114c702eba7cc595"
+  "feed_sha256": "955f67885c57b1aca6e152b7da0d9c2c893b3e437c1695444ff8d3d3243cff31"
 }
