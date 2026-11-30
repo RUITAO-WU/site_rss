@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-11-30T09:39:48.312258+00:00",
+  "last_success": "2026-11-30T20:46:25.713991+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -591,7 +591,7 @@
       "note": "适用于手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "258.00",
       "currency": "CNY"
     },
     "e82bc80af18ec1366c3de007ffb81b4085bcc1dc4bdf1721df4522f7980ec2a2": {
@@ -1360,7 +1360,7 @@
       "note": "适用于电视、手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "308.00",
+      "price": "348.00",
       "currency": "CNY"
     },
     "d5476614067f3912c99198dce5e0ba610b265a37469caa0169a35e351a30e6d5": {
@@ -3139,6 +3139,43 @@
       "kind": "link",
       "price": "200.00",
       "currency": "CNY"
+    },
+    "7fe6d08ef34f56399a55495069770ed1cf01e18c5a2ee3f71f33f2863f57f7a5": {
+      "product_url": "https://deals.iplaysoft.com/vip/youku",
+      "product": "优酷视频",
+      "option_id": "offer-24-pDogLK",
+      "title": "优酷 VIP 会员年卡",
+      "period": "/年",
+      "channel": "淘宝旗舰店",
+      "store": "优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "none",
+      "kind": "tkl",
+      "price": "118.00",
+      "currency": "CNY"
+    },
+    "ce223caf82a56b7fd2b8af378eca69188430c6aad669b5c4b039e962346d2cd1": {
+      "product_url": "https://deals.iplaysoft.com/vip/youku",
+      "product": "优酷视频",
+      "option_id": "offer-25-1WVHJp",
+      "title": "优酷 SVIP 会员年卡 / 酷喵 支持电视端",
+      "period": "/年",
+      "channel": "淘宝旗舰店",
+      "store": "优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [
+        [
+          "会员等级",
+          "SVIP 超级会员"
+        ]
+      ],
+      "badge": "支持电视端",
+      "note": "",
+      "device": "none",
+      "kind": "tkl",
+      "price": "248.00",
+      "currency": "CNY"
     }
   },
   "events": [
@@ -4226,7 +4263,21 @@
       "title": "[新增优惠] 115 网盘 1 年 VIP 会员 + 6TB空间｜¥200.00/年",
       "link": "https://deals.iplaysoft.com/vip/115",
       "summary": "115 网盘；115 网盘 1 年 VIP 会员 + 6TB空间；¥200.00/年；京东旗舰店；115 网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-11-30T20:46:25.713991+00:00",
+      "title": "[新增优惠] 优酷 VIP 会员年卡｜¥118.00/年",
+      "link": "https://deals.iplaysoft.com/vip/youku",
+      "summary": "优酷视频；优酷 VIP 会员年卡；¥118.00/年；淘宝旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-11-30T20:46:25.713991+00:00",
+      "title": "[新增优惠] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥248.00/年",
+      "link": "https://deals.iplaysoft.com/vip/youku",
+      "summary": "优酷视频；优酷 SVIP 会员年卡 / 酷喵 支持电视端；¥248.00/年；淘宝旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电视端"
     }
   ],
-  "feed_sha256": "955f67885c57b1aca6e152b7da0d9c2c893b3e437c1695444ff8d3d3243cff31"
+  "feed_sha256": "e780553b8cb61f47a52c58be3a1a3dd9cde9ceaee8377c9d8eeeccb1f33aacaa"
 }
