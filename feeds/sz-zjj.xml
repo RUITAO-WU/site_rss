@@ -2,13 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-zjj.xml</id>
   <title>深圳住建局·通知公告</title>
-  <updated>2026-11-30T00:38:26.352593+00:00</updated>
+  <updated>2026-12-01T00:36:35.289159+00:00</updated>
   <author>
     <name>sz-zjj</name>
   </author>
   <link href="https://zjj.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-zjj.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13089847.html</id>
+    <title>深圳市住房和建设局关于《深圳市多元化安置管理系统（一期）》的采购公告</title>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <link href="https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13089847.html"/>
+    <summary>根据有关规定，现以公开征集方式开展《深圳市多元化安置管理系统（一期）》的采购工作。一、项目名称：深圳市多元化安置管理系统（一期）；二、采购预算：人民币66.64万元；三、项目内容、投标人资格、评标方法等详见采购文件，供应商可联系采购代理机构获取采购文件；四、投标文件递交截止时间：2026年12月11日09:00时；五、投标文件递交地点：深圳市福田区民田路171号新华保险大厦903；六、采购代理机构：深圳市中正招标有限公司；七、采购代理联系人：姚工、曾工，电话：0755-83026699。深圳市住房和建设局2026年11月30日</summary>
+    <published>2026-11-30T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13085100.html</id>
     <title>深圳市住房保障署关于面向高层次人才配租保障性租赁住房有关事项的通告</title>
@@ -159,14 +167,6 @@
     <updated>2026-11-23T00:00:00+00:00</updated>
     <link href="https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13074922.html"/>
     <summary>各有关单位：为规范我市住房租赁企业报送开业信息，加强住房租赁企业监管，我局印发了《深圳市住房和建设局关于开展住房租赁企业报送开业信息工作的通知（试行）》，自2025年11月25日起试行，有效期将于2026年11月25日届满。现决定对该文件进行续期，有效期延续至2028年11月25日。特此通知。附件：深圳市住房和建设局关于开展住房租赁企业报送开业信息工作的通知（试行）深圳市住房和建设局2026年11月23日</summary>
-    <published>2026-11-23T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13074806.html</id>
-    <title>深圳市住房和建设局关于《2026年深圳市社会主体出租的保障性租赁住房项目多渠道筹集认定及监管技术服务》的采购公告</title>
-    <updated>2026-11-23T00:00:00+00:00</updated>
-    <link href="https://zjj.sz.gov.cn/xxgk/tzgg/content/post_13074806.html"/>
-    <summary>根据有关规定，现以公开征集方式开展《2026年深圳市社会主体出租的保障性租赁住房项目多渠道筹集认定及监管技术服务》的采购工作。一、项目名称：2026年深圳市社会主体出租的保障性租赁住房项目多渠道筹集认定及监管技术服务；二、采购预算：人民币90万元；三、项目内容、投标人资格、评标方法等详见采购文件，供应商可联系招标代理机构获取采购文件；四、投标文件递交截止时间：2026年12月4日13:30时；五、投标文件递交方式：网上递交；六、采购代理机构：深圳交易集团有限公司政府采购业务分公司；七、采购代理联系人：封工 ，电话：0755-86580006。深圳市住房和建设局2026年11月23日</summary>
     <published>2026-11-23T00:00:00+00:00</published>
   </entry>
 </feed>
