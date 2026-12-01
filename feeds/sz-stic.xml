@@ -2,13 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-01T00:36:41.528578+00:00</updated>
+  <updated>2026-12-01T17:15:01.236813+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:9ff6413bb6fc0dd1d84756e389467db112ceddc082ea1f890ffdcbe2e6956696</id>
+    <title>深圳市科技创新局关于发布软件大厦2026年第8批创新型产业用房租赁的公告</title>
+    <updated>2026-12-01T17:14:48.458940+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13090105.html"/>
+    <published>2026-12-01T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:b972e72920b61601e701a84e97ac09c1eb355ae8a7f8da99a4fba0179b46ecba</id>
+    <title>深圳市科技创新局关于发布软件大厦2026年第7批创新型产业用房扩租的公告</title>
+    <updated>2026-12-01T17:14:48.458940+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13090094.html"/>
+    <published>2026-12-01T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:697300010572149e418bc7358cdebdbb550bf4eaf80b39d3e4005ca3b0daad37</id>
+    <title>深圳市科技创新局关于转发国家重点研发计划“关键基础件及制造工艺”重点专项等5个项目申报指南的通知</title>
+    <updated>2026-12-01T17:14:48.458940+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13090061.html"/>
+    <published>2026-12-01T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:d4fc04bb5cdfe3711d73a313bd789152ed66fdf4633d84c7a05fc0cce777125a</id>
     <title>深圳市科技创新局关于提交2025年度鲲鹏青年创业项目申请材料和资金拨款材料的通知</title>

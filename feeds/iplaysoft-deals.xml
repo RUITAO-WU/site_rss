@@ -2,13 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-01T00:34:47.479034+00:00</updated>
+  <updated>2026-12-01T17:12:43.550430+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:157</id>
+    <title>[降价] 酷狗音乐豪华 VIP 会员年卡｜¥133.00 → ¥128.00/年</title>
+    <updated>2026-12-01T17:12:43.548309+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/kugou"/>
+    <summary>同一方案上次成功观测报价 ¥133.00/年，本次 ¥128.00/年。酷狗音乐；酷狗音乐豪华 VIP 会员年卡；¥128.00/年；淘宝旗舰店；酷狗音乐会员旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-01T17:12:43.548309+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:156</id>
     <title>[新增优惠] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥248.00/年</title>
