@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-02T05:21:43.868001+00:00",
+  "last_success": "2026-12-02T22:34:59.561358+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -952,7 +952,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "598.00",
+      "price": "588.00",
       "currency": "CNY"
     },
     "7fed33c9ce6f3bab848cc6521e8492bc80fea40f2589e1f6cfd7b8dc03b1f69d": {
@@ -968,7 +968,7 @@
       "note": "畅享专属课程计划 、运动健身 VIP 年卡",
       "device": "none",
       "kind": "link",
-      "price": "248.00",
+      "price": "148.00",
       "currency": "CNY"
     },
     "25d8ce5713afabf884774d924221f7f260fc9c4e51ad50727ec43efb88b6e515": {
@@ -1636,7 +1636,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "252.00",
+      "price": "214.20",
       "currency": "CNY"
     },
     "c780ba2cfb1d92258c751358ce7975d0625d31df6991c649d4796c6335c6983c": {
@@ -1652,7 +1652,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "816.00",
+      "price": "693.60",
       "currency": "CNY"
     },
     "e9b76343c0851af171ac88e33d718d622973b0b34c0d72599b3e35e19c8aae2e": {
@@ -2732,7 +2732,7 @@
       "note": "百度云盘官方直充",
       "device": "none",
       "kind": "link",
-      "price": "218.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "272e156b3924386daf78b386142de59e8cd1cacf78ebc9f80732fccd2f2edcb5": {
@@ -4312,7 +4312,42 @@
       "title": "[降价] 剪映 SVIP 会员年卡 (支持电脑/移动端)｜¥499.00 → ¥399.00/年",
       "link": "https://deals.iplaysoft.com/vip/jianying",
       "summary": "同一方案上次成功观测报价 ¥499.00/年，本次 ¥399.00/年。剪映；剪映 SVIP 会员年卡 (支持电脑/移动端)；¥399.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电脑端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-02T22:34:59.561358+00:00",
+      "title": "[降价] Keep 会员 VIP 年卡 + 2月卡｜¥248.00 → ¥148.00/年",
+      "link": "https://deals.iplaysoft.com/vip/keep",
+      "summary": "同一方案上次成功观测报价 ¥248.00/年，本次 ¥148.00/年。Keep；Keep 会员 VIP 年卡 + 2月卡；¥148.00/年；京东旗舰店；Keep会员旗舰店；店铺类型由编辑标记，不代表本站认证；多送60天；畅享专属课程计划 、运动健身 VIP 年卡"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-02T22:34:59.561358+00:00",
+      "title": "[降价] Apple 苹果 iCloud+ 订阅 200GB 空间年卡｜¥252.00 → ¥214.20/年",
+      "link": "https://deals.iplaysoft.com/vip/icloud",
+      "summary": "同一方案上次成功观测报价 ¥252.00/年，本次 ¥214.20/年。iCloud+；Apple 苹果 iCloud+ 订阅 200GB 空间年卡；¥214.20/年；京东旗舰店；Apple产品京东自营旗舰店；店铺类型由编辑标记，不代表本站认证；支持家庭共享"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-02T22:34:59.561358+00:00",
+      "title": "[降价] Apple 苹果 iCloud+ 订阅 2TB 空间年卡｜¥816.00 → ¥693.60/年",
+      "link": "https://deals.iplaysoft.com/vip/icloud",
+      "summary": "同一方案上次成功观测报价 ¥816.00/年，本次 ¥693.60/年。iCloud+；Apple 苹果 iCloud+ 订阅 2TB 空间年卡；¥693.60/年；京东旗舰店；Apple产品京东自营旗舰店；店铺类型由编辑标记，不代表本站认证；支持家庭共享"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-02T22:34:59.561358+00:00",
+      "title": "[降价] 百度网盘超级会员 SVIP 年卡｜¥218.00 → ¥198.00/年",
+      "link": "https://deals.iplaysoft.com/vip/baiduwangpan",
+      "summary": "同一方案上次成功观测报价 ¥218.00/年，本次 ¥198.00/年。百度网盘；百度网盘超级会员 SVIP 年卡；¥198.00/年；京东旗舰店；百度网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：超级会员 SVIP；百度云盘官方直充"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-02T22:34:59.561358+00:00",
+      "title": "[降价] 百度网盘超级会员 SVIP 3 年卡 + 哔哩哔哩年卡｜¥598.00 → ¥588.00/3年",
+      "link": "https://deals.iplaysoft.com/bundle/baiduwangpan-bilibili",
+      "summary": "同一方案上次成功观测报价 ¥598.00/3年，本次 ¥588.00/3年。百度网盘 × 哔哩哔哩；百度网盘超级会员 SVIP 3 年卡 + 哔哩哔哩年卡；¥588.00/3年；京东旗舰店；百度网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "55d00125bbfbf524239f5a29c75a832ec3b67dcfc7d379cc7455157adce38b5d"
+  "feed_sha256": "d401603b71e5c911261d80a3f6ec6bf60724bcc7ec011319e67fb33bcbfa222c"
 }
