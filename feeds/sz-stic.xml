@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-01T17:15:01.236813+00:00</updated>
+  <updated>2026-12-02T05:24:05.707589+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:d1872521505f13322b655175c063f35241ca64ab584343c4f3e2cda60a8c93c9</id>
+    <title>深圳市科技创新局关于转发2027年度广东省重点领域研发计划“岭南中医药现代化”专项项目申报指南的通知</title>
+    <updated>2026-12-02T05:23:52.235541+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13092244.html"/>
+    <published>2026-12-02T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:a53c0cb2af0d7e2889ba5be497f32072d000f7484a0b59533c3b7b82a7920ca4</id>
+    <title>深圳市科技创新局关于转发国家重点研发计划“先进生物治疗技术”重点专项等3个项目申报指南的通知</title>
+    <updated>2026-12-02T05:23:52.235541+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13092227.html"/>
+    <published>2026-12-02T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:9ff6413bb6fc0dd1d84756e389467db112ceddc082ea1f890ffdcbe2e6956696</id>
     <title>深圳市科技创新局关于发布软件大厦2026年第8批创新型产业用房租赁的公告</title>

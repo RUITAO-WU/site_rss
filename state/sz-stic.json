@@ -2,12 +2,14 @@
   "version": 1,
   "source": "sz-stic",
   "homepage": "https://stic.sz.gov.cn/xxgk/tzgg/index.html",
-  "last_success": "2026-12-01T17:14:48.458940+00:00",
+  "last_success": "2026-12-02T05:23:52.235541+00:00",
   "anchor_ids": [
     "post:12671800",
     "post:11958788",
     "post:12158603",
     "post:10569722",
+    "post:13092244",
+    "post:13092227",
     "post:13090105",
     "post:13090094",
     "post:13090061",
@@ -21,11 +23,23 @@
     "post:13080595",
     "post:13080566",
     "post:13080522",
-    "post:13079532",
-    "post:13075346",
-    "post:13072278"
+    "post:13079532"
   ],
   "entries": [
+    {
+      "key": "post:13092244",
+      "title": "深圳市科技创新局关于转发2027年度广东省重点领域研发计划“岭南中医药现代化”专项项目申报指南的通知",
+      "link": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_13092244.html",
+      "published": "2026-12-02T00:00:00+08:00",
+      "first_seen": "2026-12-02T05:23:52.235541+00:00"
+    },
+    {
+      "key": "post:13092227",
+      "title": "深圳市科技创新局关于转发国家重点研发计划“先进生物治疗技术”重点专项等3个项目申报指南的通知",
+      "link": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_13092227.html",
+      "published": "2026-12-02T00:00:00+08:00",
+      "first_seen": "2026-12-02T05:23:52.235541+00:00"
+    },
     {
       "key": "post:13090105",
       "title": "深圳市科技创新局关于发布软件大厦2026年第8批创新型产业用房租赁的公告",
@@ -468,5 +482,5 @@
       "first_seen": "2026-10-20T02:56:31.457212+00:00"
     }
   ],
-  "feed_sha256": "b64fc93e2e0e96db683c5d0917669eddb61d9fba5e850a3e44e647672021ee39"
+  "feed_sha256": "e28e5c951ed398b687e86b64db34f0a781549e2cc261e730006dbffe47425949"
 }

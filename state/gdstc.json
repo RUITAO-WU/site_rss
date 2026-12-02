@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-01T17:11:06.464657+00:00",
+  "last_success": "2026-12-02T05:19:49.055403+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:4988422",
     "post:4987098",
     "post:4986746",
     "post:4986555",
@@ -22,10 +23,16 @@
     "post:4984026",
     "post:4983000",
     "post:4982877",
-    "post:4981360",
-    "post:4981090"
+    "post:4981360"
   ],
   "entries": [
+    {
+      "key": "post:4988422",
+      "title": "关于公布省教育科技人才一体改革第一批实践场景建设试点名单的通知",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4988422.html",
+      "published": "2026-12-02T00:00:00+08:00",
+      "first_seen": "2026-12-02T05:19:49.055403+00:00"
+    },
     {
       "key": "post:4987098",
       "title": "广东省科学技术厅关于开展“十五五”期间享受支持科普事业发展进口税收优惠政策享惠主体名单（第一批）资格核定工作的通知",
@@ -482,5 +489,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "bbaf7419cf987e0a2939b890ed2343a1b13bf2b564e03264e7a0941f1f5605e4"
+  "feed_sha256": "cd123d578a39479af383b18ddba35d23c8bf1d6969fbdd36400a447aeee2f9f6"
 }

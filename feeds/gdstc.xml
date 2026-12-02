@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-01T17:11:12.637749+00:00</updated>
+  <updated>2026-12-02T05:20:04.331537+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:779eaf95ff9ba1006bf52edd1044cbdf5e1f259150f0ec6f35f1e1b1c9137c4f</id>
+    <title>关于公布省教育科技人才一体改革第一批实践场景建设试点名单的通知</title>
+    <updated>2026-12-02T05:19:49.055403+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4988422.html"/>
+    <published>2026-12-02T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:92b99c2de003268d88816f6b272a3499a4b29c5f37bbe393c986486653e2a0aa</id>
     <title>广东省科学技术厅关于开展“十五五”期间享受支持科普事业发展进口税收优惠政策享惠主体名单（第一批）资格核定工作的通知</title>
