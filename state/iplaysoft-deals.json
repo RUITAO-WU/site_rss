@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-02T22:34:59.561358+00:00",
+  "last_success": "2026-12-03T09:46:24.755509+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -968,7 +968,7 @@
       "note": "畅享专属课程计划 、运动健身 VIP 年卡",
       "device": "none",
       "kind": "link",
-      "price": "148.00",
+      "price": "138.00",
       "currency": "CNY"
     },
     "25d8ce5713afabf884774d924221f7f260fc9c4e51ad50727ec43efb88b6e515": {
@@ -1291,7 +1291,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "268.00",
+      "price": "249.00",
       "currency": "CNY"
     },
     "91b51f2186fe34a4315cd505750eca578c05d1259a57050f2ed2e87c250b4e35": {
@@ -4347,7 +4347,21 @@
       "title": "[降价] 百度网盘超级会员 SVIP 3 年卡 + 哔哩哔哩年卡｜¥598.00 → ¥588.00/3年",
       "link": "https://deals.iplaysoft.com/bundle/baiduwangpan-bilibili",
       "summary": "同一方案上次成功观测报价 ¥598.00/3年，本次 ¥588.00/3年。百度网盘 × 哔哩哔哩；百度网盘超级会员 SVIP 3 年卡 + 哔哩哔哩年卡；¥588.00/3年；京东旗舰店；百度网盘官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-03T09:46:24.755509+00:00",
+      "title": "[降价] 小米电视会员年卡 + 爱奇艺年卡｜¥268.00 → ¥249.00/年",
+      "link": "https://deals.iplaysoft.com/bundle/mitv-iqiyi",
+      "summary": "同一方案上次成功观测报价 ¥268.00/年，本次 ¥249.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥249.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-03T09:46:24.755509+00:00",
+      "title": "[降价] Keep 会员 VIP 年卡 + 2月卡｜¥148.00 → ¥138.00/年",
+      "link": "https://deals.iplaysoft.com/vip/keep",
+      "summary": "同一方案上次成功观测报价 ¥148.00/年，本次 ¥138.00/年。Keep；Keep 会员 VIP 年卡 + 2月卡；¥138.00/年；京东旗舰店；Keep会员旗舰店；店铺类型由编辑标记，不代表本站认证；多送60天；畅享专属课程计划 、运动健身 VIP 年卡"
     }
   ],
-  "feed_sha256": "d401603b71e5c911261d80a3f6ec6bf60724bcc7ec011319e67fb33bcbfa222c"
+  "feed_sha256": "61c0f47e900a4a745211a4b4606eb9749343ec0cef03103dd54704e0181228d3"
 }
