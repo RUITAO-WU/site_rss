@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-04T01:56:45.160384+00:00</updated>
+  <updated>2026-12-04T16:41:37.533541+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:0fa8940b47ed9947051bb49dfd53cd78e3430b22ac2763278662690d96e79771</id>
+    <title>深圳市科技创新局关于组织开展大型科研仪器实验人员技术课程的通知</title>
+    <updated>2026-12-04T16:41:22.128074+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13098701.html"/>
+    <published>2026-12-04T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:d1872521505f13322b655175c063f35241ca64ab584343c4f3e2cda60a8c93c9</id>
     <title>深圳市科技创新局关于转发2027年度广东省重点领域研发计划“岭南中医药现代化”专项项目申报指南的通知</title>

@@ -2,12 +2,13 @@
   "version": 1,
   "source": "sz-stic",
   "homepage": "https://stic.sz.gov.cn/xxgk/tzgg/index.html",
-  "last_success": "2026-12-04T01:56:38.420919+00:00",
+  "last_success": "2026-12-04T16:41:22.128074+00:00",
   "anchor_ids": [
     "post:12671800",
     "post:11958788",
     "post:12158603",
     "post:10569722",
+    "post:13098701",
     "post:13092244",
     "post:13092227",
     "post:13090105",
@@ -22,10 +23,16 @@
     "post:13081383",
     "post:13080595",
     "post:13080566",
-    "post:13080522",
-    "post:13079532"
+    "post:13080522"
   ],
   "entries": [
+    {
+      "key": "post:13098701",
+      "title": "深圳市科技创新局关于组织开展大型科研仪器实验人员技术课程的通知",
+      "link": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_13098701.html",
+      "published": "2026-12-04T00:00:00+08:00",
+      "first_seen": "2026-12-04T16:41:22.128074+00:00"
+    },
     {
       "key": "post:13092244",
       "title": "深圳市科技创新局关于转发2027年度广东省重点领域研发计划“岭南中医药现代化”专项项目申报指南的通知",
@@ -482,5 +489,5 @@
       "first_seen": "2026-10-20T02:56:31.457212+00:00"
     }
   ],
-  "feed_sha256": "72903271271f4f0e4b6a7a054015344eb2dfe8ca170186223e9523c5d38df48a"
+  "feed_sha256": "40b8aeabd5525524099e1cd9c62a7626421c6896663beb79135ac84a4e8953a5"
 }

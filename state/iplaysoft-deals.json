@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-04T01:54:39.083350+00:00",
+  "last_success": "2026-12-04T16:39:02.050310+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -745,7 +745,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "79.00",
+      "price": "74.90",
       "currency": "CNY"
     },
     "80cf8dba855846c6791a2a157c14b43edd833651094555e92c07577bca8abee1": {
@@ -761,7 +761,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "169.00",
+      "price": "119.00",
       "currency": "CNY"
     },
     "fb68985ddc045a7a4896aaa1684a263bb1f56a32ba6b8b58fe89642112835910": {
@@ -1509,7 +1509,7 @@
       "note": "6TB 云网盘空间 / 云收藏 / 流畅播放",
       "device": "none",
       "kind": "tkl",
-      "price": "198.00",
+      "price": "108.00",
       "currency": "CNY"
     },
     "18d4eb935ffc90cc6ae925eeca309200a9649fd6eb8fb192ef25d8ee7da15fdf": {
@@ -1525,7 +1525,7 @@
       "note": "6TB 云网盘空间 / 云收藏 / 流畅播放",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "108.00",
       "currency": "CNY"
     },
     "0ed6757ca79632e3c8efece8707e090838594617e50bb02ae231e1fa8f828d17": {
@@ -2860,7 +2860,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "53.96",
+      "price": "59.95",
       "currency": "USD"
     },
     "01c85225c96bd1aa80338bc38fdaf094607a49aea421c9b784ef8a7acbba738a": {
@@ -2876,7 +2876,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "125.96",
+      "price": "139.95",
       "currency": "USD"
     },
     "94fc2797b2e56927367cf6c596080598a193bb9c3ec6b1bdccd68198908f67af": {
@@ -2892,7 +2892,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "224.96",
+      "price": "249.95",
       "currency": "USD"
     },
     "e14f5f469df13431015bf890f05e05f46532e0cccb5123b5e67d65928e209830": {
@@ -2908,7 +2908,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "314.96",
+      "price": "349.95",
       "currency": "USD"
     },
     "6c4fb19b767281d759a465df5630348c1aaa15829ec62ddd8e93957e7d4a2934": {
@@ -3174,7 +3174,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "248.00",
+      "price": "208.00",
       "currency": "CNY"
     }
   },
@@ -4431,7 +4431,42 @@
       "title": "[降价] 网易云音乐黑胶 SVIP 会员年卡｜¥348.00 → ¥318.00/年",
       "link": "https://deals.iplaysoft.com/vip/neteasemusic",
       "summary": "同一方案上次成功观测报价 ¥348.00/年，本次 ¥318.00/年。网易云音乐；网易云音乐黑胶 SVIP 会员年卡；¥318.00/年；京东旗舰店；网易云音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：黑胶 SVIP"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-04T16:39:02.050310+00:00",
+      "title": "[降价] UC 会员浏览器网盘超级会员年卡 SVIP｜¥198.00 → ¥108.00/年",
+      "link": "https://deals.iplaysoft.com/vip/uc",
+      "summary": "同一方案上次成功观测报价 ¥198.00/年，本次 ¥108.00/年。UC 会员浏览器网盘；UC 会员浏览器网盘超级会员年卡 SVIP；¥108.00/年；淘宝旗舰店；UC官方旗舰店；店铺类型由编辑标记，不代表本站认证；6TB 云网盘空间 / 云收藏 / 流畅播放"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-04T16:39:02.050310+00:00",
+      "title": "[降价] UC 会员浏览器网盘超级会员年卡 SVIP｜¥198.00 → ¥108.00/年",
+      "link": "https://deals.iplaysoft.com/vip/uc",
+      "summary": "同一方案上次成功观测报价 ¥198.00/年，本次 ¥108.00/年。UC 会员浏览器网盘；UC 会员浏览器网盘超级会员年卡 SVIP；¥108.00/年；京东旗舰店；UC旗舰店；店铺类型由编辑标记，不代表本站认证；6TB 云网盘空间 / 云收藏 / 流畅播放"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-04T16:39:02.050310+00:00",
+      "title": "[降价] 百度文库 VIP 会员年卡｜¥79.00 → ¥74.90/年",
+      "link": "https://deals.iplaysoft.com/vip/baiduwenku",
+      "summary": "同一方案上次成功观测报价 ¥79.00/年，本次 ¥74.90/年。百度文库；百度文库 VIP 会员年卡；¥74.90/年；京东旗舰店；百度文库官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-04T16:39:02.050310+00:00",
+      "title": "[降价] 百度文库 VIP 会员 2 年卡｜¥169.00 → ¥119.00/2年",
+      "link": "https://deals.iplaysoft.com/vip/baiduwenku",
+      "summary": "同一方案上次成功观测报价 ¥169.00/2年，本次 ¥119.00/2年。百度文库；百度文库 VIP 会员 2 年卡；¥119.00/2年；京东旗舰店；百度文库官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-04T16:39:02.050310+00:00",
+      "title": "[降价] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥248.00 → ¥208.00/年",
+      "link": "https://deals.iplaysoft.com/vip/youku",
+      "summary": "同一方案上次成功观测报价 ¥248.00/年，本次 ¥208.00/年。优酷视频；优酷 SVIP 会员年卡 / 酷喵 支持电视端；¥208.00/年；淘宝旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电视端"
     }
   ],
-  "feed_sha256": "fbe864ec2a5b78029971f8127c0e892285ed8ea32828ab120aaa6edacf4ba0b5"
+  "feed_sha256": "a49eb62dd0444c96143d4a90cea7e504382f6b52ba025a10279e665b2f427994"
 }
