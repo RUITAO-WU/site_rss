@@ -2,13 +2,93 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-03T09:46:24.759185+00:00</updated>
+  <updated>2026-12-04T01:54:39.087039+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:178</id>
+    <title>[降价] 网易云音乐黑胶 SVIP 会员年卡｜¥348.00 → ¥318.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/neteasemusic"/>
+    <summary>同一方案上次成功观测报价 ¥348.00/年，本次 ¥318.00/年。网易云音乐；网易云音乐黑胶 SVIP 会员年卡；¥318.00/年；京东旗舰店；网易云音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：黑胶 SVIP</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:177</id>
+    <title>[降价] 网易云音乐黑胶 VIP 会员年卡｜¥178.00 → ¥168.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/neteasemusic"/>
+    <summary>同一方案上次成功观测报价 ¥178.00/年，本次 ¥168.00/年。网易云音乐；网易云音乐黑胶 VIP 会员年卡；¥168.00/年；京东旗舰店；网易云音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：黑胶 VIP</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:176</id>
+    <title>[降价] iStat Menus 家庭版许可证 (5台)｜¥78.00 → ¥68.00/买断</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/istatmenus"/>
+    <summary>同一方案上次成功观测报价 ¥78.00/买断，本次 ¥68.00/买断。iStat Menus；iStat Menus 家庭版许可证 (5台)；¥68.00/买断；APSGO 软购；APSGO 软购；授权设备：5 台；永久授权：是</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:175</id>
+    <title>[降价] iStat Menus 单用户许可证 (1台)｜¥58.00 → ¥55.00/买断</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/istatmenus"/>
+    <summary>同一方案上次成功观测报价 ¥58.00/买断，本次 ¥55.00/买断。iStat Menus；iStat Menus 单用户许可证 (1台)；¥55.00/买断；APSGO 软购；APSGO 软购；授权设备：1 台；永久授权：是</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:174</id>
+    <title>[降价] 知乎盐选会员 VIP 两年卡｜¥209.00 → ¥199.00/2年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/zhihu"/>
+    <summary>同一方案上次成功观测报价 ¥209.00/2年，本次 ¥199.00/2年。知乎；知乎盐选会员 VIP 两年卡；¥199.00/2年；淘宝旗舰店；知乎盐选旗舰店；店铺类型由编辑标记，不代表本站认证；加送超级会员季卡</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:173</id>
+    <title>[降价] 知乎盐选会员 VIP 年卡｜¥131.00 → ¥108.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/zhihu"/>
+    <summary>同一方案上次成功观测报价 ¥131.00/年，本次 ¥108.00/年。知乎；知乎盐选会员 VIP 年卡；¥108.00/年；淘宝旗舰店；知乎盐选旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:172</id>
+    <title>[降价] 夸克网盘 SVIP 超级会员 2 年卡｜¥288.00 → ¥208.00/2年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/quark"/>
+    <summary>同一方案上次成功观测报价 ¥288.00/2年，本次 ¥208.00/2年。夸克网盘；夸克网盘 SVIP 超级会员 2 年卡；¥208.00/2年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠30天 + Keep双月卡</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:171</id>
+    <title>[降价] 夸克网盘 SVIP 超级会员年卡｜¥153.00 → ¥115.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/quark"/>
+    <summary>同一方案上次成功观测报价 ¥153.00/年，本次 ¥115.00/年。夸克网盘；夸克网盘 SVIP 超级会员年卡；¥115.00/年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠14天卡</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:170</id>
+    <title>[降价] 爱奇艺白金会员 VIP + 京东 PLUS 年卡｜¥388.00 → ¥268.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/bundle/iqiyi-jd"/>
+    <summary>同一方案上次成功观测报价 ¥388.00/年，本次 ¥268.00/年。爱奇艺 × 京东 PLUS；爱奇艺白金会员 VIP + 京东 PLUS 年卡；¥268.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；包含权益：白金会员；支持电视端</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:169</id>
+    <title>[降价] 爱奇艺黄金会员 VIP + 京东 PLUS 年卡｜¥258.00 → ¥168.00/年</title>
+    <updated>2026-12-04T01:54:39.083350+00:00</updated>
+    <link href="https://deals.iplaysoft.com/bundle/iqiyi-jd"/>
+    <summary>同一方案上次成功观测报价 ¥258.00/年，本次 ¥168.00/年。爱奇艺 × 京东 PLUS；爱奇艺黄金会员 VIP + 京东 PLUS 年卡；¥168.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-04T01:54:39.083350+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:168</id>
     <title>[降价] Keep 会员 VIP 年卡 + 2月卡｜¥148.00 → ¥138.00/年</title>
