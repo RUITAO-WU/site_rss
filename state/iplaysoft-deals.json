@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-05T08:55:41.346435+00:00",
+  "last_success": "2026-12-05T16:48:12.930599+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -591,7 +591,7 @@
       "note": "适用于手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "258.00",
+      "price": "138.00",
       "currency": "CNY"
     },
     "e82bc80af18ec1366c3de007ffb81b4085bcc1dc4bdf1721df4522f7980ec2a2": {
@@ -4501,7 +4501,14 @@
       "title": "[降价] 美图秀秀粉钻 SVIP 超级会员年卡｜¥208.00 → ¥188.00/年",
       "link": "https://deals.iplaysoft.com/vip/meitu",
       "summary": "同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。美图秀秀；美图秀秀粉钻 SVIP 超级会员年卡；¥188.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T16:48:12.930599+00:00",
+      "title": "[降价] 爱奇艺 VIP 会员黄金会员｜¥258.00 → ¥138.00/年",
+      "link": "https://deals.iplaysoft.com/vip/iqiyi",
+      "summary": "同一方案上次成功观测报价 ¥258.00/年，本次 ¥138.00/年。爱奇艺；爱奇艺 VIP 会员黄金会员；¥138.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；适用于手机、电脑、平板"
     }
   ],
-  "feed_sha256": "6fc1ad96ed1efaf2c8ed68cb4bf66c27f809a6172ef278a0a895e29591a3f48e"
+  "feed_sha256": "28e34098b0a1cb3c219df925319e9075b03089fe6597b0060ddafdcb884967fd"
 }

@@ -2,13 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-05T08:55:41.349327+00:00</updated>
+  <updated>2026-12-05T16:48:12.932959+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:189</id>
+    <title>[降价] 爱奇艺 VIP 会员黄金会员｜¥258.00 → ¥138.00/年</title>
+    <updated>2026-12-05T16:48:12.930599+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/iqiyi"/>
+    <summary>同一方案上次成功观测报价 ¥258.00/年，本次 ¥138.00/年。爱奇艺；爱奇艺 VIP 会员黄金会员；¥138.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；适用于手机、电脑、平板</summary>
+    <published>2026-12-05T16:48:12.930599+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:188</id>
     <title>[降价] 美图秀秀粉钻 SVIP 超级会员年卡｜¥208.00 → ¥188.00/年</title>
