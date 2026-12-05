@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-04T16:39:02.050310+00:00",
+  "last_success": "2026-12-05T08:55:41.346435+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -103,7 +103,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "168.00",
+      "price": "258.00",
       "currency": "CNY"
     },
     "909e834f76bebd2c6058d156d4cda94701fecd9253e90c8c9f50228e78267043": {
@@ -124,7 +124,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "268.00",
+      "price": "388.00",
       "currency": "CNY"
     },
     "50d924ea57db0f2bde7de119713ce891755bb0690b9f3c257a8676c5452f35e2": {
@@ -437,7 +437,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "97.20",
+      "price": "50.00",
       "currency": "CNY"
     },
     "67dbb500bfd55197de367a92f62abc2a71af35146914044f71896bfac2c7a3ed": {
@@ -458,7 +458,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "232.20",
+      "price": "119.00",
       "currency": "CNY"
     },
     "c04326a135bd1426b646e7661184dd65188ddc189fe97554e1907f5e5c2c003c": {
@@ -830,7 +830,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "125.00",
+      "price": "118.00",
       "currency": "CNY"
     },
     "cc70ef74f38a71285ade5811569b3652644916e507a889019f34229c4f6a6855": {
@@ -851,7 +851,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "208.00",
+      "price": "188.00",
       "currency": "CNY"
     },
     "2f039d6d211594be2d0cc963cfc4daac364b3c4c6e92ac0fcc0e87e96a41c193": {
@@ -1090,7 +1090,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "164.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "4f03dd342e642b8874836897bdfa6f449d84183728370a87eefa2a19bf5c3cfc": {
@@ -1164,7 +1164,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "248.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "9404f7e784359c919938650450b6db46457c9f510801bf58c54c7adb1c1281c5": {
@@ -4466,7 +4466,42 @@
       "title": "[降价] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥248.00 → ¥208.00/年",
       "link": "https://deals.iplaysoft.com/vip/youku",
       "summary": "同一方案上次成功观测报价 ¥248.00/年，本次 ¥208.00/年。优酷视频；优酷 SVIP 会员年卡 / 酷喵 支持电视端；¥208.00/年；淘宝旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电视端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T08:55:41.346435+00:00",
+      "title": "[降价] 新浪微博会员年卡 VIP｜¥97.20 → ¥50.00/年",
+      "link": "https://deals.iplaysoft.com/vip/weibo",
+      "summary": "同一方案上次成功观测报价 ¥97.20/年，本次 ¥50.00/年。微博；新浪微博会员年卡 VIP；¥50.00/年；京东旗舰店；微博旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T08:55:41.346435+00:00",
+      "title": "[降价] 新浪微博超级会员年卡 SVIP｜¥232.20 → ¥119.00/年",
+      "link": "https://deals.iplaysoft.com/vip/weibo",
+      "summary": "同一方案上次成功观测报价 ¥232.20/年，本次 ¥119.00/年。微博；新浪微博超级会员年卡 SVIP；¥119.00/年；京东旗舰店；微博旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：超级会员 SVIP"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T08:55:41.346435+00:00",
+      "title": "[降价] 芒果 TV 会员 + 京东 PLUS 年卡｜¥248.00 → ¥198.00/年",
+      "link": "https://deals.iplaysoft.com/bundle/mgtv-jd",
+      "summary": "同一方案上次成功观测报价 ¥248.00/年，本次 ¥198.00/年。芒果 TV × 京东 PLUS；芒果 TV 会员 + 京东 PLUS 年卡；¥198.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证；买一赠一"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T08:55:41.346435+00:00",
+      "title": "[降价] 美图秀秀粉钻 VIP 会员年卡｜¥125.00 → ¥118.00/年",
+      "link": "https://deals.iplaysoft.com/vip/meitu",
+      "summary": "同一方案上次成功观测报价 ¥125.00/年，本次 ¥118.00/年。美图秀秀；美图秀秀粉钻 VIP 会员年卡；¥118.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-05T08:55:41.346435+00:00",
+      "title": "[降价] 美图秀秀粉钻 SVIP 超级会员年卡｜¥208.00 → ¥188.00/年",
+      "link": "https://deals.iplaysoft.com/vip/meitu",
+      "summary": "同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。美图秀秀；美图秀秀粉钻 SVIP 超级会员年卡；¥188.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员"
     }
   ],
-  "feed_sha256": "a49eb62dd0444c96143d4a90cea7e504382f6b52ba025a10279e665b2f427994"
+  "feed_sha256": "6fc1ad96ed1efaf2c8ed68cb4bf66c27f809a6172ef278a0a895e29591a3f48e"
 }

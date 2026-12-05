@@ -2,13 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-04T16:39:02.053331+00:00</updated>
+  <updated>2026-12-05T08:55:41.349327+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:188</id>
+    <title>[降价] 美图秀秀粉钻 SVIP 超级会员年卡｜¥208.00 → ¥188.00/年</title>
+    <updated>2026-12-05T08:55:41.346435+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/meitu"/>
+    <summary>同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。美图秀秀；美图秀秀粉钻 SVIP 超级会员年卡；¥188.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员</summary>
+    <published>2026-12-05T08:55:41.346435+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:187</id>
+    <title>[降价] 美图秀秀粉钻 VIP 会员年卡｜¥125.00 → ¥118.00/年</title>
+    <updated>2026-12-05T08:55:41.346435+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/meitu"/>
+    <summary>同一方案上次成功观测报价 ¥125.00/年，本次 ¥118.00/年。美图秀秀；美图秀秀粉钻 VIP 会员年卡；¥118.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-05T08:55:41.346435+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:186</id>
+    <title>[降价] 芒果 TV 会员 + 京东 PLUS 年卡｜¥248.00 → ¥198.00/年</title>
+    <updated>2026-12-05T08:55:41.346435+00:00</updated>
+    <link href="https://deals.iplaysoft.com/bundle/mgtv-jd"/>
+    <summary>同一方案上次成功观测报价 ¥248.00/年，本次 ¥198.00/年。芒果 TV × 京东 PLUS；芒果 TV 会员 + 京东 PLUS 年卡；¥198.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证；买一赠一</summary>
+    <published>2026-12-05T08:55:41.346435+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:185</id>
+    <title>[降价] 新浪微博超级会员年卡 SVIP｜¥232.20 → ¥119.00/年</title>
+    <updated>2026-12-05T08:55:41.346435+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/weibo"/>
+    <summary>同一方案上次成功观测报价 ¥232.20/年，本次 ¥119.00/年。微博；新浪微博超级会员年卡 SVIP；¥119.00/年；京东旗舰店；微博旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：超级会员 SVIP</summary>
+    <published>2026-12-05T08:55:41.346435+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:184</id>
+    <title>[降价] 新浪微博会员年卡 VIP｜¥97.20 → ¥50.00/年</title>
+    <updated>2026-12-05T08:55:41.346435+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/weibo"/>
+    <summary>同一方案上次成功观测报价 ¥97.20/年，本次 ¥50.00/年。微博；新浪微博会员年卡 VIP；¥50.00/年；京东旗舰店；微博旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-05T08:55:41.346435+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:183</id>
     <title>[降价] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥248.00 → ¥208.00/年</title>
