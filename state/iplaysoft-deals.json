@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-05T16:48:12.930599+00:00",
+  "last_success": "2026-12-06T08:41:39.692720+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -623,7 +623,7 @@
       "note": "50TB 超大存储空间不限速网盘",
       "device": "mobile",
       "kind": "link",
-      "price": "548.00",
+      "price": "888.00",
       "currency": "CNY"
     },
     "e4b3b67016bcb7d8ac7016de781aa796607a2cfd2362794697ea1efd3cc4af87": {
@@ -713,7 +713,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "167.20",
+      "price": "143.20",
       "currency": "CNY"
     },
     "db0bd4c4d97690f77593ebd93fe466ab1c014183b983ec05f8881caa666107ed": {
@@ -729,7 +729,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "423.00",
+      "price": "389.00",
       "currency": "CNY"
     },
     "8eaf698a35ad98aee7d76cd82d5eaf9764c261849f67f78a732e4eb7bccf0b7f": {
@@ -4508,7 +4508,21 @@
       "title": "[降价] 爱奇艺 VIP 会员黄金会员｜¥258.00 → ¥138.00/年",
       "link": "https://deals.iplaysoft.com/vip/iqiyi",
       "summary": "同一方案上次成功观测报价 ¥258.00/年，本次 ¥138.00/年。爱奇艺；爱奇艺 VIP 会员黄金会员；¥138.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；适用于手机、电脑、平板"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-06T08:41:39.692720+00:00",
+      "title": "[降价] 得到电子书会员 VIP 年卡｜¥167.20 → ¥143.20/年",
+      "link": "https://deals.iplaysoft.com/vip/dedao",
+      "summary": "同一方案上次成功观测报价 ¥167.20/年，本次 ¥143.20/年。得到电子书；得到电子书会员 VIP 年卡；¥143.20/年；京东旗舰店；得到旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-06T08:41:39.692720+00:00",
+      "title": "[降价] 得到听书+电子书联合会员年卡｜¥423.00 → ¥389.00/年",
+      "link": "https://deals.iplaysoft.com/vip/dedao",
+      "summary": "同一方案上次成功观测报价 ¥423.00/年，本次 ¥389.00/年。得到电子书；得到听书+电子书联合会员年卡；¥389.00/年；京东旗舰店；得到旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "28e34098b0a1cb3c219df925319e9075b03089fe6597b0060ddafdcb884967fd"
+  "feed_sha256": "f46a62deb10e062ac61b1e422f91ad364c9a144c4cd600b30cca19d6e5ac89ef"
 }
