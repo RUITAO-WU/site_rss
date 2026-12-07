@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-06T22:20:03.791440+00:00</updated>
+  <updated>2026-12-07T09:38:27.087341+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:7ec2e0310c42cae23153b6e65be737d01fc88cad589b7997067266eae7817c45</id>
+    <title>广东省科学技术厅关于中山大学附属第六医院等单位实验动物许可事项的公告</title>
+    <updated>2026-12-07T09:38:09.148561+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4990200.html"/>
+    <published>2026-12-07T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:779eaf95ff9ba1006bf52edd1044cbdf5e1f259150f0ec6f35f1e1b1c9137c4f</id>
     <title>关于公布省教育科技人才一体改革第一批实践场景建设试点名单的通知</title>

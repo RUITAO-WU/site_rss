@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-06T22:19:59.535023+00:00",
+  "last_success": "2026-12-07T09:38:09.148561+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:4990200",
     "post:4988422",
     "post:4987098",
     "post:4986746",
@@ -22,10 +23,16 @@
     "post:4984340",
     "post:4984026",
     "post:4983000",
-    "post:4982877",
-    "post:4981360"
+    "post:4982877"
   ],
   "entries": [
+    {
+      "key": "post:4990200",
+      "title": "广东省科学技术厅关于中山大学附属第六医院等单位实验动物许可事项的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4990200.html",
+      "published": "2026-12-07T00:00:00+08:00",
+      "first_seen": "2026-12-07T09:38:09.148561+00:00"
+    },
     {
       "key": "post:4988422",
       "title": "关于公布省教育科技人才一体改革第一批实践场景建设试点名单的通知",
@@ -489,5 +496,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "34d06b5fd754cc1e77365b9130c40124b659aac465443ad54e24f1680be5ef8d"
+  "feed_sha256": "fcd93b78ab921ffba1e6a36ccca997dd8ab5b2c6e941fbfb56c11875aa3c2644"
 }
