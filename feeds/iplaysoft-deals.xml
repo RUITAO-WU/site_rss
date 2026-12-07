@@ -2,13 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-07T09:51:57.603450+00:00</updated>
+  <updated>2026-12-07T21:21:02.249439+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:200</id>
+    <title>[降价] Sticky Password 高级版 (终身永久版)｜USD 29.99 → USD 24.97/买断</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/stickypassword"/>
+    <summary>同一方案上次成功观测报价 USD 29.99/买断，本次 USD 24.97/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；USD 24.97/买断；StackSocial；StackSocial；终身授权</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:199</id>
+    <title>[降价] 腾讯视频 SVIP 超级影视会员年卡 (云视听极光)｜¥288.00 → ¥268.00/年</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/tencentvideo"/>
+    <summary>同一方案上次成功观测报价 ¥288.00/年，本次 ¥268.00/年。腾讯视频；腾讯视频 SVIP 超级影视会员年卡 (云视听极光)；¥268.00/年；京东旗舰店；腾讯视频VIP会员旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级影视会员；支持电视端；适用于电视、手机、电脑、平板</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:198</id>
+    <title>[降价] Scramble 网盘终身永久订阅 20TB 空间｜USD 349.95 → USD 314.96/买断</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/scramble"/>
+    <summary>同一方案上次成功观测报价 USD 349.95/买断，本次 USD 314.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 20TB 空间；USD 314.96/买断；StackSocial；StackSocial；终身 20TB 容量</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:197</id>
+    <title>[降价] Scramble 网盘终身永久订阅 12TB 空间｜USD 249.95 → USD 224.96/买断</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/scramble"/>
+    <summary>同一方案上次成功观测报价 USD 249.95/买断，本次 USD 224.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 12TB 空间；USD 224.96/买断；StackSocial；StackSocial；终身 12TB 容量</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:196</id>
+    <title>[降价] Scramble 网盘终身永久订阅 6TB 空间｜USD 139.95 → USD 125.96/买断</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/scramble"/>
+    <summary>同一方案上次成功观测报价 USD 139.95/买断，本次 USD 125.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 6TB 空间；USD 125.96/买断；StackSocial；StackSocial；终身 6TB 容量</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:195</id>
+    <title>[降价] Scramble 网盘终身永久订阅 2TB 空间｜USD 59.95 → USD 53.96/买断</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/scramble"/>
+    <summary>同一方案上次成功观测报价 USD 59.95/买断，本次 USD 53.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 2TB 空间；USD 53.96/买断；StackSocial；StackSocial；终身 2TB 容量</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:194</id>
+    <title>[降价] 迅雷超级会员 SVIP 年卡｜¥239.00 → ¥158.00/年</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/xunlei"/>
+    <summary>同一方案上次成功观测报价 ¥239.00/年，本次 ¥158.00/年。迅雷；迅雷超级会员 SVIP 年卡；¥158.00/年；京东旗舰店；迅雷官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；超级加速通道 、12TB 空间</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:193</id>
+    <title>[降价] 123云盘 VIP 会员 6 年卡｜¥888.00 → ¥548.00/6年</title>
+    <updated>2026-12-07T21:21:02.245884+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/123pan"/>
+    <summary>同一方案上次成功观测报价 ¥888.00/6年，本次 ¥548.00/6年。123 云盘；123云盘 VIP 会员 6 年卡；¥548.00/6年；京东旗舰店；壹贰叁云官方旗舰店；店铺类型由编辑标记，不代表本站认证；6 年卡 / 50TB；50TB 超大存储空间不限速网盘</summary>
+    <published>2026-12-07T21:21:02.245884+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:192</id>
     <title>[降价] 喜马拉雅儿童会员 VIP 年卡｜¥198.00 → ¥164.00/年</title>

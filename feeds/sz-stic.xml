@@ -2,13 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-07T09:54:03.142077+00:00</updated>
+  <updated>2026-12-07T21:23:05.278656+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:70c3d543acc1b045076678d5d45aa7cad4cc727d186de7373d50b8268e19dcb1</id>
+    <title>深圳市科技创新局关于2026年度深圳市训力券拟支持名单的公示</title>
+    <updated>2026-12-07T21:22:53.887367+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13101545.html"/>
+    <published>2026-12-07T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:cb257387d953c4cb362d35b069ae520fdf5fd8dd6bb1608f56f589e993289199</id>
+    <title>深圳市科技创新局关于2026年度深圳市训力券服务机构拟入库名单的公示</title>
+    <updated>2026-12-07T21:22:53.887367+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13101540.html"/>
+    <published>2026-12-07T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:33af8d2968ca31d88ec756a94276f93e2683ce14e6c324db3e0c6541111f3635</id>
+    <title>深圳市科技创新局关于组织开展大型科研仪器实验人员技术课程的通知</title>
+    <updated>2026-12-07T21:22:53.887367+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13101519.html"/>
+    <published>2026-12-07T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:61d753a43fc22cb9721af6c50d23c155d220cd2433c1b2d3be49b462e6680cc0</id>
+    <title>深圳市科技创新局关于组织开展大型科研仪器实验人员技术课程的通知</title>
+    <updated>2026-12-07T21:22:53.887367+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13101353.html"/>
+    <published>2026-12-07T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:0fa8940b47ed9947051bb49dfd53cd78e3430b22ac2763278662690d96e79771</id>
     <title>深圳市科技创新局关于组织开展大型科研仪器实验人员技术课程的通知</title>
