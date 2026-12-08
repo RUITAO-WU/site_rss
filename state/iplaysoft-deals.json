@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-07T21:21:02.245884+00:00",
+  "last_success": "2026-12-08T00:27:06.946654+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -4587,5 +4587,5 @@
       "summary": "同一方案上次成功观测报价 USD 29.99/买断，本次 USD 24.97/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；USD 24.97/买断；StackSocial；StackSocial；终身授权"
     }
   ],
-  "feed_sha256": "1b6bf606ce43bbf7dda12984cb3be8adc068058eead4d249fd95d2f8b0d560fe"
+  "feed_sha256": "e79075b71fe307d3f3a84ab7a4834d8b69757265934f8f19d81087f228485176"
 }
