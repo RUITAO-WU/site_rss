@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-08T00:27:06.946654+00:00",
+  "last_success": "2026-12-08T11:47:33.131280+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -793,7 +793,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "83.00",
+      "price": "80.00",
       "currency": "CNY"
     },
     "50c4409d9b274b3cc5948f5f81923343cc76f63855f7223009c7d41775df9579": {
@@ -814,7 +814,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "143.00",
+      "price": "140.00",
       "currency": "CNY"
     },
     "928c588bcb4c41c9618d617b4f4c4b89fcc7c3f4f9c94e91e5f0cb453f5042d6": {
@@ -1180,7 +1180,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "148.00",
+      "price": "99.00",
       "currency": "CNY"
     },
     "cff405542836546741d82219ab32b1fbb3d69dbcfa4499af1f53af04359e0d69": {
@@ -1201,7 +1201,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "208.00",
+      "price": "188.00",
       "currency": "CNY"
     },
     "5b6d6afca38cb15005dbdd881e4974add3cf173809ef8210cd27552ba87eea0d": {
@@ -3105,7 +3105,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "239.00",
+      "price": "169.00",
       "currency": "CNY"
     },
     "8fa0328a7fac305cc234d5c1742e7160f6c62c8ceeb9de17a6394cb2333bafaf": {
@@ -4585,7 +4585,42 @@
       "title": "[降价] Sticky Password 高级版 (终身永久版)｜USD 29.99 → USD 24.97/买断",
       "link": "https://deals.iplaysoft.com/app/stickypassword",
       "summary": "同一方案上次成功观测报价 USD 29.99/买断，本次 USD 24.97/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；USD 24.97/买断；StackSocial；StackSocial；终身授权"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-08T11:47:33.131280+00:00",
+      "title": "[降价] 芒果 TV 会员年卡｜¥148.00 → ¥99.00/年",
+      "link": "https://deals.iplaysoft.com/vip/mgtv",
+      "summary": "同一方案上次成功观测报价 ¥148.00/年，本次 ¥99.00/年。芒果 TV；芒果 TV 会员年卡；¥99.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-08T11:47:33.131280+00:00",
+      "title": "[降价] 芒果 TV 全屏会员年卡 (支持电视端)｜¥208.00 → ¥188.00/年",
+      "link": "https://deals.iplaysoft.com/vip/mgtv",
+      "summary": "同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。芒果 TV；芒果 TV 全屏会员年卡 (支持电视端)；¥188.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：全屏会员；支持电视端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-08T11:47:33.131280+00:00",
+      "title": "[降价] 迅游加速器 年卡 SVIP 时长 + 加赠时长｜¥239.00 → ¥169.00/年",
+      "link": "https://deals.iplaysoft.com/vip/xunyou",
+      "summary": "同一方案上次成功观测报价 ¥239.00/年，本次 ¥169.00/年。迅游加速器；迅游加速器 年卡 SVIP 时长 + 加赠时长；¥169.00/年；京东旗舰店；迅游旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-08T11:47:33.131280+00:00",
+      "title": "[降价] 汽水音乐 VIP 会员年卡｜¥83.00 → ¥80.00/年",
+      "link": "https://deals.iplaysoft.com/vip/qishui",
+      "summary": "同一方案上次成功观测报价 ¥83.00/年，本次 ¥80.00/年。汽水音乐；汽水音乐 VIP 会员年卡；¥80.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-08T11:47:33.131280+00:00",
+      "title": "[降价] 汽水音乐 SVIP 超级会员年卡｜¥143.00 → ¥140.00/年",
+      "link": "https://deals.iplaysoft.com/vip/qishui",
+      "summary": "同一方案上次成功观测报价 ¥143.00/年，本次 ¥140.00/年。汽水音乐；汽水音乐 SVIP 超级会员年卡；¥140.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP"
     }
   ],
-  "feed_sha256": "e79075b71fe307d3f3a84ab7a4834d8b69757265934f8f19d81087f228485176"
+  "feed_sha256": "d47d5f83c559db743261a88815c0aa2e12b17d8a5e6511846e4006aeceb8588d"
 }

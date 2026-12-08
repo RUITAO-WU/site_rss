@@ -2,13 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-08T00:27:06.949500+00:00</updated>
+  <updated>2026-12-08T11:47:33.134239+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:205</id>
+    <title>[降价] 汽水音乐 SVIP 超级会员年卡｜¥143.00 → ¥140.00/年</title>
+    <updated>2026-12-08T11:47:33.131280+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/qishui"/>
+    <summary>同一方案上次成功观测报价 ¥143.00/年，本次 ¥140.00/年。汽水音乐；汽水音乐 SVIP 超级会员年卡；¥140.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP</summary>
+    <published>2026-12-08T11:47:33.131280+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:204</id>
+    <title>[降价] 汽水音乐 VIP 会员年卡｜¥83.00 → ¥80.00/年</title>
+    <updated>2026-12-08T11:47:33.131280+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/qishui"/>
+    <summary>同一方案上次成功观测报价 ¥83.00/年，本次 ¥80.00/年。汽水音乐；汽水音乐 VIP 会员年卡；¥80.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-08T11:47:33.131280+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:203</id>
+    <title>[降价] 迅游加速器 年卡 SVIP 时长 + 加赠时长｜¥239.00 → ¥169.00/年</title>
+    <updated>2026-12-08T11:47:33.131280+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/xunyou"/>
+    <summary>同一方案上次成功观测报价 ¥239.00/年，本次 ¥169.00/年。迅游加速器；迅游加速器 年卡 SVIP 时长 + 加赠时长；¥169.00/年；京东旗舰店；迅游旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-08T11:47:33.131280+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:202</id>
+    <title>[降价] 芒果 TV 全屏会员年卡 (支持电视端)｜¥208.00 → ¥188.00/年</title>
+    <updated>2026-12-08T11:47:33.131280+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/mgtv"/>
+    <summary>同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。芒果 TV；芒果 TV 全屏会员年卡 (支持电视端)；¥188.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：全屏会员；支持电视端</summary>
+    <published>2026-12-08T11:47:33.131280+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:201</id>
+    <title>[降价] 芒果 TV 会员年卡｜¥148.00 → ¥99.00/年</title>
+    <updated>2026-12-08T11:47:33.131280+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/mgtv"/>
+    <summary>同一方案上次成功观测报价 ¥148.00/年，本次 ¥99.00/年。芒果 TV；芒果 TV 会员年卡；¥99.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-08T11:47:33.131280+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:200</id>
     <title>[降价] Sticky Password 高级版 (终身永久版)｜USD 29.99 → USD 24.97/买断</title>
