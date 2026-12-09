@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-09T12:31:45.084995+00:00",
+  "last_success": "2026-12-09T23:01:44.987426+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -4622,5 +4622,5 @@
       "summary": "同一方案上次成功观测报价 ¥143.00/年，本次 ¥140.00/年。汽水音乐；汽水音乐 SVIP 超级会员年卡；¥140.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP"
     }
   ],
-  "feed_sha256": "a69a3b877804d6adbd97fc2595559411f3fa83baa5c63153beb749592d590c99"
+  "feed_sha256": "134dd5bbc51f01124f4bb26cc6ec0e5f75c72a46627568cac3800cfc71276b18"
 }
