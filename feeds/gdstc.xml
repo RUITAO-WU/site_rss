@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-09T23:00:24.320189+00:00</updated>
+  <updated>2026-12-10T15:11:56.989081+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:5617b1cb634e95dbbbaeff8972babe0a0e0f3e65212c458777b263df21915bd7</id>
+    <title>广东省科学技术厅关于2026年省科技创新战略专项资金（科学技术奖励等）拟安排资金的公示</title>
+    <updated>2026-12-10T15:11:45.056678+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4992024.html"/>
+    <published>2026-12-10T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:07deb5f6b3b93905c7f169dffea221431087c9ca2dc9a7442bb91cf4576954d8</id>
     <title>承接省级科技计划项目验收审计服务会计师事务所备案名单（截至2026年12月7日）</title>

@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-09T23:03:48.123047+00:00</updated>
+  <updated>2026-12-10T15:16:11.735885+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:1ba76ebfe7498c7db52012107fba897507384d36f0737e7515666c9c4663ba14</id>
+    <title>深圳市科技创新局关于转发国家重点研发计划“放射性同位素及药物体系性攻关”重点专项等9个项目申报指南的通知</title>
+    <updated>2026-12-10T15:15:58.604015+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13107499.html"/>
+    <published>2026-12-10T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:sz-stic:276cfcbb80c976d5c97d898805cbd9e54afa55d030e3b22188e2cf9f51243ac0</id>
+    <title>深圳市科技创新局限期整改通知送达公告</title>
+    <updated>2026-12-10T15:15:58.604015+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13106820.html"/>
+    <published>2026-12-10T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:70c3d543acc1b045076678d5d45aa7cad4cc727d186de7373d50b8268e19dcb1</id>
     <title>深圳市科技创新局关于2026年度深圳市训力券拟支持名单的公示</title>

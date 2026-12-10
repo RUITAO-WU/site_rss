@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-09T23:00:19.656634+00:00",
+  "last_success": "2026-12-10T15:11:45.056678+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:4992024",
     "post:4991317",
     "post:4990958",
     "post:4990200",
@@ -22,10 +23,16 @@
     "post:4985292",
     "post:4985122",
     "post:4984897",
-    "post:4984340",
-    "post:4984026"
+    "post:4984340"
   ],
   "entries": [
+    {
+      "key": "post:4992024",
+      "title": "广东省科学技术厅关于2026年省科技创新战略专项资金（科学技术奖励等）拟安排资金的公示",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4992024.html",
+      "published": "2026-12-10T00:00:00+08:00",
+      "first_seen": "2026-12-10T15:11:45.056678+00:00"
+    },
     {
       "key": "post:4991317",
       "title": "承接省级科技计划项目验收审计服务会计师事务所备案名单（截至2026年12月7日）",
@@ -510,5 +517,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "0680c669a19a406c3d41504cbbba847331fde56f413bd4d5ef68c0960f903543"
+  "feed_sha256": "a53a2e18893d05f699d97229df4128283090e85b0888e4ff5c3fd448f06eed21"
 }

@@ -2,13 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-09T23:01:44.991068+00:00</updated>
+  <updated>2026-12-10T15:13:53.410209+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:211</id>
+    <title>[降价] WPS 大会员 (支持 AI) 年卡｜¥248.00 → ¥243.00/年</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/wps"/>
+    <summary>同一方案上次成功观测报价 ¥248.00/年，本次 ¥243.00/年。WPS；WPS 大会员 (支持 AI) 年卡；¥243.00/年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：大会员 (支持 AI)；支持 AI</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:210</id>
+    <title>[新增优惠] WPS 超级会员3年 + 喜马拉雅年卡｜¥258.00/3年</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/bundle/wps-xmly"/>
+    <summary>WPS × 喜马拉雅；WPS 超级会员3年 + 喜马拉雅年卡；¥258.00/3年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:209</id>
+    <title>[降价] Fences 6 一年版订阅｜¥49.00 → ¥34.30/年</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/fences"/>
+    <summary>同一方案上次成功观测报价 ¥49.00/年，本次 ¥34.30/年。Fences；Fences 6 一年版订阅；¥34.30/年；数码荔枝；数码荔枝</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:208</id>
+    <title>[降价] Fences 6 一年版订阅｜¥55.00 → ¥34.00/年</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/fences"/>
+    <summary>同一方案上次成功观测报价 ¥55.00/年，本次 ¥34.00/年。Fences；Fences 6 一年版订阅；¥34.00/年；APSGO 软购；APSGO 软购</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:207</id>
+    <title>[降价] Fences 6 永久终身版｜¥119.00 → ¥83.30/买断</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/fences"/>
+    <summary>同一方案上次成功观测报价 ¥119.00/买断，本次 ¥83.30/买断。Fences；Fences 6 永久终身版；¥83.30/买断；数码荔枝；数码荔枝；永久使用</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:206</id>
+    <title>[降价] Fences 6 永久终身版｜¥88.00 → ¥83.00/买断</title>
+    <updated>2026-12-10T15:13:53.404981+00:00</updated>
+    <link href="https://deals.iplaysoft.com/app/fences"/>
+    <summary>同一方案上次成功观测报价 ¥88.00/买断，本次 ¥83.00/买断。Fences；Fences 6 永久终身版；¥83.00/买断；APSGO 软购；APSGO 软购；永久使用</summary>
+    <published>2026-12-10T15:13:53.404981+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:205</id>
     <title>[降价] 汽水音乐 SVIP 超级会员年卡｜¥143.00 → ¥140.00/年</title>

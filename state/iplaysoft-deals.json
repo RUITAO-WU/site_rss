@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-09T23:01:44.987426+00:00",
+  "last_success": "2026-12-10T15:13:53.404981+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -1148,7 +1148,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "248.00",
+      "price": "243.00",
       "currency": "CNY"
     },
     "09a5bec1726272bd31259ac7e3d5f67f2986839e1d8bb0e2e41998ceae03ff80": {
@@ -1445,7 +1445,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "144.00",
+      "price": "158.00",
       "currency": "CNY"
     },
     "acd7c10675e177ff8c0b6a73fff1b216f5b752c8e2caf90748a484c50dafdc2d": {
@@ -1997,7 +1997,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "88.00",
+      "price": "83.00",
       "currency": "CNY"
     },
     "0f9c2a22a05f016328b41ec852bfc32d6ad68916ebddf07c52b9f2062ee54ce8": {
@@ -2013,7 +2013,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "119.00",
+      "price": "83.30",
       "currency": "CNY"
     },
     "16b4997abe306e2f3fe07d8c69b5a18b5315a5606b0257f827326e5a6bc3a94b": {
@@ -2029,7 +2029,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "49.00",
+      "price": "34.30",
       "currency": "CNY"
     },
     "73b08928b260ee3329b4b055bdb70f536b789df4fe435115eb94d12dc55bf1cf": {
@@ -2045,7 +2045,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "55.00",
+      "price": "34.00",
       "currency": "CNY"
     },
     "10fd5fd1dba55f44015b93d75f823c4083efff7f10a4b495bc403c1719283be2": {
@@ -2924,7 +2924,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "89.97",
+      "price": "189.97",
       "currency": "USD"
     },
     "fbdce4211602b7e51c79133bdfd63cd0d37d08534b858e570bfd87ea96142b91": {
@@ -3121,7 +3121,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "150.00",
+      "price": "300.00",
       "currency": "CNY"
     },
     "9ac2d550ffe3454c6e401cb511fe88b6e2325fb990f018d5c3bd153f41e6a90e": {
@@ -3175,6 +3175,22 @@
       "device": "none",
       "kind": "tkl",
       "price": "208.00",
+      "currency": "CNY"
+    },
+    "0be3411e06914adcdca6fb88520faf7d9c89dbf372dd98a52963e20769e97d4d": {
+      "product_url": "https://deals.iplaysoft.com/bundle/wps-xmly",
+      "product": "WPS × 喜马拉雅",
+      "option_id": "offer-140-kYm99M",
+      "title": "WPS 超级会员3年 + 喜马拉雅年卡",
+      "period": "/3年",
+      "channel": "京东旗舰店",
+      "store": "WPS旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "none",
+      "kind": "link",
+      "price": "258.00",
       "currency": "CNY"
     }
   },
@@ -4620,7 +4636,49 @@
       "title": "[降价] 汽水音乐 SVIP 超级会员年卡｜¥143.00 → ¥140.00/年",
       "link": "https://deals.iplaysoft.com/vip/qishui",
       "summary": "同一方案上次成功观测报价 ¥143.00/年，本次 ¥140.00/年。汽水音乐；汽水音乐 SVIP 超级会员年卡；¥140.00/年；京东旗舰店；汽水音乐旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[降价] Fences 6 永久终身版｜¥88.00 → ¥83.00/买断",
+      "link": "https://deals.iplaysoft.com/app/fences",
+      "summary": "同一方案上次成功观测报价 ¥88.00/买断，本次 ¥83.00/买断。Fences；Fences 6 永久终身版；¥83.00/买断；APSGO 软购；APSGO 软购；永久使用"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[降价] Fences 6 永久终身版｜¥119.00 → ¥83.30/买断",
+      "link": "https://deals.iplaysoft.com/app/fences",
+      "summary": "同一方案上次成功观测报价 ¥119.00/买断，本次 ¥83.30/买断。Fences；Fences 6 永久终身版；¥83.30/买断；数码荔枝；数码荔枝；永久使用"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[降价] Fences 6 一年版订阅｜¥55.00 → ¥34.00/年",
+      "link": "https://deals.iplaysoft.com/app/fences",
+      "summary": "同一方案上次成功观测报价 ¥55.00/年，本次 ¥34.00/年。Fences；Fences 6 一年版订阅；¥34.00/年；APSGO 软购；APSGO 软购"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[降价] Fences 6 一年版订阅｜¥49.00 → ¥34.30/年",
+      "link": "https://deals.iplaysoft.com/app/fences",
+      "summary": "同一方案上次成功观测报价 ¥49.00/年，本次 ¥34.30/年。Fences；Fences 6 一年版订阅；¥34.30/年；数码荔枝；数码荔枝"
+    },
+    {
+      "kind": "new",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[新增优惠] WPS 超级会员3年 + 喜马拉雅年卡｜¥258.00/3年",
+      "link": "https://deals.iplaysoft.com/bundle/wps-xmly",
+      "summary": "WPS × 喜马拉雅；WPS 超级会员3年 + 喜马拉雅年卡；¥258.00/3年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-10T15:13:53.404981+00:00",
+      "title": "[降价] WPS 大会员 (支持 AI) 年卡｜¥248.00 → ¥243.00/年",
+      "link": "https://deals.iplaysoft.com/vip/wps",
+      "summary": "同一方案上次成功观测报价 ¥248.00/年，本次 ¥243.00/年。WPS；WPS 大会员 (支持 AI) 年卡；¥243.00/年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：大会员 (支持 AI)；支持 AI"
     }
   ],
-  "feed_sha256": "134dd5bbc51f01124f4bb26cc6ec0e5f75c72a46627568cac3800cfc71276b18"
+  "feed_sha256": "7058eee6eeb9e76338a55039ce5692b95a027ffe74fcf752d824d347181527fc"
 }
