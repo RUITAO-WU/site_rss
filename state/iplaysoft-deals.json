@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-11T16:15:51.465904+00:00",
+  "last_success": "2026-12-12T01:06:03.607372+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -1885,7 +1885,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "298.00",
+      "price": "268.00",
       "currency": "CNY"
     },
     "b30fa3e2106bf317647029e6a645dae91fbfe89556c7639ee9b978c2c2dc4e8c": {
@@ -1917,7 +1917,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "398.00",
+      "price": "368.00",
       "currency": "CNY"
     },
     "589c5603750df4e061a979dccaf4876804b6d41068508319c3f65f6ad08ce363": {
@@ -4692,7 +4692,21 @@
       "title": "[降价] WPS 超级会员 1 年卡｜¥123.00 → ¥118.00/年",
       "link": "https://deals.iplaysoft.com/vip/wps",
       "summary": "同一方案上次成功观测报价 ¥123.00/年，本次 ¥118.00/年。WPS；WPS 超级会员 1 年卡；¥118.00/年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：超级会员；多送3个月；海量 PPT 简历 思维导图模板资源 电子书阅读总结 365G云空间"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-12T01:06:03.607372+00:00",
+      "title": "[降价] Microsoft 365 Office 办公套件订阅个人版｜¥298.00 → ¥268.00/年",
+      "link": "https://deals.iplaysoft.com/app/office",
+      "summary": "同一方案上次成功观测报价 ¥298.00/年，本次 ¥268.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅个人版；¥268.00/年；APSGO 软购；APSGO 软购；个人版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-12T01:06:03.607372+00:00",
+      "title": "[降价] Microsoft 365 Office 办公套件订阅家庭版｜¥398.00 → ¥368.00/年",
+      "link": "https://deals.iplaysoft.com/app/office",
+      "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥368.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥368.00/年；APSGO 软购；APSGO 软购；家庭版"
     }
   ],
-  "feed_sha256": "5148185de02937e1091c83e5138dba43014c3a5c301db754d76c0915661995fc"
+  "feed_sha256": "df2c1f1988306b5cdafad26008d13c6d096276d99f38a58e2bc71ca3856c754b"
 }
