@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-13T14:19:09.083194+00:00",
+  "last_success": "2026-12-13T23:27:47.726877+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -713,7 +713,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "143.20",
+      "price": "167.20",
       "currency": "CNY"
     },
     "db0bd4c4d97690f77593ebd93fe466ab1c014183b983ec05f8881caa666107ed": {
@@ -729,7 +729,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "389.00",
+      "price": "423.00",
       "currency": "CNY"
     },
     "8eaf698a35ad98aee7d76cd82d5eaf9764c261849f67f78a732e4eb7bccf0b7f": {
@@ -968,7 +968,7 @@
       "note": "畅享专属课程计划 、运动健身 VIP 年卡",
       "device": "none",
       "kind": "link",
-      "price": "138.00",
+      "price": "228.00",
       "currency": "CNY"
     },
     "25d8ce5713afabf884774d924221f7f260fc9c4e51ad50727ec43efb88b6e515": {
@@ -1291,7 +1291,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "249.00",
+      "price": "268.00",
       "currency": "CNY"
     },
     "91b51f2186fe34a4315cd505750eca578c05d1259a57050f2ed2e87c250b4e35": {
@@ -4708,5 +4708,5 @@
       "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥368.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥368.00/年；APSGO 软购；APSGO 软购；家庭版"
     }
   ],
-  "feed_sha256": "9ee1f9e8f0dc3d355d38e9745902cfd1e5153705cd8294863470337edbe0693c"
+  "feed_sha256": "b9b5d5a3948d592089eada8be5ea4b60844281c6cad476af367191223687929f"
 }
