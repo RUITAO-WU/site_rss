@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-12T23:39:36.423188+00:00",
+  "last_success": "2026-12-13T14:19:09.083194+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -952,7 +952,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "588.00",
+      "price": "598.00",
       "currency": "CNY"
     },
     "7fed33c9ce6f3bab848cc6521e8492bc80fea40f2589e1f6cfd7b8dc03b1f69d": {
@@ -1885,7 +1885,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "268.00",
+      "price": "298.00",
       "currency": "CNY"
     },
     "b30fa3e2106bf317647029e6a645dae91fbfe89556c7639ee9b978c2c2dc4e8c": {
@@ -1917,7 +1917,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "368.00",
+      "price": "398.00",
       "currency": "CNY"
     },
     "589c5603750df4e061a979dccaf4876804b6d41068508319c3f65f6ad08ce363": {
@@ -2732,7 +2732,7 @@
       "note": "百度云盘官方直充",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "218.00",
       "currency": "CNY"
     },
     "272e156b3924386daf78b386142de59e8cd1cacf78ebc9f80732fccd2f2edcb5": {
@@ -4708,5 +4708,5 @@
       "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥368.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥368.00/年；APSGO 软购；APSGO 软购；家庭版"
     }
   ],
-  "feed_sha256": "d1d3ae3f76334eda34ba550ffa4fe5fea04f0bd71b0442fc239a604ac8490d0d"
+  "feed_sha256": "9ee1f9e8f0dc3d355d38e9745902cfd1e5153705cd8294863470337edbe0693c"
 }
