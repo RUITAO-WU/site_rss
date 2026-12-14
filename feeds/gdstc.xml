@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-13T23:26:34.913193+00:00</updated>
+  <updated>2026-12-14T15:26:01.842628+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:3084cff1aea7cd514d11d4291b5b9e65e56000b174b9d6cb6b54d5eb309e5cd6</id>
+    <title>广东省科学技术厅关于广东省2026年第五批入库科技型中小企业的公告</title>
+    <updated>2026-12-14T15:25:49.567944+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4993174.html"/>
+    <published>2026-12-14T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:5617b1cb634e95dbbbaeff8972babe0a0e0f3e65212c458777b263df21915bd7</id>
     <title>广东省科学技术厅关于2026年省科技创新战略专项资金（科学技术奖励等）拟安排资金的公示</title>

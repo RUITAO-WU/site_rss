@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-13T23:27:47.726877+00:00",
+  "last_success": "2026-12-14T15:28:26.535034+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -103,7 +103,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "258.00",
+      "price": "168.00",
       "currency": "CNY"
     },
     "909e834f76bebd2c6058d156d4cda94701fecd9253e90c8c9f50228e78267043": {
@@ -124,7 +124,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "388.00",
+      "price": "268.00",
       "currency": "CNY"
     },
     "50d924ea57db0f2bde7de119713ce891755bb0690b9f3c257a8676c5452f35e2": {
@@ -968,7 +968,7 @@
       "note": "畅享专属课程计划 、运动健身 VIP 年卡",
       "device": "none",
       "kind": "link",
-      "price": "228.00",
+      "price": "138.00",
       "currency": "CNY"
     },
     "25d8ce5713afabf884774d924221f7f260fc9c4e51ad50727ec43efb88b6e515": {
@@ -1885,7 +1885,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "298.00",
+      "price": "288.00",
       "currency": "CNY"
     },
     "b30fa3e2106bf317647029e6a645dae91fbfe89556c7639ee9b978c2c2dc4e8c": {
@@ -1917,7 +1917,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "398.00",
+      "price": "388.00",
       "currency": "CNY"
     },
     "589c5603750df4e061a979dccaf4876804b6d41068508319c3f65f6ad08ce363": {
@@ -2152,7 +2152,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "68.00",
+      "price": "65.00",
       "currency": "CNY"
     },
     "0516a7740e3b07e1900fd80e17f350984e939cd52c285c3f4e053567880d0fe6": {
@@ -2168,7 +2168,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "218.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "9401324c6a8de26797d81851a63256777f6e1af6b1f3c99f21bc37d54d6ea32d": {
@@ -4706,7 +4706,56 @@
       "title": "[降价] Microsoft 365 Office 办公套件订阅家庭版｜¥398.00 → ¥368.00/年",
       "link": "https://deals.iplaysoft.com/app/office",
       "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥368.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥368.00/年；APSGO 软购；APSGO 软购；家庭版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] Keep 会员 VIP 年卡 + 2月卡｜¥228.00 → ¥138.00/年",
+      "link": "https://deals.iplaysoft.com/vip/keep",
+      "summary": "同一方案上次成功观测报价 ¥228.00/年，本次 ¥138.00/年。Keep；Keep 会员 VIP 年卡 + 2月卡；¥138.00/年；京东旗舰店；Keep会员旗舰店；店铺类型由编辑标记，不代表本站认证；多送60天；畅享专属课程计划 、运动健身 VIP 年卡"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] 爱奇艺黄金会员 VIP + 京东 PLUS 年卡｜¥258.00 → ¥168.00/年",
+      "link": "https://deals.iplaysoft.com/bundle/iqiyi-jd",
+      "summary": "同一方案上次成功观测报价 ¥258.00/年，本次 ¥168.00/年。爱奇艺 × 京东 PLUS；爱奇艺黄金会员 VIP + 京东 PLUS 年卡；¥168.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] 爱奇艺白金会员 VIP + 京东 PLUS 年卡｜¥388.00 → ¥268.00/年",
+      "link": "https://deals.iplaysoft.com/bundle/iqiyi-jd",
+      "summary": "同一方案上次成功观测报价 ¥388.00/年，本次 ¥268.00/年。爱奇艺 × 京东 PLUS；爱奇艺白金会员 VIP + 京东 PLUS 年卡；¥268.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；包含权益：白金会员；支持电视端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] Sticky Password 高级版 (1年)｜¥68.00 → ¥65.00/年",
+      "link": "https://deals.iplaysoft.com/app/stickypassword",
+      "summary": "同一方案上次成功观测报价 ¥68.00/年，本次 ¥65.00/年。Sticky Password；Sticky Password 高级版 (1年)；¥65.00/年；APSGO 软购；APSGO 软购"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] Sticky Password 高级版 (终身永久版)｜¥218.00 → ¥198.00/买断",
+      "link": "https://deals.iplaysoft.com/app/stickypassword",
+      "summary": "同一方案上次成功观测报价 ¥218.00/买断，本次 ¥198.00/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；¥198.00/买断；APSGO 软购；APSGO 软购；终身授权"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] Microsoft 365 Office 办公套件订阅个人版｜¥298.00 → ¥288.00/年",
+      "link": "https://deals.iplaysoft.com/app/office",
+      "summary": "同一方案上次成功观测报价 ¥298.00/年，本次 ¥288.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅个人版；¥288.00/年；APSGO 软购；APSGO 软购；个人版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-14T15:28:26.535034+00:00",
+      "title": "[降价] Microsoft 365 Office 办公套件订阅家庭版｜¥398.00 → ¥388.00/年",
+      "link": "https://deals.iplaysoft.com/app/office",
+      "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥388.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥388.00/年；APSGO 软购；APSGO 软购；家庭版"
     }
   ],
-  "feed_sha256": "b9b5d5a3948d592089eada8be5ea4b60844281c6cad476af367191223687929f"
+  "feed_sha256": "e7f1485d3bba4bfe4c54a761efee4a6c2f6462953895a8f33e64c530e54f0e7d"
 }

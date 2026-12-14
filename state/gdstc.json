@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-13T23:26:31.381272+00:00",
+  "last_success": "2026-12-14T15:25:49.567944+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:4993174",
     "post:4992024",
     "post:4991317",
     "post:4990958",
@@ -22,10 +23,16 @@
     "post:4985293",
     "post:4985292",
     "post:4985122",
-    "post:4984897",
-    "post:4984340"
+    "post:4984897"
   ],
   "entries": [
+    {
+      "key": "post:4993174",
+      "title": "广东省科学技术厅关于广东省2026年第五批入库科技型中小企业的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4993174.html",
+      "published": "2026-12-14T00:00:00+08:00",
+      "first_seen": "2026-12-14T15:25:49.567944+00:00"
+    },
     {
       "key": "post:4992024",
       "title": "广东省科学技术厅关于2026年省科技创新战略专项资金（科学技术奖励等）拟安排资金的公示",
@@ -517,5 +524,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "76345be675a9f5b9b9a0f15897f36f700fbef3ff1b95417bf80acb5bad325b81"
+  "feed_sha256": "fdbd27db0bf72ff45afcc9f8862a018337b0a7db3b16e69b3a0cd0088ad1db9b"
 }
