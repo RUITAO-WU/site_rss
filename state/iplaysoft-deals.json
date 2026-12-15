@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-15T04:24:57.996060+00:00",
+  "last_success": "2026-12-15T20:09:06.593158+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -219,7 +219,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "95.00",
+      "price": "105.00",
       "currency": "CNY"
     },
     "dd246c18dcfa50bf99c27d9b087c58cd8e3770b134bce7fff74d2e29fc85ab3a": {
@@ -240,7 +240,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "220.00",
+      "price": "240.00",
       "currency": "CNY"
     },
     "73f48296ad8eae30c6bc385ad1f49082f6f52f595b5426b251f7f3537258a7ce": {
@@ -309,7 +309,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "128.00",
+      "price": "115.00",
       "currency": "CNY"
     },
     "d936983d136e8feb2d72e36c55b03766f5a7a700f8a28633c5dc3ae6ee156c0e": {
@@ -325,7 +325,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "238.00",
+      "price": "208.00",
       "currency": "CNY"
     },
     "8cd9613349a46ffb56136764d3254d3983ad9b5145487ba88a2dffd364113470": {
@@ -1291,7 +1291,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "268.00",
+      "price": "249.00",
       "currency": "CNY"
     },
     "91b51f2186fe34a4315cd505750eca578c05d1259a57050f2ed2e87c250b4e35": {
@@ -1429,7 +1429,7 @@
       "note": "离线阅读 / 万本会员书听书 / 无广告",
       "device": "none",
       "kind": "tkl",
-      "price": "118.00",
+      "price": "108.00",
       "currency": "CNY"
     },
     "c06077fca3ab7019c84051a96d9af2e8e4edd88b5dade652af1683ecd7173ccc": {
@@ -1546,7 +1546,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "95.00",
+      "price": "105.00",
       "currency": "CNY"
     },
     "bf4f6809da6eb3a94db36383b6ec6a78318d4224fb7988556645c084ce551523": {
@@ -3105,7 +3105,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "169.00",
+      "price": "239.00",
       "currency": "CNY"
     },
     "8fa0328a7fac305cc234d5c1742e7160f6c62c8ceeb9de17a6394cb2333bafaf": {
@@ -4818,7 +4818,35 @@
       "title": "[降价] Sticky Password 高级版 (终身永久版)｜USD 24.97 → USD 21.00/买断",
       "link": "https://deals.iplaysoft.com/app/stickypassword",
       "summary": "同一方案上次成功观测报价 USD 24.97/买断，本次 USD 21.00/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；USD 21.00/买断；StackSocial；StackSocial；终身授权"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T20:09:06.593158+00:00",
+      "title": "[降价] 夸克网盘 SVIP 超级会员年卡｜¥128.00 → ¥115.00/年",
+      "link": "https://deals.iplaysoft.com/vip/quark",
+      "summary": "同一方案上次成功观测报价 ¥128.00/年，本次 ¥115.00/年。夸克网盘；夸克网盘 SVIP 超级会员年卡；¥115.00/年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠14天卡"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T20:09:06.593158+00:00",
+      "title": "[降价] 夸克网盘 SVIP 超级会员 2 年卡｜¥238.00 → ¥208.00/2年",
+      "link": "https://deals.iplaysoft.com/vip/quark",
+      "summary": "同一方案上次成功观测报价 ¥238.00/2年，本次 ¥208.00/2年。夸克网盘；夸克网盘 SVIP 超级会员 2 年卡；¥208.00/2年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠30天 + Keep双月卡"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T20:09:06.593158+00:00",
+      "title": "[降价] 夸克小说会员 VIP 年卡｜¥118.00 → ¥108.00/年",
+      "link": "https://deals.iplaysoft.com/vip/quark",
+      "summary": "同一方案上次成功观测报价 ¥118.00/年，本次 ¥108.00/年。夸克网盘；夸克小说会员 VIP 年卡；¥108.00/年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；小说会员；离线阅读 / 万本会员书听书 / 无广告"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T20:09:06.593158+00:00",
+      "title": "[降价] 小米电视会员年卡 + 爱奇艺年卡｜¥268.00 → ¥249.00/年",
+      "link": "https://deals.iplaysoft.com/bundle/mitv-iqiyi",
+      "summary": "同一方案上次成功观测报价 ¥268.00/年，本次 ¥249.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥249.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "653621d5c20b079813f0c7ca76d756c62f986c379f5ec90305b9681181c85cc7"
+  "feed_sha256": "f45d268e693174ee7703b02f6a85f1740735c982e7418430d27447465bf5e0e8"
 }

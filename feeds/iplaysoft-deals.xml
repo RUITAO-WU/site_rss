@@ -2,13 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml</id>
   <title>会员打折线报·新增优惠与降价</title>
-  <updated>2026-12-15T04:24:57.999323+00:00</updated>
+  <updated>2026-12-15T20:09:06.597409+00:00</updated>
   <author>
     <name>iplaysoft-deals</name>
   </author>
   <link href="https://deals.iplaysoft.com/" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/iplaysoft-deals.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:235</id>
+    <title>[降价] 小米电视会员年卡 + 爱奇艺年卡｜¥268.00 → ¥249.00/年</title>
+    <updated>2026-12-15T20:09:06.593158+00:00</updated>
+    <link href="https://deals.iplaysoft.com/bundle/mitv-iqiyi"/>
+    <summary>同一方案上次成功观测报价 ¥268.00/年，本次 ¥249.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥249.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证</summary>
+    <published>2026-12-15T20:09:06.593158+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:234</id>
+    <title>[降价] 夸克小说会员 VIP 年卡｜¥118.00 → ¥108.00/年</title>
+    <updated>2026-12-15T20:09:06.593158+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/quark"/>
+    <summary>同一方案上次成功观测报价 ¥118.00/年，本次 ¥108.00/年。夸克网盘；夸克小说会员 VIP 年卡；¥108.00/年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；小说会员；离线阅读 / 万本会员书听书 / 无广告</summary>
+    <published>2026-12-15T20:09:06.593158+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:233</id>
+    <title>[降价] 夸克网盘 SVIP 超级会员 2 年卡｜¥238.00 → ¥208.00/2年</title>
+    <updated>2026-12-15T20:09:06.593158+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/quark"/>
+    <summary>同一方案上次成功观测报价 ¥238.00/2年，本次 ¥208.00/2年。夸克网盘；夸克网盘 SVIP 超级会员 2 年卡；¥208.00/2年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠30天 + Keep双月卡</summary>
+    <published>2026-12-15T20:09:06.593158+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:232</id>
+    <title>[降价] 夸克网盘 SVIP 超级会员年卡｜¥128.00 → ¥115.00/年</title>
+    <updated>2026-12-15T20:09:06.593158+00:00</updated>
+    <link href="https://deals.iplaysoft.com/vip/quark"/>
+    <summary>同一方案上次成功观测报价 ¥128.00/年，本次 ¥115.00/年。夸克网盘；夸克网盘 SVIP 超级会员年卡；¥115.00/年；淘宝旗舰店；夸克官方旗舰店；店铺类型由编辑标记，不代表本站认证；加赠14天卡</summary>
+    <published>2026-12-15T20:09:06.593158+00:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:iplaysoft-deals:5c8fb99572f34b16ad7f9bb66d6c6dc5:231</id>
     <title>[降价] Sticky Password 高级版 (终身永久版)｜USD 24.97 → USD 21.00/买断</title>

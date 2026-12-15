@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-15T04:23:26.676605+00:00</updated>
+  <updated>2026-12-15T20:07:53.087481+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:e717cc0932b6831d155f7bc094293c7cccee79f91ca97d362d81782e695172eb</id>
+    <title>广东省科学技术厅关于第十五届中国创新创业大赛（广东赛区）暨第十四届“珠江天使杯”科技创新创业大赛评审结果的公示</title>
+    <updated>2026-12-15T20:07:44.331066+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4993965.html"/>
+    <published>2026-12-15T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:3084cff1aea7cd514d11d4291b5b9e65e56000b174b9d6cb6b54d5eb309e5cd6</id>
     <title>广东省科学技术厅关于广东省2026年第五批入库科技型中小企业的公告</title>
