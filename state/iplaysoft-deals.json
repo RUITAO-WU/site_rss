@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-14T15:28:26.535034+00:00",
+  "last_success": "2026-12-15T04:24:57.996060+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -219,7 +219,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "151.00",
+      "price": "95.00",
       "currency": "CNY"
     },
     "dd246c18dcfa50bf99c27d9b087c58cd8e3770b134bce7fff74d2e29fc85ab3a": {
@@ -240,7 +240,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "399.00",
+      "price": "220.00",
       "currency": "CNY"
     },
     "73f48296ad8eae30c6bc385ad1f49082f6f52f595b5426b251f7f3537258a7ce": {
@@ -309,7 +309,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "115.00",
+      "price": "128.00",
       "currency": "CNY"
     },
     "d936983d136e8feb2d72e36c55b03766f5a7a700f8a28633c5dc3ae6ee156c0e": {
@@ -325,7 +325,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "208.00",
+      "price": "238.00",
       "currency": "CNY"
     },
     "8cd9613349a46ffb56136764d3254d3983ad9b5145487ba88a2dffd364113470": {
@@ -676,7 +676,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "298.00",
+      "price": "388.00",
       "currency": "CNY"
     },
     "a2679d8d4731ee77be7c0348ec1fb92904a1e38d959ba6c7cfd93dab7f647e4b": {
@@ -1058,7 +1058,7 @@
       "note": "支持电脑/移动端视频修图",
       "device": "none",
       "kind": "link",
-      "price": "142.00",
+      "price": "79.00",
       "currency": "CNY"
     },
     "097e54003eafe8bfb0533e2912e8d70e6a6e2bc3a66dfe639275d7a12637ce75": {
@@ -1413,7 +1413,7 @@
       "note": "支持专业版 / 电脑端视频剪辑",
       "device": "none",
       "kind": "link",
-      "price": "145.00",
+      "price": "131.00",
       "currency": "CNY"
     },
     "819d895602a70b8fcc30e811bd3dc7eeaca7f9f8d44ab89406a657e54867498c": {
@@ -1546,7 +1546,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "151.00",
+      "price": "95.00",
       "currency": "CNY"
     },
     "bf4f6809da6eb3a94db36383b6ec6a78318d4224fb7988556645c084ce551523": {
@@ -1583,7 +1583,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "898.00",
+      "price": "808.00",
       "currency": "CNY"
     },
     "e45993f79441c1288c31dd67e6363c6140673450613cbdb0fd6f2f0ed55c2124": {
@@ -1604,7 +1604,7 @@
       "note": "支持专业版 / 电脑端视频剪辑",
       "device": "none",
       "kind": "tkl",
-      "price": "145.00",
+      "price": "131.00",
       "currency": "CNY"
     },
     "7910436725921e087487570f2bd3aa4fb2ae2ad2f63cd9ffd7c7c945a680a470": {
@@ -2812,7 +2812,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "24.97",
+      "price": "21.00",
       "currency": "USD"
     },
     "7a671434aab7480a380239f14cfcebd1f4968ab1843876ec2b266d4565b3f5cd": {
@@ -2828,7 +2828,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "129.99",
+      "price": "149.99",
       "currency": "USD"
     },
     "44a2c0a04bc9de20a9419bc94f5a3d37fc47e70de957daebff394e536ae97178": {
@@ -2844,7 +2844,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "54.97",
+      "price": "41.30",
       "currency": "USD"
     },
     "2e1146bb83421da1d343ae51ff4a32cb5d4b1a33bd457ceda02ae6ee17a3ff73": {
@@ -2860,7 +2860,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "53.96",
+      "price": "59.95",
       "currency": "USD"
     },
     "01c85225c96bd1aa80338bc38fdaf094607a49aea421c9b784ef8a7acbba738a": {
@@ -2876,7 +2876,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "125.96",
+      "price": "139.95",
       "currency": "USD"
     },
     "94fc2797b2e56927367cf6c596080598a193bb9c3ec6b1bdccd68198908f67af": {
@@ -2892,7 +2892,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "224.96",
+      "price": "249.95",
       "currency": "USD"
     },
     "e14f5f469df13431015bf890f05e05f46532e0cccb5123b5e67d65928e209830": {
@@ -2908,7 +2908,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "314.96",
+      "price": "349.95",
       "currency": "USD"
     },
     "6c4fb19b767281d759a465df5630348c1aaa15829ec62ddd8e93957e7d4a2934": {
@@ -3020,7 +3020,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "9.97",
+      "price": "12.97",
       "currency": "USD"
     },
     "5db73272941613a3fcf5d1503394d6c73eea96ab42af6fcb3eaeb8875ccf7063": {
@@ -3052,7 +3052,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "9.97",
+      "price": "12.97",
       "currency": "USD"
     },
     "80d12f3080ff99426395181cd5480a0748bdcbddba9352593998ed752f5052a2": {
@@ -3174,7 +3174,7 @@
       "note": "",
       "device": "none",
       "kind": "tkl",
-      "price": "208.00",
+      "price": "248.00",
       "currency": "CNY"
     },
     "0be3411e06914adcdca6fb88520faf7d9c89dbf372dd98a52963e20769e97d4d": {
@@ -4755,7 +4755,70 @@
       "title": "[降价] Microsoft 365 Office 办公套件订阅家庭版｜¥398.00 → ¥388.00/年",
       "link": "https://deals.iplaysoft.com/app/office",
       "summary": "同一方案上次成功观测报价 ¥398.00/年，本次 ¥388.00/年。微软 Office (Microsoft 365)；Microsoft 365 Office 办公套件订阅家庭版；¥388.00/年；APSGO 软购；APSGO 软购；家庭版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映 VIP 会员年卡 (支持移动端)｜¥151.00 → ¥95.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥151.00/年，本次 ¥95.00/年。剪映；剪映 VIP 会员年卡 (支持移动端)；¥95.00/年；淘宝旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：VIP 会员"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映 VIP 会员年卡 (支持移动端)｜¥151.00 → ¥95.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥151.00/年，本次 ¥95.00/年。剪映；剪映 VIP 会员年卡 (支持移动端)；¥95.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：VIP 会员"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映 SVIP 会员年卡 (支持电脑/移动端)｜¥399.00 → ¥220.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥399.00/年，本次 ¥220.00/年。剪映；剪映 SVIP 会员年卡 (支持电脑/移动端)；¥220.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电脑端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映团队版会员 SVIP 3人席位年卡｜¥898.00 → ¥808.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥898.00/年，本次 ¥808.00/年。剪映；剪映团队版会员 SVIP 3人席位年卡；¥808.00/年；淘宝旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；3人 / 支持电脑端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映团队版会员 SVIP 4人席位月卡｜¥145.00 → ¥131.00/月",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥145.00/月，本次 ¥131.00/月。剪映；剪映团队版会员 SVIP 4人席位月卡；¥131.00/月；淘宝旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：团队版会员 SVIP；4人 / 支持电脑端；支持专业版 / 电脑端视频剪辑"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 剪映团队版会员 SVIP 4人席位月卡｜¥145.00 → ¥131.00/月",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥145.00/月，本次 ¥131.00/月。剪映；剪映团队版会员 SVIP 4人席位月卡；¥131.00/月；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：团队版会员 SVIP；4人 / 支持电脑端；支持专业版 / 电脑端视频剪辑"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] 醒图 SVIP 会员年卡｜¥142.00 → ¥79.00/年",
+      "link": "https://deals.iplaysoft.com/vip/xingtu",
+      "summary": "同一方案上次成功观测报价 ¥142.00/年，本次 ¥79.00/年。醒图；醒图 SVIP 会员年卡；¥79.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；支持电脑/移动端视频修图"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] FileJump 网盘终身订阅永久 2TB 空间｜USD 54.97 → USD 41.30/买断",
+      "link": "https://deals.iplaysoft.com/vip/filejump",
+      "summary": "同一方案上次成功观测报价 USD 54.97/买断，本次 USD 41.30/买断。FileJump 永久网盘；FileJump 网盘终身订阅永久 2TB 空间；USD 41.30/买断；StackSocial；StackSocial；终身 2TB 容量"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-15T04:24:57.996060+00:00",
+      "title": "[降价] Sticky Password 高级版 (终身永久版)｜USD 24.97 → USD 21.00/买断",
+      "link": "https://deals.iplaysoft.com/app/stickypassword",
+      "summary": "同一方案上次成功观测报价 USD 24.97/买断，本次 USD 21.00/买断。Sticky Password；Sticky Password 高级版 (终身永久版)；USD 21.00/买断；StackSocial；StackSocial；终身授权"
     }
   ],
-  "feed_sha256": "e7f1485d3bba4bfe4c54a761efee4a6c2f6462953895a8f33e64c530e54f0e7d"
+  "feed_sha256": "653621d5c20b079813f0c7ca76d756c62f986c379f5ec90305b9681181c85cc7"
 }
