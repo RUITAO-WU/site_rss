@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-17T07:01:16.238217+00:00",
+  "last_success": "2026-12-17T14:52:40.735189+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -4848,5 +4848,5 @@
       "summary": "同一方案上次成功观测报价 ¥268.00/年，本次 ¥249.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥249.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "f94764715f58b6a0513c2f315e9fcab670a1f698c117d34c1c7eff17ee6d17fb"
+  "feed_sha256": "0eb5b1021c0789c839690d868fed532a16c38cfad70626db54f12acacdeef80f"
 }
