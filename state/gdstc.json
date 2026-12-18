@@ -2,10 +2,12 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-17T14:49:55.766701+00:00",
+  "last_success": "2026-12-18T06:23:05.444946+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:4995527",
+    "post:4995428",
     "post:4994725",
     "post:4994715",
     "post:4993965",
@@ -21,11 +23,23 @@
     "post:4986393",
     "post:4986188",
     "post:4986187",
-    "post:4984055",
-    "post:4985297",
-    "post:4985293"
+    "post:4984055"
   ],
   "entries": [
+    {
+      "key": "post:4995527",
+      "title": "广东省科学技术厅关于发布广东省大型科研仪器开放共享清单（第三批）和开放共享服务单元清单（第二批）的通告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4995527.html",
+      "published": "2026-12-18T00:00:00+08:00",
+      "first_seen": "2026-12-18T06:23:05.444946+00:00"
+    },
+    {
+      "key": "post:4995428",
+      "title": "关于广东省科学技术奖奖金免征个人所得税的温馨提示",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4995428.html",
+      "published": "2026-12-18T00:00:00+08:00",
+      "first_seen": "2026-12-18T06:23:05.444946+00:00"
+    },
     {
       "key": "post:4994725",
       "title": "广东省科学技术厅关于2026年11月广东省实验动物行政许可日常监督检查结果的公告",
@@ -545,5 +559,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "3b79cd0f54c44f1012e45ba18b2d9f1a8bae65b5092dc82d2b3cce267e6724d2"
+  "feed_sha256": "1eeb3a56ad36dfb040b2f3b820e474f4898d8fd8e706e709d46f511965c42a1a"
 }

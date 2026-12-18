@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-17T14:52:40.735189+00:00",
+  "last_success": "2026-12-18T06:25:14.899773+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -103,7 +103,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "168.00",
+      "price": "258.00",
       "currency": "CNY"
     },
     "909e834f76bebd2c6058d156d4cda94701fecd9253e90c8c9f50228e78267043": {
@@ -124,7 +124,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "268.00",
+      "price": "388.00",
       "currency": "CNY"
     },
     "50d924ea57db0f2bde7de119713ce891755bb0690b9f3c257a8676c5452f35e2": {
@@ -1360,7 +1360,7 @@
       "note": "适用于电视、手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "348.00",
+      "price": "308.00",
       "currency": "CNY"
     },
     "d5476614067f3912c99198dce5e0ba610b265a37469caa0169a35e351a30e6d5": {
@@ -4846,7 +4846,14 @@
       "title": "[降价] 小米电视会员年卡 + 爱奇艺年卡｜¥268.00 → ¥249.00/年",
       "link": "https://deals.iplaysoft.com/bundle/mitv-iqiyi",
       "summary": "同一方案上次成功观测报价 ¥268.00/年，本次 ¥249.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥249.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-18T06:25:14.899773+00:00",
+      "title": "[降价] 爱奇艺白金 VIP 会员年卡 (银河奇异果)｜¥348.00 → ¥308.00/年",
+      "link": "https://deals.iplaysoft.com/vip/iqiyi",
+      "summary": "同一方案上次成功观测报价 ¥348.00/年，本次 ¥308.00/年。爱奇艺；爱奇艺白金 VIP 会员年卡 (银河奇异果)；¥308.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；支持电视端；适用于电视、手机、电脑、平板"
     }
   ],
-  "feed_sha256": "0eb5b1021c0789c839690d868fed532a16c38cfad70626db54f12acacdeef80f"
+  "feed_sha256": "dd2108dc2605da97a2f15b5c22f887a0132571503007da71646e21c267345843"
 }

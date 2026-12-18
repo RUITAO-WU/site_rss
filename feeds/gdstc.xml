@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-17T14:50:31.779456+00:00</updated>
+  <updated>2026-12-18T06:23:30.383539+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:11aea176f7dcee205ece608dea6ee45da97aa807872f7aec438bb71733aa947b</id>
+    <title>广东省科学技术厅关于发布广东省大型科研仪器开放共享清单（第三批）和开放共享服务单元清单（第二批）的通告</title>
+    <updated>2026-12-18T06:23:05.444946+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4995527.html"/>
+    <published>2026-12-18T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:873b12630aac405b2f2fb02763dfb638a620936ab31e91960e92a4439cc3936b</id>
+    <title>关于广东省科学技术奖奖金免征个人所得税的温馨提示</title>
+    <updated>2026-12-18T06:23:05.444946+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4995428.html"/>
+    <published>2026-12-18T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:5c780afd16b9c0dfc3340b67a5321d5864f15293cad1c1b08078a2126326541d</id>
     <title>广东省科学技术厅关于2026年11月广东省实验动物行政许可日常监督检查结果的公告</title>
