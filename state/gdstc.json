@@ -2,10 +2,12 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-18T06:23:05.444946+00:00",
+  "last_success": "2026-12-18T14:38:14.568050+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5006999",
+    "post:5006998",
     "post:4995527",
     "post:4995428",
     "post:4994725",
@@ -21,11 +23,23 @@
     "post:4986746",
     "post:4986555",
     "post:4986393",
-    "post:4986188",
-    "post:4986187",
-    "post:4984055"
+    "post:4986188"
   ],
   "entries": [
+    {
+      "key": "post:5006999",
+      "title": "关于广东省2026年第八批完成异地搬迁高新技术企业的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5006999.html",
+      "published": "2026-12-18T00:00:00+08:00",
+      "first_seen": "2026-12-18T14:38:14.568050+00:00"
+    },
+    {
+      "key": "post:5006998",
+      "title": "关于广东省2026年第八批高新技术企业更名的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5006998.html",
+      "published": "2026-12-18T00:00:00+08:00",
+      "first_seen": "2026-12-18T14:38:14.568050+00:00"
+    },
     {
       "key": "post:4995527",
       "title": "广东省科学技术厅关于发布广东省大型科研仪器开放共享清单（第三批）和开放共享服务单元清单（第二批）的通告",
@@ -559,5 +573,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "1eeb3a56ad36dfb040b2f3b820e474f4898d8fd8e706e709d46f511965c42a1a"
+  "feed_sha256": "e922ce01ed498b03ed588d2100ef5a1512736d27e33dce2363a369123758b97c"
 }
