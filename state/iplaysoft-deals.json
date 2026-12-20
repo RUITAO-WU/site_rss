@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-20T06:00:46.910555+00:00",
+  "last_success": "2026-12-20T14:03:00.258597+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -1525,7 +1525,7 @@
       "note": "6TB 云网盘空间 / 云收藏 / 流畅播放",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "108.00",
       "currency": "CNY"
     },
     "0ed6757ca79632e3c8efece8707e090838594617e50bb02ae231e1fa8f828d17": {
@@ -4874,7 +4874,14 @@
       "title": "[降价] QQ 音乐会员豪华绿钻 VIP 年卡｜¥158.00 → ¥144.00/年",
       "link": "https://deals.iplaysoft.com/vip/qqmusic",
       "summary": "同一方案上次成功观测报价 ¥158.00/年，本次 ¥144.00/年。QQ 音乐；QQ 音乐会员豪华绿钻 VIP 年卡；¥144.00/年；京东旗舰店；QQ音乐官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-20T14:03:00.258597+00:00",
+      "title": "[降价] UC 会员浏览器网盘超级会员年卡 SVIP｜¥198.00 → ¥108.00/年",
+      "link": "https://deals.iplaysoft.com/vip/uc",
+      "summary": "同一方案上次成功观测报价 ¥198.00/年，本次 ¥108.00/年。UC 会员浏览器网盘；UC 会员浏览器网盘超级会员年卡 SVIP；¥108.00/年；京东旗舰店；UC旗舰店；店铺类型由编辑标记，不代表本站认证；6TB 云网盘空间 / 云收藏 / 流畅播放"
     }
   ],
-  "feed_sha256": "95ab5ef81692b9c2dc2853a743c492709e7529e0381d56c5f453d906d0eab922"
+  "feed_sha256": "e49257d9ced2a0aa0b3462cb389ca487fbfd048c236f937fe2c716a1a9eb2787"
 }
