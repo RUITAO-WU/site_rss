@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-19T14:28:18.135715+00:00",
+  "last_success": "2026-12-20T06:00:46.910555+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -1180,7 +1180,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "148.00",
+      "price": "99.00",
       "currency": "CNY"
     },
     "cff405542836546741d82219ab32b1fbb3d69dbcfa4499af1f53af04359e0d69": {
@@ -1201,7 +1201,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "208.00",
+      "price": "188.00",
       "currency": "CNY"
     },
     "5b6d6afca38cb15005dbdd881e4974add3cf173809ef8210cd27552ba87eea0d": {
@@ -1445,7 +1445,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "158.00",
+      "price": "144.00",
       "currency": "CNY"
     },
     "acd7c10675e177ff8c0b6a73fff1b216f5b752c8e2caf90748a484c50dafdc2d": {
@@ -1525,7 +1525,7 @@
       "note": "6TB 云网盘空间 / 云收藏 / 流畅播放",
       "device": "none",
       "kind": "link",
-      "price": "108.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "0ed6757ca79632e3c8efece8707e090838594617e50bb02ae231e1fa8f828d17": {
@@ -4853,7 +4853,28 @@
       "title": "[降价] 爱奇艺白金 VIP 会员年卡 (银河奇异果)｜¥348.00 → ¥308.00/年",
       "link": "https://deals.iplaysoft.com/vip/iqiyi",
       "summary": "同一方案上次成功观测报价 ¥348.00/年，本次 ¥308.00/年。爱奇艺；爱奇艺白金 VIP 会员年卡 (银河奇异果)；¥308.00/年；京东旗舰店；爱奇艺会员旗舰店；店铺类型由编辑标记，不代表本站认证；支持电视端；适用于电视、手机、电脑、平板"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-20T06:00:46.910555+00:00",
+      "title": "[降价] 芒果 TV 会员年卡｜¥148.00 → ¥99.00/年",
+      "link": "https://deals.iplaysoft.com/vip/mgtv",
+      "summary": "同一方案上次成功观测报价 ¥148.00/年，本次 ¥99.00/年。芒果 TV；芒果 TV 会员年卡；¥99.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-20T06:00:46.910555+00:00",
+      "title": "[降价] 芒果 TV 全屏会员年卡 (支持电视端)｜¥208.00 → ¥188.00/年",
+      "link": "https://deals.iplaysoft.com/vip/mgtv",
+      "summary": "同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。芒果 TV；芒果 TV 全屏会员年卡 (支持电视端)；¥188.00/年；京东旗舰店；芒果tv会员旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：全屏会员；支持电视端"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-20T06:00:46.910555+00:00",
+      "title": "[降价] QQ 音乐会员豪华绿钻 VIP 年卡｜¥158.00 → ¥144.00/年",
+      "link": "https://deals.iplaysoft.com/vip/qqmusic",
+      "summary": "同一方案上次成功观测报价 ¥158.00/年，本次 ¥144.00/年。QQ 音乐；QQ 音乐会员豪华绿钻 VIP 年卡；¥144.00/年；京东旗舰店；QQ音乐官方旗舰店；店铺类型由编辑标记，不代表本站认证"
     }
   ],
-  "feed_sha256": "86b4923a68d72c4022730c78ce93206b031c87f8a5044ba00b9688200b60fa4a"
+  "feed_sha256": "95ab5ef81692b9c2dc2853a743c492709e7529e0381d56c5f453d906d0eab922"
 }
