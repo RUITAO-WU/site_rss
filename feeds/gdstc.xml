@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-21T00:34:05.014515+00:00</updated>
+  <updated>2026-12-21T07:00:55.352765+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:992956775a472bf21e26901c821306dd343f9e85f51a4b02cc5641f4d1439be4</id>
+    <title>广东省科学技术厅关于公开征求《广东省科学技术厅业务主管和行业管理科技类社会组织管理办法（试行）》（征求意见稿）意见的公告</title>
+    <updated>2026-12-21T07:00:45.605177+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5007309.html"/>
+    <published>2026-12-21T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:522d6bb096184f721a676a67d5b4a7c21781ddcc6909eaeb0144f0dbbb1bc85e</id>
     <title>关于广东省2026年第八批完成异地搬迁高新技术企业的公告</title>

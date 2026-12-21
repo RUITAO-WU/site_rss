@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-21T00:33:57.635670+00:00",
+  "last_success": "2026-12-21T07:00:45.605177+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5007309",
     "post:5006999",
     "post:5006998",
     "post:4995527",
@@ -22,10 +23,16 @@
     "post:4987098",
     "post:4986746",
     "post:4986555",
-    "post:4986393",
-    "post:4986188"
+    "post:4986393"
   ],
   "entries": [
+    {
+      "key": "post:5007309",
+      "title": "广东省科学技术厅关于公开征求《广东省科学技术厅业务主管和行业管理科技类社会组织管理办法（试行）》（征求意见稿）意见的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5007309.html",
+      "published": "2026-12-21T00:00:00+08:00",
+      "first_seen": "2026-12-21T07:00:45.605177+00:00"
+    },
     {
       "key": "post:5006999",
       "title": "关于广东省2026年第八批完成异地搬迁高新技术企业的公告",
@@ -573,5 +580,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "226506d15bdefea91d82b7cfe527658867be5baaac75f956f14f5f0abbc30f0b"
+  "feed_sha256": "b716fc74eb0bd3dfd74c71ba60c0ab08971eae535ea82c18b6ca8df6d44e1731"
 }
