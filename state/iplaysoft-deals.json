@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-20T14:03:00.258597+00:00",
+  "last_success": "2026-12-21T00:00:59.200797+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -989,7 +989,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "168.00",
+      "price": "178.00",
       "currency": "CNY"
     },
     "0f038a9f17e4e13c77a6139b5896bbf3c89b995e9164dc72f8822bc5f88c01c7": {
@@ -1010,7 +1010,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "318.00",
+      "price": "348.00",
       "currency": "CNY"
     },
     "8aaffcf1824955d5f35a7d3f36a71247ed88780137e6f7758536fe23af3e11dd": {
@@ -1291,7 +1291,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "249.00",
+      "price": "268.00",
       "currency": "CNY"
     },
     "91b51f2186fe34a4315cd505750eca578c05d1259a57050f2ed2e87c250b4e35": {
@@ -4883,5 +4883,5 @@
       "summary": "同一方案上次成功观测报价 ¥198.00/年，本次 ¥108.00/年。UC 会员浏览器网盘；UC 会员浏览器网盘超级会员年卡 SVIP；¥108.00/年；京东旗舰店；UC旗舰店；店铺类型由编辑标记，不代表本站认证；6TB 云网盘空间 / 云收藏 / 流畅播放"
     }
   ],
-  "feed_sha256": "e49257d9ced2a0aa0b3462cb389ca487fbfd048c236f937fe2c716a1a9eb2787"
+  "feed_sha256": "5627b3751f38c36e8c3ba064d9084e98334cc25c65548f730b45eb0fcedbca53"
 }
