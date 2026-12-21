@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-21T07:02:40.971647+00:00",
+  "last_success": "2026-12-21T17:31:12.474917+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -729,7 +729,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "423.00",
+      "price": "369.00",
       "currency": "CNY"
     },
     "8eaf698a35ad98aee7d76cd82d5eaf9764c261849f67f78a732e4eb7bccf0b7f": {
@@ -2812,7 +2812,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "21.00",
+      "price": "24.97",
       "currency": "USD"
     },
     "7a671434aab7480a380239f14cfcebd1f4968ab1843876ec2b266d4565b3f5cd": {
@@ -2828,7 +2828,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "149.99",
+      "price": "129.99",
       "currency": "USD"
     },
     "44a2c0a04bc9de20a9419bc94f5a3d37fc47e70de957daebff394e536ae97178": {
@@ -2844,7 +2844,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "41.30",
+      "price": "54.97",
       "currency": "USD"
     },
     "2e1146bb83421da1d343ae51ff4a32cb5d4b1a33bd457ceda02ae6ee17a3ff73": {
@@ -2860,7 +2860,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "59.95",
+      "price": "53.96",
       "currency": "USD"
     },
     "01c85225c96bd1aa80338bc38fdaf094607a49aea421c9b784ef8a7acbba738a": {
@@ -2876,7 +2876,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "139.95",
+      "price": "125.96",
       "currency": "USD"
     },
     "94fc2797b2e56927367cf6c596080598a193bb9c3ec6b1bdccd68198908f67af": {
@@ -2892,7 +2892,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "249.95",
+      "price": "224.96",
       "currency": "USD"
     },
     "e14f5f469df13431015bf890f05e05f46532e0cccb5123b5e67d65928e209830": {
@@ -2908,7 +2908,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "349.95",
+      "price": "314.96",
       "currency": "USD"
     },
     "6c4fb19b767281d759a465df5630348c1aaa15829ec62ddd8e93957e7d4a2934": {
@@ -3020,7 +3020,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "12.97",
+      "price": "9.97",
       "currency": "USD"
     },
     "5db73272941613a3fcf5d1503394d6c73eea96ab42af6fcb3eaeb8875ccf7063": {
@@ -3052,7 +3052,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "12.97",
+      "price": "9.97",
       "currency": "USD"
     },
     "80d12f3080ff99426395181cd5480a0748bdcbddba9352593998ed752f5052a2": {
@@ -4881,7 +4881,63 @@
       "title": "[降价] UC 会员浏览器网盘超级会员年卡 SVIP｜¥198.00 → ¥108.00/年",
       "link": "https://deals.iplaysoft.com/vip/uc",
       "summary": "同一方案上次成功观测报价 ¥198.00/年，本次 ¥108.00/年。UC 会员浏览器网盘；UC 会员浏览器网盘超级会员年卡 SVIP；¥108.00/年；京东旗舰店；UC旗舰店；店铺类型由编辑标记，不代表本站认证；6TB 云网盘空间 / 云收藏 / 流畅播放"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Windows 11 Home 家庭版终身永久激活码｜USD 12.97 → USD 9.97/买断",
+      "link": "https://deals.iplaysoft.com/app/windows11",
+      "summary": "同一方案上次成功观测报价 USD 12.97/买断，本次 USD 9.97/买断。Windows 11；Windows 11 Home 家庭版终身永久激活码；USD 9.97/买断；StackSocial；StackSocial；家庭版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Windows 11 Pro 专业版终身永久激活码｜USD 12.97 → USD 9.97/买断",
+      "link": "https://deals.iplaysoft.com/app/windows11",
+      "summary": "同一方案上次成功观测报价 USD 12.97/买断，本次 USD 9.97/买断。Windows 11；Windows 11 Pro 专业版终身永久激活码；USD 9.97/买断；StackSocial；StackSocial；专业版"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Koofr 终身永久订阅 1TB 空间｜USD 149.99 → USD 129.99/买断",
+      "link": "https://deals.iplaysoft.com/vip/koofr",
+      "summary": "同一方案上次成功观测报价 USD 149.99/买断，本次 USD 129.99/买断。Koofr 永久网盘；Koofr 终身永久订阅 1TB 空间；USD 129.99/买断；StackSocial；StackSocial；1TB 容量"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] 得到听书+电子书联合会员年卡｜¥423.00 → ¥369.00/年",
+      "link": "https://deals.iplaysoft.com/vip/dedao",
+      "summary": "同一方案上次成功观测报价 ¥423.00/年，本次 ¥369.00/年。得到电子书；得到听书+电子书联合会员年卡；¥369.00/年；京东旗舰店；得到旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Scramble 网盘终身永久订阅 2TB 空间｜USD 59.95 → USD 53.96/买断",
+      "link": "https://deals.iplaysoft.com/vip/scramble",
+      "summary": "同一方案上次成功观测报价 USD 59.95/买断，本次 USD 53.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 2TB 空间；USD 53.96/买断；StackSocial；StackSocial；终身 2TB 容量"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Scramble 网盘终身永久订阅 6TB 空间｜USD 139.95 → USD 125.96/买断",
+      "link": "https://deals.iplaysoft.com/vip/scramble",
+      "summary": "同一方案上次成功观测报价 USD 139.95/买断，本次 USD 125.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 6TB 空间；USD 125.96/买断；StackSocial；StackSocial；终身 6TB 容量"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Scramble 网盘终身永久订阅 12TB 空间｜USD 249.95 → USD 224.96/买断",
+      "link": "https://deals.iplaysoft.com/vip/scramble",
+      "summary": "同一方案上次成功观测报价 USD 249.95/买断，本次 USD 224.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 12TB 空间；USD 224.96/买断；StackSocial；StackSocial；终身 12TB 容量"
+    },
+    {
+      "kind": "drop",
+      "at": "2026-12-21T17:31:12.474917+00:00",
+      "title": "[降价] Scramble 网盘终身永久订阅 20TB 空间｜USD 349.95 → USD 314.96/买断",
+      "link": "https://deals.iplaysoft.com/vip/scramble",
+      "summary": "同一方案上次成功观测报价 USD 349.95/买断，本次 USD 314.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 20TB 空间；USD 314.96/买断；StackSocial；StackSocial；终身 20TB 容量"
     }
   ],
-  "feed_sha256": "bd3513dfdd1d440d977bf4bc0065bc2eba0d50a00aeac703ec2fcea257604aa3"
+  "feed_sha256": "e0ccadb89c3e1cc4a2276f292659af33ede359ce9bc5a10aabaa7d79a40c1026"
 }
