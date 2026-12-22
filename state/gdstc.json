@@ -2,10 +2,13 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-22T07:26:23.590343+00:00",
+  "last_success": "2026-12-22T15:30:26.007700+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5008312",
+    "post:5008301",
+    "post:5008191",
     "post:5007309",
     "post:5006999",
     "post:5006998",
@@ -20,12 +23,30 @@
     "post:4990958",
     "post:4990200",
     "post:4988422",
-    "post:4987098",
-    "post:4986746",
-    "post:4986555",
-    "post:4986393"
+    "post:4987098"
   ],
   "entries": [
+    {
+      "key": "post:5008312",
+      "title": "广东省科学技术厅关于2026—2027年度广东省重点领域研发计划“低空与商业航天”专项申报指南社会反馈意见吸收采纳情况的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008312.html",
+      "published": "2026-12-22T00:00:00+08:00",
+      "first_seen": "2026-12-22T15:30:26.007700+00:00"
+    },
+    {
+      "key": "post:5008301",
+      "title": "广东省科学技术厅关于2027年中央引导地方科技发展资金（软科学）拟安排资金的公示",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008301.html",
+      "published": "2026-12-22T00:00:00+08:00",
+      "first_seen": "2026-12-22T15:30:26.007700+00:00"
+    },
+    {
+      "key": "post:5008191",
+      "title": "关于广东省2026年拟认定技术先进型服务企业名单的公示",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008191.html",
+      "published": "2026-12-22T00:00:00+08:00",
+      "first_seen": "2026-12-22T15:30:26.007700+00:00"
+    },
     {
       "key": "post:5007309",
       "title": "广东省科学技术厅关于公开征求《广东省科学技术厅业务主管和行业管理科技类社会组织管理办法（试行）》（征求意见稿）意见的公告",
@@ -580,5 +601,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "dcc445e98d7d6fb99bf85d88db9c7c818c16a2045c423424fd19f193a45c0b5e"
+  "feed_sha256": "0e9a4b2d8356d4ba11b0e48dc2fbbf0aa03983bb08cd97c8e6e7c6e88b200f87"
 }

@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-22T07:28:11.863944+00:00",
+  "last_success": "2026-12-22T15:32:30.228228+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -1328,7 +1328,7 @@
       "note": "适用于电视、手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "268.00",
+      "price": "288.00",
       "currency": "CNY"
     },
     "e8e52decf2fab2711f1e3ec53b37afdd946a0776488d639e2684710a36ee169a": {
@@ -2152,7 +2152,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "65.00",
+      "price": "68.00",
       "currency": "CNY"
     },
     "0516a7740e3b07e1900fd80e17f350984e939cd52c285c3f4e053567880d0fe6": {
@@ -2168,7 +2168,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "218.00",
       "currency": "CNY"
     },
     "9401324c6a8de26797d81851a63256777f6e1af6b1f3c99f21bc37d54d6ea32d": {
@@ -4939,5 +4939,5 @@
       "summary": "同一方案上次成功观测报价 USD 349.95/买断，本次 USD 314.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 20TB 空间；USD 314.96/买断；StackSocial；StackSocial；终身 20TB 容量"
     }
   ],
-  "feed_sha256": "53a43a99f047dcb02347e8ebdc38c6cdc4c6f5304c715d36f56cb8a70bc6fbc3"
+  "feed_sha256": "93ce42498db832aecadef3734699f834d8f6361959b89efeb6a9228df932a810"
 }

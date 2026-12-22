@@ -2,13 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-22T07:26:28.183795+00:00</updated>
+  <updated>2026-12-22T15:30:37.382456+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:331474f1edcf9987cc7304d179ac66350ec5c71ab8659d9241b07504234d8ef5</id>
+    <title>广东省科学技术厅关于2026—2027年度广东省重点领域研发计划“低空与商业航天”专项申报指南社会反馈意见吸收采纳情况的公告</title>
+    <updated>2026-12-22T15:30:26.007700+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008312.html"/>
+    <published>2026-12-22T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:50b9ffcf1e6b8ac397dd743c9d2f051b61ca816ee397ee2e9f47f16ddc5f97dc</id>
+    <title>广东省科学技术厅关于2027年中央引导地方科技发展资金（软科学）拟安排资金的公示</title>
+    <updated>2026-12-22T15:30:26.007700+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008301.html"/>
+    <published>2026-12-22T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:1a612b3ec0d8a1489ee8f75dfee39def0900a06f214224a06c405ed4f6054f0d</id>
+    <title>关于广东省2026年拟认定技术先进型服务企业名单的公示</title>
+    <updated>2026-12-22T15:30:26.007700+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5008191.html"/>
+    <published>2026-12-22T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:992956775a472bf21e26901c821306dd343f9e85f51a4b02cc5641f4d1439be4</id>
     <title>广东省科学技术厅关于公开征求《广东省科学技术厅业务主管和行业管理科技类社会组织管理办法（试行）》（征求意见稿）意见的公告</title>
