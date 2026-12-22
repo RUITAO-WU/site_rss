@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-21T17:33:21.350280+00:00</updated>
+  <updated>2026-12-22T07:30:20.002964+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:2f3e419486eaba74075bb7b850716f294f64fc036594be8ead34d44aedc97ed7</id>
+    <title>深圳市科技创新局关于发布深圳市2026年第2批科技计划项目（非基础研究类）验收结论的通知</title>
+    <updated>2026-12-22T07:30:04.183057+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13121569.html"/>
+    <published>2026-12-22T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:1ba76ebfe7498c7db52012107fba897507384d36f0737e7515666c9c4663ba14</id>
     <title>深圳市科技创新局关于转发国家重点研发计划“放射性同位素及药物体系性攻关”重点专项等9个项目申报指南的通知</title>
