@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-23T07:00:18.360050+00:00",
+  "last_success": "2026-12-23T15:29:42.197134+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -4939,5 +4939,5 @@
       "summary": "同一方案上次成功观测报价 USD 349.95/买断，本次 USD 314.96/买断。Scramble 永久网盘；Scramble 网盘终身永久订阅 20TB 空间；USD 314.96/买断；StackSocial；StackSocial；终身 20TB 容量"
     }
   ],
-  "feed_sha256": "b99ede95c262f883e8404e2e0c0612fe32ca2076a54fb3dc272e7f78ef6e7462"
+  "feed_sha256": "3d7996e05a60b8117bf389ed14cb81cb4bdec1f3e805acd058a60df667ce5022"
 }
