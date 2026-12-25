@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-24T15:21:27.421796+00:00</updated>
+  <updated>2026-12-25T07:31:06.328991+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:b87cdbf0e7618959c43a23fbab58af578f92d438a33cae3fe4165280ebed2b45</id>
+    <title>广东省基础与应用基础研究基金委员会关于2026年度广东省基础与应用基础研究基金省市联合基金（粤穗、粤莞、粤惠、粤江、南沙）拟立项项目的公示</title>
+    <updated>2026-12-25T07:30:59.874983+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5009476.html"/>
+    <published>2026-12-25T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:a7b770d75a41a75710db64a1fa4e84cf01d6c62963d9833e8360fcfabdd2a7c0</id>
     <title>广东省科学技术厅关于公开征求《粤港澳联合实验室建设管理办法（试行）》（征求意见稿）意见的公告</title>

@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-24T15:21:16.077252+00:00",
+  "last_success": "2026-12-25T07:30:59.874983+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5009476",
     "post:5009361",
     "post:5008312",
     "post:5008301",
@@ -22,10 +23,16 @@
     "post:4992024",
     "post:4991317",
     "post:4990958",
-    "post:4990200",
-    "post:4988422"
+    "post:4990200"
   ],
   "entries": [
+    {
+      "key": "post:5009476",
+      "title": "广东省基础与应用基础研究基金委员会关于2026年度广东省基础与应用基础研究基金省市联合基金（粤穗、粤莞、粤惠、粤江、南沙）拟立项项目的公示",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5009476.html",
+      "published": "2026-12-25T00:00:00+08:00",
+      "first_seen": "2026-12-25T07:30:59.874983+00:00"
+    },
     {
       "key": "post:5009361",
       "title": "广东省科学技术厅关于公开征求《粤港澳联合实验室建设管理办法（试行）》（征求意见稿）意见的公告",
@@ -608,5 +615,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "7b7f0c8f34ca8acc7ce72517f3d18b465031a3e8b0c85a3a16f7a0111751fd7f"
+  "feed_sha256": "7a2b42680670c85f6e46f4c1a9c0d0042a86d4f1238a10e7bc1c64c822275edc"
 }
