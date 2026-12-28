@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-28T07:53:20.732056+00:00</updated>
+  <updated>2026-12-28T18:27:08.194922+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:74ca8b367aac82d2380673890f09664a3c2f9f09f9260d80e36b2c8bc599059c</id>
+    <title>广东省科学技术厅关于转发全国高新技术企业认定管理工作领导小组办公室对广东省认定机构2026年认定报备的高新技术企业进行备案的公示名单的通知</title>
+    <updated>2026-12-28T18:27:00.390637+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5010870.html"/>
+    <published>2026-12-28T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:3496683bfb89c320fb92265a55a7f354f5820484d34b0b3480ec97f794a31aac</id>
     <title>广东省科学技术厅关于2027年度广东省重点领域研发计划“岭南中医药现代化”专项申报指南社会反馈意见吸收采纳情况的公告</title>

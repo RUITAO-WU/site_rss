@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-28T07:55:03.423532+00:00",
+  "last_success": "2026-12-28T18:28:32.728962+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -591,7 +591,7 @@
       "note": "适用于手机、电脑、平板",
       "device": "none",
       "kind": "link",
-      "price": "138.00",
+      "price": "198.00",
       "currency": "CNY"
     },
     "e82bc80af18ec1366c3de007ffb81b4085bcc1dc4bdf1721df4522f7980ec2a2": {
@@ -3192,6 +3192,59 @@
       "kind": "link",
       "price": "258.00",
       "currency": "CNY"
+    },
+    "501ea376bb4ef5ec954f58df50c2e30aa49d12af041539adfbfd14e98aa7a15f": {
+      "product_url": "https://deals.iplaysoft.com/vip/qqmusic",
+      "product": "QQ 音乐",
+      "option_id": "offer-40-ggrMsF",
+      "title": "QQ 音乐会员豪华绿钻 VIP 年卡",
+      "period": "/年",
+      "channel": "京东旗舰店",
+      "store": "QQ音乐官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "mobile",
+      "kind": "link",
+      "price": "138.00",
+      "currency": "CNY"
+    },
+    "3bcd2005d31bcafe51836f7f57e4e3cc13aa5a7534299bff6d356c6fae2fab2e": {
+      "product_url": "https://deals.iplaysoft.com/vip/youku",
+      "product": "优酷视频",
+      "option_id": "offer-24-sbSEpi",
+      "title": "优酷 VIP 会员年卡",
+      "period": "/年",
+      "channel": "京东旗舰店",
+      "store": "优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [],
+      "badge": "",
+      "note": "",
+      "device": "none",
+      "kind": "link",
+      "price": "128.00",
+      "currency": "CNY"
+    },
+    "40dd3061caa524e46a2e478ec05ac1c0734f55551d7c05b39cdce38e92990336": {
+      "product_url": "https://deals.iplaysoft.com/vip/youku",
+      "product": "优酷视频",
+      "option_id": "offer-25-Z26cju",
+      "title": "优酷 SVIP 会员年卡 / 酷喵 支持电视端",
+      "period": "/年",
+      "channel": "京东旗舰店",
+      "store": "优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证",
+      "specs": [
+        [
+          "会员等级",
+          "SVIP 超级会员"
+        ]
+      ],
+      "badge": "支持电视端",
+      "note": "",
+      "device": "none",
+      "kind": "link",
+      "price": "208.00",
+      "currency": "CNY"
     }
   },
   "events": [
@@ -4972,7 +5025,28 @@
       "title": "[降价] 小米电视会员年卡 + 爱奇艺年卡｜¥268.00 → ¥258.00/年",
       "link": "https://deals.iplaysoft.com/bundle/mitv-iqiyi",
       "summary": "同一方案上次成功观测报价 ¥268.00/年，本次 ¥258.00/年。小米影视 × 爱奇艺；小米电视会员年卡 + 爱奇艺年卡；¥258.00/年；京东旗舰店；小米影视会员旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-12-28T18:28:32.728962+00:00",
+      "title": "[新增优惠] QQ 音乐会员豪华绿钻 VIP 年卡｜¥138.00/年",
+      "link": "https://deals.iplaysoft.com/vip/qqmusic",
+      "summary": "QQ 音乐；QQ 音乐会员豪华绿钻 VIP 年卡；¥138.00/年；京东旗舰店；QQ音乐官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-12-28T18:28:32.728962+00:00",
+      "title": "[新增优惠] 优酷 VIP 会员年卡｜¥128.00/年",
+      "link": "https://deals.iplaysoft.com/vip/youku",
+      "summary": "优酷视频；优酷 VIP 会员年卡；¥128.00/年；京东旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "new",
+      "at": "2026-12-28T18:28:32.728962+00:00",
+      "title": "[新增优惠] 优酷 SVIP 会员年卡 / 酷喵 支持电视端｜¥208.00/年",
+      "link": "https://deals.iplaysoft.com/vip/youku",
+      "summary": "优酷视频；优酷 SVIP 会员年卡 / 酷喵 支持电视端；¥208.00/年；京东旗舰店；优酷会员官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电视端"
     }
   ],
-  "feed_sha256": "2bdb2c8b6b8de614a11aae0d6a8096e38f328d05dd8abc3df4a90c415bd54ba3"
+  "feed_sha256": "a8bf3315a98f691a1dd693658d370962b36b7189f66ee54eceee1f4600dfd9e1"
 }

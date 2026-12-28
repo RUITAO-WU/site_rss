@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-28T07:53:12.016219+00:00",
+  "last_success": "2026-12-28T18:27:00.390637+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5010870",
     "post:5010693",
     "post:5009476",
     "post:5009361",
@@ -22,10 +23,16 @@
     "post:4993965",
     "post:4993174",
     "post:4992024",
-    "post:4991317",
-    "post:4990958"
+    "post:4991317"
   ],
   "entries": [
+    {
+      "key": "post:5010870",
+      "title": "广东省科学技术厅关于转发全国高新技术企业认定管理工作领导小组办公室对广东省认定机构2026年认定报备的高新技术企业进行备案的公示名单的通知",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5010870.html",
+      "published": "2026-12-28T00:00:00+08:00",
+      "first_seen": "2026-12-28T18:27:00.390637+00:00"
+    },
     {
       "key": "post:5010693",
       "title": "广东省科学技术厅关于2027年度广东省重点领域研发计划“岭南中医药现代化”专项申报指南社会反馈意见吸收采纳情况的公告",
@@ -622,5 +629,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "2b7d8851fef08b5b48b8943a4be9ea26256a7eaa3c43faa463ddb1468e95485f"
+  "feed_sha256": "233e270df5630245fc1cbdd0213faeb6ead0ba5520de2b3b51a1739e81d913db"
 }
