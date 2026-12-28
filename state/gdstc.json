@@ -2,10 +2,11 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-27T15:00:01.350190+00:00",
+  "last_success": "2026-12-28T07:53:12.016219+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5010693",
     "post:5009476",
     "post:5009361",
     "post:5008312",
@@ -22,10 +23,16 @@
     "post:4993174",
     "post:4992024",
     "post:4991317",
-    "post:4990958",
-    "post:4990200"
+    "post:4990958"
   ],
   "entries": [
+    {
+      "key": "post:5010693",
+      "title": "广东省科学技术厅关于2027年度广东省重点领域研发计划“岭南中医药现代化”专项申报指南社会反馈意见吸收采纳情况的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5010693.html",
+      "published": "2026-12-28T00:00:00+08:00",
+      "first_seen": "2026-12-28T07:53:12.016219+00:00"
+    },
     {
       "key": "post:5009476",
       "title": "广东省基础与应用基础研究基金委员会关于2026年度广东省基础与应用基础研究基金省市联合基金（粤穗、粤莞、粤惠、粤江、南沙）拟立项项目的公示",
@@ -615,5 +622,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "2664c4b263fe2ecf05fd6d4e785ebbd20487b77f8b3fed457d79d5ce4d47f4a7"
+  "feed_sha256": "2b7d8851fef08b5b48b8943a4be9ea26256a7eaa3c43faa463ddb1468e95485f"
 }

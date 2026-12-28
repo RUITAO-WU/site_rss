@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml</id>
   <title>深圳市科技创新局·通知公告</title>
-  <updated>2026-12-27T15:04:31.960141+00:00</updated>
+  <updated>2026-12-28T07:57:23.164255+00:00</updated>
   <author>
     <name>sz-stic</name>
   </author>
   <link href="https://stic.sz.gov.cn/xxgk/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/sz-stic.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:sz-stic:a9f94cf3ac0acd767b25e2c7275f671650b7292afa9f78896272236d4cfb343a</id>
+    <title>关于深圳市高新技术企业联合总部大厦2026年第7批创新型产业用房拟入驻名单的公示</title>
+    <updated>2026-12-28T07:57:11.022157+00:00</updated>
+    <link href="https://stic.sz.gov.cn/xxgk/tzgg/content/post_13130703.html"/>
+    <published>2026-12-28T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:sz-stic:f33e7499c260a6ba59bd5b73047eb7cf7bef8f5c3a0f36fb2459cf8312b9c141</id>
     <title>深圳市科技创新局关于2026年度深圳市重点实验室组建资助项目拟资助项目的公示</title>
