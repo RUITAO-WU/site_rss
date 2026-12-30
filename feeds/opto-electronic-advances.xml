@@ -1,0 +1,389 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://ruitao-wu.github.io/site_rss/feeds/opto-electronic-advances.xml</id>
+  <title>Opto-Electronic Advances</title>
+  <updated>2026-12-30T12:06:58.214189+00:00</updated>
+  <author>
+    <name>opto-electronic-advances</name>
+  </author>
+  <link href="https://www.oejournal.org/oea/en/" rel="alternate"/>
+  <link href="https://ruitao-wu.github.io/site_rss/feeds/opto-electronic-advances.xml" rel="self"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260171</id>
+    <title>High-repetition-rate projection multiphoton lithography for large-area sub-micron 3D printing</title>
+    <updated>2026-12-14T03:10:17+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260171"/>
+    <summary>Savvas Papamakarios, Maria Manousidaki, Michalis Stavrou, David Gray, Maria Farsari
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260171
+
+High-resolution lithographic techniques remain limited by low volumetric throughput, hindering the scalable fabrication of complex 3D micro- and nanostructures. Here, we present a high-speed Digital Micromirror Device (DMD)-based projection 3D printing platform built around a compact, high-power femtosecond fiber laser with MHz repetition-rate capability and a custom compressor module for spatiotemporal beam shaping. In this architecture, the pulse is spectrally stretched to introduce spatial chirp and recompressed at the focal plane, producing temporally compressed, high-peak-intensity excitation within the fabrication plane. This enables strong axial confinement, suppresses out-of-focus polymerization, and allows uniform projection through a DMD without the hardware limitations typically associated with amplifier-related systems. We further optimize the photoinitiator formulation to establish a thermally stable processing window for rapid fabrication, preventing thermal accumulation that degrades structural integrity. Under optimized conditions, the platform achieves a high throughput of 2.3 × 106 addressed projection elements per second and 21.6 mm3/h with sub-micron features below 400 nm, and a 280 nm height-tuning resolution. Its performance is demonstrated through large-area two-layer planar grids and uniform micropillar arrays. These results establish MHz-capable spatiotemporally shaped projection lithography as a practical route toward scalable manufacturing of high-resolution micro-optical components and functional 3D micro-architectures.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260371</id>
+    <title>There’s more room in every pixel for holographic encryption</title>
+    <updated>2026-12-10T10:35:06+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260371"/>
+    <summary>Zhikai Zhou, Sicong Wang, Zhipeng Yu, Xiangping Li
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260371
+
+Optical holography offers a promising approach to secure information encoding, yet conventional approaches remain susceptible to iterative decryption attacks. Now, Peng et al. introduce pixel-resolved vectorial holography to expand the dimensions of optical encryption. Their approach uses a vectorial optical pen to control the position, polarization, and orbital angular momentum (OAM) of individual focal spots, encoding plaintext characters as ASCII codes distributed across the optical field. To unlock the message, a matching vector vortex beam must simultaneously reproduce the correct OAM order and polarization state, revealing the encoded digits for subsequent ASCII decoding. By harnessing multiple optical degrees of freedom at the pixel level, this approach opens up more room for secure, high-dimensional holographic encryption.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260192</id>
+    <title>Ultrasensitive laser spectroscopy gas sensing based on a quartz tuning fork with novel topological configuration</title>
+    <updated>2026-12-03T08:56:36+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260192"/>
+    <summary>Shunda Qiao, Zhen Zhang, Bangyu Liu, Ziheng Lv, Ying He, Haiyue Sun, Xiyang Zhi, Yongkang Dong, Angelo Sampaolo, Vincenzo Spagnolo, Yufei Ma
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260192
+
+In this paper, a quartz tuning fork (QTF) with novel H-shaped topological configuration was designed and integrated into quartz-enhanced laser spectroscopy (QELS) as the detector. This QTF features a symmetric double-ended four prongs architecture, enhancing mechanical stability and mode confinement and effectively suppressing spurious vibrations. For the H-shaped QTF, benefiting from the advantage of double-ended synchronous resonance, the response to tiny excitation was enhanced through vibrational coupling between the prongs. Meanwhile, the stress distribution and piezoelectric charge generation regions were also expanded. These improvements synergistically enhance the QTF effective piezoelectric response, thereby promoting the detection performance of QELS. Based on this H-shaped QTF, research was conducted on two QELS technologies: quartz-enhanced photoacoustic spectroscopy (QEPAS) and light-induced thermoelastic spectroscopy (LITES). For the QEPAS system, owing to its unique geometry, the H-shaped QTF enabled a double-pass excitation configuration, which enhanced the detection performance by a factor of 4.45 over a standard QTF; additionally, a novel compound cavity enhancement technique was proposed and further increased the gas detection sensitivity by 312 times, achieving a minimum detection limit (MDL) of 7 ppb. For the LITES system, two demodulation methods were adopted. With the second-harmonic demodulation method, the H-shaped QTF improved the detection performance by 9.43 times compared with the standard QTF, and achieved a MDL of 20 ppb. The heterodyne demodulation method enhanced the system response speed by a factor of 18 compared with the second-harmonic approach. Through systematic experiments, it was verified that the H-shaped QTF exhibits remarkable detection performance in QELS, delivering new direction to drive the innovative design and realize performance breakthroughs of high-performance quartz-based sensing components.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260139</id>
+    <title>Dynamics of transverse spin and longitudinal fields of cylindrical vector beams in optically active media</title>
+    <updated>2026-11-17T01:19:07+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260139"/>
+    <summary>Yuanyang Xie, Alexey V. Krasavin, Anatoly V. Zayats, Andrei Afanasev
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260139
+
+Due to the inhomogeneous polarisation across the beam profile, cylindrical vector beams interact with optically active media in a complex manner. Here, we analyse evolution of polarisation of cylindrical vector beams propagating in an isotropic optically active medium. After identifying polarisation normal modes of three-dimensional electromagnetic fields, we predict periodic inter-conversion between the azimuthally- and radially-polarised beams accompanied by rotation of the transverse optical spin and pulsing longitudinal field during the propagation. Theory and simulations are validated by experimental observations. The observed effects may have important implications for imaging in biological chiral media, enhanced chiral sensing and enantioselective spectroscopy, nonlinear optics in chiral media, and generally enhanced spin-orbit coupling and nanoscale vector field engineering.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260369</id>
+    <title>Mid-infrared and terahertz dual-comb spectroscopy: from laboratory precision to practical sensing</title>
+    <updated>2026-11-05T06:50:30+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260369"/>
+    <summary>Lei Dong
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260369
+
+Despite remarkable advances in spectral resolution and measurement speed, translating mid-infrared and terahertz dual-comb spectroscopy into practical sensing systems remains challenging. In a recent review, Wan and colleagues provide a comprehensive assessment of emerging dual-comb technologies, highlighting the fundamental trade-offs among spectral coverage, acquisition speed, sensitivity and system complexity. Their analysis underscores the importance of integrating coherent light sources, efficient detection and robust signal processing. Future progress will increasingly depend on system-level optimization rather than improvements in individual performance metrics alone.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260092</id>
+    <title>Electrically-driven zoom lens based on liquid-controlled metasurface</title>
+    <updated>2026-11-04T02:10:46+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260092"/>
+    <summary>Chao Liu, Rong-Qiang Li, Yi Zheng, Xiao-Ke Lu, Hao-Ran Zhang, Dong-Xu Yu, Yu-Cheng Lin, Pei-Xuan Wu, Xing-Yi Li, Yao-Guang Ma, Qiong-Hua Wang
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260092
+
+Driven by the demand for miniaturized and multifunctional optical systems, zoom metalenses have emerged as a forefront topic in the photonics field. Due to the unique operating band, rapid zooming capability, and ultra-thin architecture, NIR zoom metalenses significantly enhance the imaging adaptability, dynamic focusing adaptability, and multifunctional integration of the system in complex environments, showing significant promise for urgent NIR applications, including LiDAR, biomedical imaging, and security surveillance. However, existing NIR zoom metalenses suffer from performance trade-offs—they fail to simultaneously fulfill multiple desirable characteristics, including large zoom range, continuous zoom capability, fast tuning speed, non-mechanical actuation, and structural simplicity. Here, we propose an electrically tunable liquid-controlled zoom metalens (LCZM) operating at 940 nm by integrating a specially developed liquid lens and a metalens. Benefiting from the ultrahigh absolute transmittance at 940 nm, high focus phase stability, and large zoom range of the liquid lens, the LCZM achieves a continuous zoom range from 10.8 to 19.6 mm and a zoom ratio of 1.65×. The liquid lens module exhibits a fast response time of 75 ms under a 0–80 V voltage step, and such response speed ensures the rapid tuning of the integrated LCZM. Moreover, the integrated architecture also eliminates design complexity and mechanical movement. The proposed LCZM demonstrates strong potential for transformative applications in high-speed, high-resolution NIR imaging systems, LiDAR, biomedical imaging, and more.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260160</id>
+    <title>Ag-to-Cu template conversion enables sharp red emission from (Cu,Ag)–In–Ga–S quantum dots with unity quantum yield</title>
+    <updated>2026-10-13T07:48:43+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260160"/>
+    <summary>Yuri Kim, Seunghyeok Ryu, Zeeshan Latif, Yang-Hee Kim, Beomgyu Kim, Ideun Choo, Sunghyun Park, Heesun Yang
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260160
+
+Cu-based I–III–VI quantum dots (QDs) have long been constrained by defect-dominated emission, limiting narrowband, high-efficiency red output. Here we report a template-conversion strategy that transforms sharp-emissive Ag–In–Ga–S (AIGS) nanocrystals into (Cu,Ag)–In–Ga–S ((C,A)IGS) cores via post-synthetic Ag-to-Cu cation exchange, yielding excitonic red emission at 629 nm with a small Stokes shift (60 meV) and a narrow linewidth (41 nm). Sequential shell growth produces (C,A)IGS/GaSx/ZnS heterostructures with unity photoluminescence (PL) quantum yield and linewidth down to 37 nm. The ZnS outer shell suppresses oxidation-driven reconstruction of GaSx, enabling near-complete PL retention under thermal aging (85 °C) and markedly improved UV stability, corroborated by nearly invariant Ga 3d and S 2p X-ray photoelectron spectroscopy features after UV exposure. As color converters, these (C,A)IGS QDs outperform red InP/ZnSe/ZnS benchmarks, delivering 24%–52% higher blue absorption and 30%–44% higher blue-to-red color-conversion efficiency at identical loadings. Finally, (C,A)IGS QDs-based electroluminescent devices demonstrate pure red emission, reaching a maximum luminance of 14007 cd/m2 and an external quantum efficiency up to 13.8%.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260166</id>
+    <title>Surrogate-guided conditional generative adversarial network for generative design of 3D-printable terahertz holographic metasurfaces</title>
+    <updated>2026-09-30T06:59:12+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260166"/>
+    <summary>Manxu Lv, Zhikai Hu, Zhichuan Xie, Huizhen Feng, Dongping Zhang, Manna Gu, Chee Leong Tan, Bo Fang, Yongxing Jin, Ying Tian, Xufeng Jing
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260166
+
+Terahertz metasurface holography requires unit cells with prescribed complex transmission responses and sufficient compatibility with practical fabrication processes. For elementary low-bit phase quantization at 0.1 THz, conventional parameter sweeping of simple geometries remains an effective and reliable approach. However, when the design objective is extended from a single phase state to simultaneous consideration of complex transmission matching, transmission amplitude, structural connectivity, and fabrication-related geometric constraints, the design problem becomes a constrained multi-objective inverse-design task. Here, we propose a generative-model-assisted inverse-design framework for 3D-printable terahertz metasurface unit cells. The framework combines a VGG-based surrogate model with a modified WGAN-GP generator. The surrogate model maps binary unit-cell patterns to the real and imaginary parts of the transmission coefficient, while the generator produces candidate structures conditioned on target complex transmission responses. A surrogate-assisted physical-response loss and a content regularization loss are introduced to guide the generated patterns toward both the desired transmission response and the constrained structural distribution. The generated unit cells are then selected according to target phase states and assembled into 1-bit, 2-bit, and 3-bit holographic metasurface arrays using phase distributions obtained by the Gerchberg–Saxton algorithm. Model evaluation shows improved generation stability compared with tested baseline models, with a mean absolute error of approximately 0.06, an average accuracy above 0.95, and an average coefficient of determination of approximately 0.96 after convergence. Ceramic 3D printing and 0.1 THz holographic experiments further demonstrate that the generated structures can support terahertz holographic imaging, especially for 1-bit and 2-bit designs. The 3-bit experiment shows that higher-bit phase quantization is more sensitive to accumulated design, fabrication, array-level, and experimental uncertainties, highlighting the need for improved design-to-experiment error control in future high-bit designs. This work provides a fabrication-aware generative inverse-design workflow for terahertz metasurface holography and clarifies both its potential and current fabrication-related limitations.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2027.260038</id>
+    <title>Scalable photonic crystal scintillators for high-performance X-ray imaging in photon-starved regimes</title>
+    <updated>2026-09-21T05:05:42+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2027.260038"/>
+    <summary>Yao Zhu, Chentao Li, Sijun Cao, Junan Lai, Peng He, Qiang Wang, Xiong Xiao, Kaifeng Liu, Yuchong Ding, Peng Feng
+
+Vol. 10 · Issue 1 · DOI 10.29026/oea.2027.260038
+
+High-density inorganic scintillators play a pivotal role in X-ray imaging owing to their strong stopping power and efficient emission in the visible regime. However, their practical performance is fundamentally constrained by refractive-index mismatch, which traps a large fraction of generated photons through total internal reflection. Although photonic crystal structures offer a promising route for enhancing light extraction, scalable large-area integration onto scintillator substrates remains a significant challenge. Here, we propose a scalable self-assembly-based fabrication strategy for large-area photonic crystal scintillators, enabling the formation of a 25-mm-scale continuous PS-nanosphere PhC monolayer with locally verified HCP packing on the scintillator surface. The resulting photonic crystal facilitates momentum compensation via Bragg diffraction, thereby coupling confined guided wave modes to free-space radiation. Under X-ray excitation, this diffraction-mediated extraction mechanism experimentally yields a 4.64-fold enhancement in light output and a 13 dB improvement in signal-to-noise ratio for radiographic imaging. The measurable gain in detection sensitivity suggests this scalable fabrication strategy is a promising approach for high-performance X-ray detection in photon-starved applications, including low-dose medical diagnostics and security screening.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260088</id>
+    <title>Near-infrared lensless holographic microscopy on a standard sensor for label-free mesoscale imaging in multiple scattering</title>
+    <updated>2026-09-21T01:26:41+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260088"/>
+    <summary>Emilia Wdowiak, Piotr Arcab, Mikołaj Rogalski, Anna Chwastowicz, Paweł Matryba, Małgorzata Lenarcik, Julianna Winnik, Piotr Zdańkowski, Maciej Trusiak
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260088
+
+Lensless in-line digital holographic microscopy (LDHM) uniquely offers mesoscale, label-free recovery of amplitude and phase in weakly scattering samples, yet it quickly fails in thick and turbid specimens due to multiple scattering and attenuation. We propose near-infrared (NIR) LDHM with operating wavelength range considerably extended up to the silicon-cutoff (~1100 nm) on a standard board-level CMOS sensor. Using tissue-mimicking phantoms and resolution targets, we quantitatively investigate reconstruction performance and show that switching from visible to NIR illumination substantially improves the robustness of conventional LDHM to multiple scattering, with amplitude features remaining resolvable through phantom layers up to ~1.4 mm at 1100 nm compared to only ~350 µm in the visible. Despite a low detector quantum efficiency (0.19% at 1100 nm), robust reconstructions are obtained under low-photon-budget acquisition. We further report that increasing the sample-sensor distance can improve lateral resolution by up to twofold under multiple scattering, consistent with reduced influence of strongly scattered light on hologram formation. Finally, we demonstrate wide-field, label-free, amplitude-phase imaging of thick uncleared mouse tissues, resolving internal structure in brain and liver slices up to ~250 µm and ~60 µm, respectively. These results establish NIR-LDHM as a hardware-minimal detection approach for mesoscale label-free imaging in-and-through complex media, with clear relevance to biophotonics and computational microscopy.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.250297</id>
+    <title>3D-printed copper water cooling system assisted fabrication of 10.6-μm high-power CO₂ laser resistance reflectors</title>
+    <updated>2026-09-11T02:55:38+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.250297"/>
+    <summary>Hongfei Jiao, Binbin Jiang, Xinshang Niu, Yifan Wang, Dongdong Li, Jun Yu, Xiaochuan Ji, Jingjing Xia, Jinlong Zhang, Xinbin Cheng, Zhanshan Wang
+
+Vol. 9 · Issue 9 · DOI 10.29026/oea.2026.250297
+
+The rapid advance of high-power CO2 laser systems is urgently calling the innovation of laser beam reflectors with a high laser-induced damage threshold (LIDT) above 10000 W/cm2 for their stable operation in extreme conditions. In this work, we integrated a 3D-printed copper water-cooling system (laser powder bed fusion fabricated) with a multilayer coating technique to promote the LIDT of 10.6 μm reflectors, surface modification using electron beam evaporation ion beam assisted deposition (IAD) of Cu films, and 10.6 μm reflective films of 3251 nm in thickness (800 nm-Ge/699 nm-ZnS/779 nm-Ge/863 nm-ZnS/100 nm-Au/10 nm-Cr). After integration of a water-cooling system, the surface temperature upon of 5093 W/cm2 drops 53% (45.00 °C vs. 84.20 °C) and the LIDT increased by 60% (8488 ± 127 to 13581 ± 203 W/cm2), demonstrating a performance enhancement while reflectance of &gt;99.50% at 45°. Cu-modified layer’s high thermal conductivity (401 W/(m·K)) suppresses thermal accumulation, thermal deformation peak-to-valley falls from 12292 nm (1.16 λ) to 3082 nm (0.29 λ). While keeping the reflective multi-layer and just changing of the 1st-layer coating, Cu-modified layer is found to exhibit superior thermal dissipation properties over Ni-modified layer. This work is instructive regarding for realizing better thermal control of reflectors for high-power laser-containing high-end equipment such as EUV lithography.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260295</id>
+    <title>Integrated optical transceivers: from advances to deployment</title>
+    <updated>2026-09-10T03:24:20+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260295"/>
+    <summary>Changhao Han, Linjie Zhou
+
+Vol. 9 · Issue 9 · DOI 10.29026/oea.2026.260295
+
+The rapid growth of artificial intelligence and high-performance computing is imposing increasingly stringent demands on the bandwidth density, latency, and energy efficiency of data movement. In a recent review, Peng Yan and colleagues provide a systematic overview of integrated optical transceivers, covering their architectural evolution, key transmitter and receiver technologies, integration approaches, and emerging applications. By relating device and circuit technologies to transceiver architectures and target applications, the review offers an integrated perspective on optical interfaces spanning pluggable modules, co-packaged optics, and optical input/output. Future progress will increasingly rely on cross-layer co-design, scalable manufacturing, thermal management, testing, and interface standardization.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260133</id>
+    <title>Self-supervised high-pixel-resolution reconstruction for single-pixel imaging via measurement decoupling</title>
+    <updated>2026-09-08T09:02:04+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260133"/>
+    <summary>Qihang Liang, Xin Xu, Jia Wu, Zichao Wei, Shovit A. Gupta, Jinyong Wang, Kun Li, Xiaoxi Chen, Pinghe Wang, Fake Lu, Guohua Shi
+
+Vol. 9 · Issue 12 · DOI 10.29026/oea.2026.260133
+
+Single-pixel imaging (SPI) is constrained by the optical resolving power of the imaging system and the limitations of its sampling mechanism, making high-pixel-resolution (HPR) imaging difficult to achieve and leading to degradation in structural details in reconstructed images. In this work, we propose a self-supervised SPI reconstruction method. The method can directly generate a target HPR image using a neural network, and then downsample it to the measurement-pixel-resolution (MPR) grid for optimization. By imposing consistency constraints on the network in the measurement domain via the SPI physical model, it enables convergent reconstruction of HPR images without external supervision. Based on this framework, the dependency between physical MPR grid and the target reconstruction space is decoupled, allowing the algorithm to recover HPR images from low-resolution MPR data and alleviating the information representation limitation caused by the constrained MPR dimension. Simulation and experimental results demonstrate that the proposed method achieves stable reconstruction performance, preserves fine structural details effectively, and outperforms several existing methods in both visual quality and quantitative metrics, providing an effective imaging solution for applications such as biomedical imaging.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260017</id>
+    <title>Femtosecond laser inscribed 3D optical chirality</title>
+    <updated>2026-09-08T08:22:03+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260017"/>
+    <summary>Qingchuan Ye, Han Zhu, Bo Wu, Lingrui Chu, Bin Zhang, Shengqiang Zhou, Saulius Juodkazis, Feng Chen
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260017
+
+Chiral materials, owing to their unique capability to differentiate between spin states of light for their generation as well as detection and due to spin-orbit conversion of angular momentum, have garnered interest in photonic integrated circuits, optical sensing, and quantum optics. Yet, realizing large-scale, parameter-tunable, and cost-effective chiral nanostructures in inorganic crystals remains challenging. Metallic nanoparticles, widely used in various optical applications, offer a promising pathway. Their subwavelength field enhancement, arising from localized surface plasmon resonance, magnifies the absorption differences introduced by chiral configurations and enables rapid, large-area, precisely defined, and controllable in-situ system evolution under external electromagnetic excitation. Here, we present a novel strategy to generate optical chirality solely by manipulating encapsulated nanoparticles using femtosecond laser pulses and forming rotationally arranged nanoparticles within the yttrium aluminum garnet (YAG) lattice. Laser-induced symmetry breaking endows nanostructures inscribed in the 3D volume of the crystal with chiral optical responses that can be tailored from the visible to the near-infrared spectral range and are reproducible along two mutually orthogonal directions. The parameterizable and customizable chiral crystals enabled by this approach hold strong promise for diverse photonics fields including quantum photonics, paving the way for brand new applications of direct write laser nanolithography.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260163</id>
+    <title>Statistical SERS spectroscopy based on concentration-encoded intensity distributions for deep-learning-assisted quantitation</title>
+    <updated>2026-08-28T13:06:03+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260163"/>
+    <summary>Meng Zhang, Hui Ding, Luyuan Xie, Chaowei Sun, Shiyu Zhang, Yue Wei, Di Zheng, Ferruccio Pisanello, Longkun Yang, Hongxing Xu, Zhipeng Li
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260163
+
+Reliable quantitative SERS analysis is limited by strong intensity fluctuations arising from stochastic molecule-substrate-light interactions. Here, we reveal that SERS intensity distributions carry concentration-dependent statistical information, exhibiting a characteristic evolution from an asymmetric long-tailed profile at low concentration to a nearly symmetric Gaussian-like pattern at high concentration. This concentration-dependent evolution originates from stochastic molecular adsorption at plasmonic “hot spots” and can be reproduced by Poisson-statistics-based Monte Carlo simulations. On this basis, we propose a statistical SERS strategy for concentration-level quantitation, in which concentration-encoded intensity distribution patterns are identified using a ResNet4 deep learning model. Accurate concentration identification of R6G is achieved, and the generality of this method is further demonstrated by the analysis of methamphetamine in methanol, thiram in bean sprout extract, and rosiglitazone maleate in serum. These results transform intrinsic SERS intensity fluctuations from a limitation of conventional intensity-based quantitation into useful statistical fingerprints, which certainly deepens our understanding about the stochastic nature of SERS and provides a new route toward reliable SERS quantitation for chemical and biological analysis.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260060</id>
+    <title>Learning from hybrid bright-dark field imaging for resolution-enhanced digital pathology</title>
+    <updated>2026-08-28T13:05:38+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260060"/>
+    <summary>Runjie Huang, Runnan Zhang, Xiyu Chen, Yefeng Shu, Wenjian Chen, Kun Gui, Kehui Wang, Jiasong Sun, Juergen W. Czarske, Chao Zuo
+
+Vol. 9 · Issue 10 · DOI 10.29026/oea.2026.260060
+
+High-throughput whole-slide imaging (WSI) confronts a trade-off between scanning speed and optical resolution, rendering low-numerical-aperture objectives inadequate for resolving critical microstructures. Computational resolution enhancement offers an alternative; however, the ill-posedness of single-image resolution enhancement leads to over-smoothed reconstructions or hallucinations, undermining clinical reliability. We present HBDF-RE, a hybrid bright-field and dark-field resolution enhancement framework that exploits complementary physical contrast to constrain the reconstruction problem. A single dark-field acquisition, enriched with high-frequency scattering information inaccessible to conventional bright-field imaging, serves as a reference that reduces the solution space and guides reconstruction from low-resolution bright-field inputs. HBDF-RE integrates multimodal feature fusion, spatial attention, and joint spatial-frequency domain optimization to preserve global tissue morphology while recovering fine textural details. Experimental results demonstrate a 2.1× enhancement in resolution (from 950 nm to 445 nm), a 3.2 dB improvement in PSNR (Peak Signal-to-Noise Ratio), and an 84% reduction in reconstruction artifacts compared with representative single-image resolution enhancement methods. Importantly, in large-scale AI-assisted cervical cancer screening, HBDF-RE-reconstructed images yield an 11.14% improvement in diagnostic sensitivity, with pronounced gains in clinically ambiguous lesion categories. These results establish HBDF-RE as a physically grounded and clinically reliable resolution enhancement paradigm for digital pathology, offering a pathway toward next-generation WSI and computer-aided diagnosis.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260099</id>
+    <title>Ultrawide-angle diffraction-limited 2D beam steering via hybrid integrated metasurface-photonic circuit</title>
+    <updated>2026-08-24T09:59:42+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260099"/>
+    <summary>Zhiping He, Luigi Ranno, Padraic Burns, Fan Yang, Hung-I Lin, Maarten R.A. Peters, Hanyu Zheng, Rui Chen, Yi Ji Tan, Chuanyu Lian, Nathan Dostart, Hyun Jung Kim, Carlos Ríos, Tian Gu, Juejun Hu
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260099
+
+Two-dimensional (2D) wide field-of-view (FOV) beam steering is a key enabling capability for emerging free-space optical systems, including inter-satellite optical links, airborne LiDAR, point-to-point optical wireless communications, and collaborative robotic platforms. These applications require rapid acquisition and tracking across both azimuth and elevation; architectures that offer wide scanning in only one dimension while maintaining limited coverage in the orthogonal direction constrain link availability, coverage uniformity, and system agility. Here, we demonstrate a chip-scale platform for ultrawide-angle, diffraction-limited 2D beam steering based on hybrid integration of a silicon photonic integrated circuit (PIC) and an optical metasurface. A free-form micro-optical reflector efficiently transforms the guided waveguide mode into an expanded free-space beam that illuminates an analytically optimized ultrawide-FOV metasurface. The integrated system achieves a measured FOV exceeding 160° while maintaining diffraction-limited beam quality over a broad angular range at telecom wavelengths. This hybrid PIC-metasurface architecture provides a compact and scalable route to high-quality 2D beam steering and establishes a practical pathway toward integrated optical projectors for space-based optical communications and other applications requiring agile, wide-angle, high-fidelity beam control.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260107</id>
+    <title>Topology transfer from vortex electrons to structured radiation via guided Cherenkov emission: orbital angular momentum and polarization skyrmions</title>
+    <updated>2026-08-18T09:40:50+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260107"/>
+    <summary>Sun-Hong Min, Matlabjon Sattorov, Dongpyo Hong, Jin Pyung Kim, Ohjoon Kwon, Ilsung Cho, Seonmyeong Kim, Inkeun Baek, Seunghyuk Park, Young Joon Yoo, Sang Yoon Park
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260107
+
+A topology-transfer interface from vortex electrons to structured electromagnetic radiation is experimentally realized in the 15–25 GHz microwave/millimeter-wave regime, enabling simultaneous readout of orbital and polarization topology. Guided Cherenkov emission in an all-metal slow-wave structure maps the prepared vortex-electron charge ℓe onto the radiated-field orbital angular momentum content, with the intensity-weighted mean \langle ℓ\rangle following ℓe and Var(ℓ) quantifying residual modal broadening. The transfer is validated by off-axis fork-hologram interferometry, phase-retrieval modal decomposition, and q-plate analysis of the helicity-resolved shift Δℓ ≈ 2. Full-Stokes polarimetry reconstructs the vector field and yields a cumulative skyrmion number approaching unity within a fixed analysis window. The measured angle-frequency distributions follow guided Frank-Tamm kinematics and agree with Cherenkov selection rules for vortex beams. Although the present implementation is performed in the GHz regime, the mechanism is governed by guided dispersion and phase matching rather than by a specific spectral band. These results establish guided Cherenkov emission as an electron-to-field topology-transfer platform for structured-radiation generation, with implications for structured-light photonics, simultaneous scalar and vectorial topology readout, and noninvasive diagnosis of vortex-electron states.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260135</id>
+    <title>Reconfigurable SERS platform based on magnetization-controlled self-assembly of magnetic nanoparticles on NdFeB composite substrate</title>
+    <updated>2026-08-11T07:14:03+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260135"/>
+    <summary>Na Gao, Liu Wang, Xifeng Li, Mingxuan Wang, Sheng Li, Chenpeng Zhang, Stefanos Mourdikoudis, Guangchao Zheng, Mingli Wang
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260135
+
+Constructing surface-enhanced Raman scattering (SERS) substrates using magnetic control strategies is a common approach for the development of SERS-efficient tools. However, one persistent challenge lies in how to regulate the spatial coupling between the target analyte carrier and the plasmonic hot spots, in order to maximize the SERS enhancement activity. This study proposes a magnetic-field-controlled composite SERS substrate strategy, through regulating the spatial distribution of the target molecule carriers, to realize its coupling with the plasmon hot spot. This method allows to elaborate a NdFeB/PS/Ag composite structure as the plasmonic substrate, using Fe3O4@SiO2@Ag (FSA) magnetic nanoparticles as the target molecule. By regulating the magnetic state of NdFeB magnetic sheets and optimizing the magnetization gradient, the spatial distribution state of FSA magnetic nanoparticles can be controlled. Meanwhile, based on the differences in magnetic field distribution at different positions on the NdFeB substrate, the regional control of SERS signals can be achieved. The finite element analysis method was also used to further verify the experimental results. Thanks to the advantages of differentiated signal distribution brought by magnetic field regulation, this system is expected to be applied to the actual detection of environmental pollutants, harmful substances in food, and biomarkers.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260048</id>
+    <title>Coupled integrated photonic quantum memristors using a single photon source made of a colour center</title>
+    <updated>2026-07-31T07:20:33+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260048"/>
+    <summary>Alessio Baldazzi, Roy Philip George Konnoth Ancel, Sebastiano Guaraldo, Ivan Fattori, Xuan Chen, Ziad Abi Akar, Regis Deturche, Stefano Azzini, Christophe Couteau, Lorenzo Pavesi
+
+Vol. 9 · Issue 10 · DOI 10.29026/oea.2026.260048
+
+Photonic quantum memristors provide a measurement-induced route to nonlinear and history-dependent quantum dynamics. Experimental demonstrations have so far focused on isolated devices or simple cascaded devices configurations. Here, we experimentally realize and characterize a network of two coupled photonic quantum memristors with crossed feedback, implemented on a silicon nitride photonic integrated circuit and fed by a room-temperature single-photon source based on a silicon-vacancy color center SiV− in a nanodiamond. Each memristor consists of an integrated Mach-Zehnder interferometer whose transfer function is adaptively updated by photon detection events on another memristor, thus generating novel non-Markovian input-output dynamics with an enhanced memristive behaviour compared to single devices. In particular, we report inter-memristor input-output hysteresis curves exhibiting larger form factors and displaying self-intersecting loops, respectively revealing marked bistability and self-intersecting hysteresis geometry. Furthermore, numerical simulations show how these features emerge from the interplay between memory depth and relative input phase, for both intra- and inter-memristor input-output relations. We experimentally test the performance of our system in the NARMA task. Our results establish coupled integrated photonic quantum memristors as scalable nonlinear building blocks and highlight their potential for implementing compact quantum neuromorphic and reservoir computing architectures.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260071</id>
+    <title>Deep-learning-assisted label-free single-cell identification and sorting using femtosecond laser fabricated microfluidic surface-enhanced Raman scattering (SERS) chips with plasmonic ring-shaped nanostructure arrays</title>
+    <updated>2026-07-30T02:58:34+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260071"/>
+    <summary>Shi Bai, Kun Fang, Jingtian Hu, Ying Ma, Kazunari Ozasa, Shota Kawabata, Yoshihiro Ito, Anming Hu, Koji Sugioka
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260071
+
+Accurate and efficient isolation and recovery of interest cells allow detailed analyses of cellular function, growth and culture, and gene-expression profiling of cells within heterogeneous populations. We developed a novel microfluidic surface-enhanced Raman scattering (SERS) chip capable of performing deep-learning assisted, label-free single-cell identification and sorting. Because both high sensitivity and spatially uniform resolution of the SERS substrate are critical for label-free cell sorting, laser near-field reduction of Au ions, which enables precision fabrication beyond optical diffraction limits, was employed to fabricate periodic plasmonic nanostructure arrays. The fabricated SERS substrates exhibited high analytical sensitivity (analytical enhancement factor: ~106) and uniform spatial enhancement (relative standard deviation: ~2%) with a spatial resolution of ~185 nm. We demonstrate for the first time the importance of high spatial resolution in achieving label-free cell identification with high accuracy (~96.2%) and AI classification sensitivity (~97.1% recall) using deep-learning-based analysis of Raman mappings. The utility of the fabricated system in cell sorting was confirmed by integrating it into a functionalized microfluidic device for cancer-cell sorting. The results could be used to guide future research on the design and development of non-invasive, efficient cell-sorting techniques with potential applications in clinical diagnostics and precision medicine.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260069</id>
+    <title>Laser-induced biocompatible molybdenum dioxide for versatile wearable bioelectronics</title>
+    <updated>2026-07-30T02:48:17+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260069"/>
+    <summary>Jiayan Li, Zimo Cai, Yuyu Hou, Huayong Yang, Inkyu Park, Geng Yang, Kaichen Xu
+
+Vol. 9 · Issue 11 · DOI 10.29026/oea.2026.260069
+
+Molybdenum dioxide (MoO2), a transition metal oxide known for its exceptional electrical conductivity, photothermal sensitivity, and biocompatibility, is traditionally synthesized via hydrothermal methods that suffer from long reaction cycles, harsh environments, and limited patternability. Herein, an ambient-condition, in-situ laser-induced photothermal reduction of MoO3 to MoO2 is realized by exploiting a tailored precursor ink and localized laser irradiation. The intense photothermal heat facilitates the reduction of MoO3 by the reductant, synchronously driving the structural phase transition and compact sintering. The resulting MoO2 exhibits outstanding electrical conductivity (up to 1.42 × 105 S/m) while maintaining competitive biocompatibility. As typical demonstrations, the laser-induced MoO2 is seamlessly integrated into wearable bioelectronics for multifunctional applications, ranging from electro-/photo-thermal therapy to wireless electrophysiological signal monitoring (e.g., surface electromyography and electrocardiogram). This work affords a scalable, energy-efficient route for manufacturing high-performance transition metal oxide-based flexible electronics.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260076</id>
+    <title>Spectrally encoded diffractive optical unclonable functions using graphene zone plates</title>
+    <updated>2026-07-23T08:27:57+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260076"/>
+    <summary>Geon Mo Kim, Yun Ji Hwang, Teajong Hwang, Seo Jun Yoon, Chengyi Li, Seong Chan Jun
+
+Vol. 9 · Issue 10 · DOI 10.29026/oea.2026.260076
+
+Diffractive photonic structures exhibit high-dimensional, device-specific variability arising from coherent interference, wavelength-dependent phase accumulation, and fabrication-induced disorder. These properties have motivated increasing interest in optical physical unclonable functions (O-PUFs); however, converting analog optical responses into compact and repeatable binary representations suitable for practical authentication remains challenging. In this work, we address this limitation using graphene diffractive zone plates (GDZPs) combined with a vision transformer-based model. Rather than compensating for diffractive chromatic aberration, we exploit the wavelength-dependent focusing behavior of GDZPs as an additional optical challenge dimension. Under multi-wavelength excitation with predefined RGB power ratios, the devices generate spatial-spectral diffraction patterns shaped by device geometry, material dispersion, and inherent fabrication variations, enabling spectrally programmable optical readout. A self-attention-based encoder captures global diffraction features and maps the optical responses into a compact 64-dimensional representation, from which stable 16-bit binary response units are extracted through statistical thresholding and reliability-based bit selection. Experimental evaluation demonstrates highly repeatable binary response units, near-random cross-configuration Hamming-distance behavior, low configuration-level error estimates, and clear separability across spectral challenge conditions. These results establish a proof-of-concept spectral-challenge GDZP-transformer pipeline that converts structured diffractive optical responses into repeatable and composable binary response units, highlighting the potential of programmable spectral-spatial optical authentication.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260199</id>
+    <title>Photonic neuromorphic computing: from device classification to system reality</title>
+    <updated>2026-07-14T08:09:45+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260199"/>
+    <summary>Lorenzo Pavesi
+
+Vol. 9 · Issue 8 · DOI 10.29026/oea.2026.260199
+
+Integrated photonic neural networks promise to relieve the bandwidth, latency and energy limits of electronic artificial-intelligence hardware by computing directly with light. In a recent review, Han, Shen, Gu and Zhang organize the field around photonic synapses, neurons and memristors, and map these devices onto coherent, wavelength-parallel, diffractive and reservoir-computing architectures. This News &amp; Views argues that the review is most valuable when read as both a device classification and a reminder that practical neuromorphic photonics must be judged at full-system scale.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.250290</id>
+    <title>Comprehensive review of distributed acoustic sensing technology: principles, configurations, applications and emerging trends</title>
+    <updated>2026-07-10T07:25:57+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.250290"/>
+    <summary>Arnaldo Leal-Junior, Mariana Silveira, Stanislav Kepak, Jan Nedoma, Radek Martinek, Carlos Marques
+
+Vol. 9 · Issue 10 · DOI 10.29026/oea.2026.250290
+
+In recent years, distributed acoustic sensing (DAS) has been a preferred choice in many practical applications due to its versatility and the possibility of using existing infrastructure. This paper presents a thorough review on DAS technology of all aspects of such sensing system. The review includes a market overview demonstrating the increasing trend in DAS market size (projected to USD 7.8 billion by 2030), focused on implementation in different fields. Then, the operation principles, fundamentals and theoretical background of the DAS systems are analyzed and compared in terms of different approaches. In addition, the myriads of DAS applications proposed in recent years are reviewed. Thereafter, current limitations and drawbacks of DAS are discussed and emerging technologies to address such drawbacks are analyzed in terms of benefits and future challenges for the next generation of DAS technology. This review paper’s unique value is to comprehensively cover all aspects of DAS technology, from its theoretical basis and first laboratory demonstrations to practical implementation covering tens of kilometers. Such review can be used as a roadmap for DAS applications and to understand the application and implementation of ϕ-OTDR systems with critical perspective of the new possibilities of the next generation of DAS systems.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260036</id>
+    <title>Spatiotemporal beam stirring in a multicore fiber</title>
+    <updated>2026-06-22T06:22:21+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260036"/>
+    <summary>Alena Y. Kolesnikova, Mikhail D. Gervaziev, Nikita V. Bochkarev, Denis S. Kharenko, Evgeniy V. Podivilov, Sergey A. Babin
+
+Vol. 9 · Issue 9 · DOI 10.29026/oea.2026.260036
+
+Multicore fibers (MCFs) are perspective for telecommunications, sensing, imaging, and laser technologies. Here, the effect of spatiotemporal beam stirring between weakly coupled cores is observed for sub-nanosecond narrowband pulses of several kW peak power propagating in ~10 m long 7-core fiber, for the first time to our knowledge. In contrast to the low-power domain where the output power distribution in the cores is random with large fluctuations sensitive to fiber disturbances, at high power of the input pulse injected in the central core the output power becomes equalized between the cores with fluctuations reduced to &lt;5% being insensitive to disturbances. Similar behavior is observed in cut-back experiments showing that equi-partition is approached at a distance of ~5 m. The performed modeling describes well the experimental results and clarifies mechanisms of the new effect caused by a large nonlinear phase shift changing along the pulse and thereby resulting in statistical averaging over the pulse length of multidirectional power transfer processes between cores, thus leading to the robust equilibrium (equi-partitition for hexagonal MCF topology). At the same time, the combined output beam measured in a far field takes a stable bell-shaped profile instead of speckled beam at low powers, similar to the beam self-cleaning effect in multimode fibers.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260001</id>
+    <title>Video-rate wavefront capture and replay via single-shot reference-free measurement: toward holographic telepresence</title>
+    <updated>2026-06-12T07:20:23+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260001"/>
+    <summary>Minwook Kim, Chansuk Park, Chulmin Oh, KyeoReh Lee, Herve Hugonnet, YongKeun Park
+
+Vol. 9 · Issue 8 · DOI 10.29026/oea.2026.260001
+
+We present a reference-free holographic telepresence framework that captures and replays the complex optical wavefront of a three-dimensional scene from a single intensity speckle measurement. A pre-characterized geometric phase diffuser encodes the incident field into a deterministic speckle pattern, enabling reference-free acquisition through a calibrated, invertible forward model. The wavefront is recovered via scattering-matrix inversion with smoothed amplitude flow and Nesterov acceleration, and directly projected onto a spatial light modulator for holographic replay. This measurement-driven pipeline eliminates interferometric reference beams and multi-frame acquisition, enabling single-shot operation at video rate (~28 fps) with sub-gigabit bandwidth. We experimentally demonstrate volumetric refocusing and dynamic three-dimensional reconstruction, confirming that the recovered field preserves physically consistent propagation behavior. Although image quality is currently limited by coherent speckle, both experiments and simulations show systematic improvement with temporal averaging and system scaling. These results establish real-time, measurement-based wavefront capture and replay as a viable and complementary approach to model-based holographic telepresence.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.260126</id>
+    <title>From device metrics to information fidelity: reframing nanophotonic biosensing through mode–interface–measurement–decision</title>
+    <updated>2026-06-10T03:23:21+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.260126"/>
+    <summary>Mengyao Li, Jiaming Lyu
+
+Vol. 9 · Issue 10 · DOI 10.29026/oea.2026.260126
+
+Nanophotonic biosensors have evolved from surface plasmon resonance systems into a broad class of platforms that includes localized plasmonic nanostructures, surface-enhanced Raman spectroscopy, metasurfaces, and metamaterial-enabled biosensors. However, the field continues to be characterized primarily by device-level metrics, such as sensitivity, linewidth, quality factor, and limit of detection, which do not fully capture practical performance in biological environments. In this work, we argue that nanophotonic biosensing should instead be understood as a system-level process of information transfer. To formalize this perspective, we introduce a four-layer framework based on Mode, Interface, Measurement, and Decision (MIMD). Using this framework, we reinterpret representative advances across major nanophotonic biosensing platforms and show that progress depends not only on stronger optical enhancement, but also on improved coordination across the entire sensing chain. We further propose that the next stage of the field should be guided by layered sensing architectures that integrate robust linear transduction with nonlinear or inelastic channels to achieve molecular specificity and dynamic characterization.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.29026/oea.2026.250338</id>
+    <title>Luminescent YAG:Ce³⁺ 3D micro-structures via multi-photon laser lithography</title>
+    <updated>2026-06-04T08:41:03+00:00</updated>
+    <link href="https://doi.org/10.29026/oea.2026.250338"/>
+    <summary>Robertas Virkėtis, Greta Merkininkaitė, Artūr Harnik, Ugnė Ūsaitė, Dominykas Dapšys, Arturo Susarrey-Arce, Simas Šakirzanovas, Mangirdas Malinauskas
+
+Vol. 9 · Issue 8 · DOI 10.29026/oea.2026.250338
+
+This work addresses the challenge of fabricating crystalline single-phase luminescent 3D microstructures by demonstrating a fabrication process of yttrium aluminum garnet doped with cerium (YAG:Ce3+) 3D micro-objects. Precursors were synthesized via a sol-gel method and characterized by refractive index (RI) measurements, Fourier-transform infrared spectroscopy (FT-IR), and thermogravimetric (TG) analysis to verify chemical composition changes during photopolymerization and thermal treatment. Multiphoton laser 3D lithography (MP3DL) was employed to produce hybrid metal-organic 3D structures, which were subsequently converted into crystalline ceramics through controlled 3-step annealing. Structural analysis by X-ray diffraction (XRD) confirmed the formation of single-phase cubic YAG across Ce3+ concentrations up to 5 mol-% in 3D objects, while scanning electron microscopy (SEM) revealed isotropic shrinkage (ca. 39%) and well-preserved geometries with sub-micrometer features after pyrolysis. The smallest feature of a crystalline 3D object achieved was 0.48 μm with a spatial resolution down to 2.4 μm. Luminescence measurements showed characteristic Ce3+ emission centered at 558 nm, with maximum intensity at 2 mol-% doping. These findings establish a reliable pathway to fabricate thermally stable, high-resolution, luminescent single-phase YAG:Ce3+ 3D micro-objects, enabling their integration into optoelectronic and photonic applications.
+
+Abstract via OpenAlex · CC BY</summary>
+  </entry>
+</feed>
