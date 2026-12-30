@@ -2,7 +2,7 @@
   "version": 1,
   "source": "sz-stic",
   "homepage": "https://stic.sz.gov.cn/xxgk/tzgg/index.html",
-  "last_success": "2026-12-29T16:14:22.139577+00:00",
+  "last_success": "2026-12-30T07:48:07.282574+00:00",
   "anchor_ids": [
     "post:12671800",
     "post:11958788",
@@ -566,5 +566,5 @@
       "first_seen": "2026-10-20T02:56:31.457212+00:00"
     }
   ],
-  "feed_sha256": "8ef6121d242151de38b50fcc78e681135fd72d561d7d63a4e7087b61836a5248"
+  "feed_sha256": "cd2f958a670b75a911b6aec390f994d38ab0b21687e4ce96855954fa86cbae9f"
 }
