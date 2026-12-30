@@ -2,13 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml</id>
   <title>广东省科技厅·通知公告</title>
-  <updated>2026-12-30T07:45:08.411316+00:00</updated>
+  <updated>2026-12-30T11:45:56.747482+00:00</updated>
   <author>
     <name>gdstc</name>
   </author>
   <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/gdstc.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>urn:rss-tool:gdstc:3d4e05a9c1abad6031e20a00ee0f5211451ccdca34ba1cea7205273ab9c79e9c</id>
+    <title>广东省科学技术厅关于注销广州万正药业有限公司实验动物许可的公告</title>
+    <updated>2026-12-30T11:45:49.071692+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011993.html"/>
+    <published>2026-12-30T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:a73a4a25b2283ed709cf5b9f9ae5180565927806ce5e9d02287355126bcbad29</id>
+    <title>广东省科学技术厅关于仲恺农业工程学院等单位实验动物许可事项的公告</title>
+    <updated>2026-12-30T11:45:49.071692+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011992.html"/>
+    <published>2026-12-30T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:617e81770ad056756b38b25c8140cc004c6d47d1bd939bfab2b3778c3b957026</id>
+    <title>广东省科学技术厅关于博氏（广州）医学技术有限公司等单位实验动物许可事项的公告</title>
+    <updated>2026-12-30T11:45:49.071692+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011991.html"/>
+    <published>2026-12-30T00:00:00+08:00</published>
+  </entry>
+  <entry>
+    <id>urn:rss-tool:gdstc:a79984c3469d5e0caa6dfaaec539b3d1708b0c844a6d653a7800a955bfe58fc3</id>
+    <title>广东省科学技术厅关于征集2028年度电子信息、新材料、新能源等领域指南建议的通知</title>
+    <updated>2026-12-30T11:45:49.071692+00:00</updated>
+    <link href="https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011482.html"/>
+    <published>2026-12-30T00:00:00+08:00</published>
+  </entry>
   <entry>
     <id>urn:rss-tool:gdstc:74ca8b367aac82d2380673890f09664a3c2f9f09f9260d80e36b2c8bc599059c</id>
     <title>广东省科学技术厅关于转发全国高新技术企业认定管理工作领导小组办公室对广东省认定机构2026年认定报备的高新技术企业进行备案的公示名单的通知</title>

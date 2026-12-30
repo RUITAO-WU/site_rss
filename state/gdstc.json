@@ -2,10 +2,14 @@
   "version": 1,
   "source": "gdstc",
   "homepage": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/index.html",
-  "last_success": "2026-12-30T07:45:05.035519+00:00",
+  "last_success": "2026-12-30T11:45:49.071692+00:00",
   "anchor_ids": [
     "post:4845562",
     "post:4843175",
+    "post:5011993",
+    "post:5011992",
+    "post:5011991",
+    "post:5011482",
     "post:5010870",
     "post:5010693",
     "post:5009476",
@@ -19,13 +23,37 @@
     "post:4995527",
     "post:4995428",
     "post:4994725",
-    "post:4994715",
-    "post:4993965",
-    "post:4993174",
-    "post:4992024",
-    "post:4991317"
+    "post:4994715"
   ],
   "entries": [
+    {
+      "key": "post:5011993",
+      "title": "广东省科学技术厅关于注销广州万正药业有限公司实验动物许可的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011993.html",
+      "published": "2026-12-30T00:00:00+08:00",
+      "first_seen": "2026-12-30T11:45:49.071692+00:00"
+    },
+    {
+      "key": "post:5011992",
+      "title": "广东省科学技术厅关于仲恺农业工程学院等单位实验动物许可事项的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011992.html",
+      "published": "2026-12-30T00:00:00+08:00",
+      "first_seen": "2026-12-30T11:45:49.071692+00:00"
+    },
+    {
+      "key": "post:5011991",
+      "title": "广东省科学技术厅关于博氏（广州）医学技术有限公司等单位实验动物许可事项的公告",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011991.html",
+      "published": "2026-12-30T00:00:00+08:00",
+      "first_seen": "2026-12-30T11:45:49.071692+00:00"
+    },
+    {
+      "key": "post:5011482",
+      "title": "广东省科学技术厅关于征集2028年度电子信息、新材料、新能源等领域指南建议的通知",
+      "link": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011482.html",
+      "published": "2026-12-30T00:00:00+08:00",
+      "first_seen": "2026-12-30T11:45:49.071692+00:00"
+    },
     {
       "key": "post:5010870",
       "title": "广东省科学技术厅关于转发全国高新技术企业认定管理工作领导小组办公室对广东省认定机构2026年认定报备的高新技术企业进行备案的公示名单的通知",
@@ -629,5 +657,5 @@
       "first_seen": "2026-10-20T02:55:49.620732+00:00"
     }
   ],
-  "feed_sha256": "02029d032c4b3cb475ee39197f0b060c81fc1a25b48a01bdcd02db7b3b320e50"
+  "feed_sha256": "101690bbcd8b56c66f27417e211a579d33c99ca7cb16dd5ca19b4d79bd961736"
 }

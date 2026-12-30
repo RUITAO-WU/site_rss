@@ -1,0 +1,546 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml</id>
+  <title>Advanced Photonics</title>
+  <updated>2026-12-30T11:45:49.059837+00:00</updated>
+  <author>
+    <name>advanced-photonics</name>
+  </author>
+  <link href="https://www.spiedigitallibrary.org/journals/advanced-photonics" rel="alternate"/>
+  <link href="https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml" rel="self"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.2.026001</id>
+    <title>Chip-scale optical engine for active spectroscopic sensing</title>
+    <updated>2026-12-30T08:20:26+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.2.026001"/>
+    <summary>Hongzhi Xiong, Long Zhang, Zhituo Chen, Ming Zhang, Huan Li, Zejie Yu, Gong Zhang, Liu Liu, Yaocheng Shi, Daoxin Dai
+
+Vol. 9 · Issue 02 · 2026-12-30 · DOI 10.1117/1.ap.9.2.026001
+
+Emerging applications in wearable health monitoring, environmental monitoring, and early disease diagnosis demand miniaturized, low-cost active spectroscopic sensing, yet key optical modules remain unavailable. We demonstrate a chip-scale optical engine for active spectroscopic sensing that combines a full-band supercontinuum light source with an application-specific spectrometer. In particular,…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.069901</id>
+    <title>About the cover: Advanced Photonics Volume 8 Issue 6</title>
+    <updated>2026-12-30T07:44:17+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.069901"/>
+    <summary>Vol. 8 · Issue 06 · 2026-12-30 · DOI 10.1117/1.ap.8.6.069901
+
+The article provides information about the image on the cover of Advanced Photonics, Volume 8 Issue 6.</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016016</id>
+    <title>Chirally sensitive optical rectification by isotropic chiral media</title>
+    <updated>2026-12-29T18:25:52+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016016"/>
+    <summary>Raju Adhikary, Ambaresh Sahoo, Massimiliano Aschi
+
+Vol. 9 · Issue 01 · 2026-12-29 · DOI 10.1117/1.ap.9.1.016016
+
+Chiroptical sensing is central to gaining fundamental insight into electronic, vibrational, and rotational structure of chiral molecules and is a cornerstone for nanomedicine and drug discovery platforms. Current chiral sensing technologies to assess the enantiomeric imbalance of chiral pharmaceutical compounds are sensitive to milliliter volumes but are time-consuming and cannot be integrated on…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066006</id>
+    <title>Directional modulation and spectrum control by space-time coding metasurfaces for direction-selective wireless communications</title>
+    <updated>2026-12-28T14:15:59+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066006"/>
+    <summary>Tie Jun Cui
+
+Vol. 8 · Issue 06 · 2026-12-28 · DOI 10.1117/1.ap.8.6.066006
+
+Space-time coding metasurfaces (STCMs) can manipulate electromagnetic waves in spatial and frequency domains simultaneously, enabling spatial distributions at all harmonics to be tailored as desired. Based on this feature, we propose a directional modulation scheme with spectral control for direction-selective wireless communications. By designing the space-time coding matrix appropriately and…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.2.024001</id>
+    <title>Development and challenges of compact free-electron lasers based on laser wakefield acceleration</title>
+    <updated>2026-12-27T19:48:20+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.2.024001"/>
+    <summary>Xizhuan Chen, Ruxin Li
+
+Vol. 9 · Issue 02 · 2026-12-27 · DOI 10.1117/1.ap.9.2.024001
+
+This review provides a systematic overview of compact free-electron lasers (FELs) based on laser-driven wakefield acceleration (LWFA), a transformative pathway toward ultra-compact, ultrafast coherent radiation sources. We analyze the core technical chain, wherein hundreds of GV/m accelerating fields generate GeV-scale electron beams over millimeter to centimeter scales, while the inherent high…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.010503</id>
+    <title>Chem-SIM resolves vibrational contrast in cellular compartments</title>
+    <updated>2026-12-27T19:19:48+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.010503"/>
+    <summary>Xu Liu, Qing Yang
+
+Vol. 9 · Issue 01 · 2026-12-27 · DOI 10.1117/1.ap.9.1.010503
+
+Fluorescence microscopy resolves cellular structures and their dynamics but provides limited information about the molecular composition of labeled compartments. Fluorescence-detected mid-infrared photothermal microscopy adds vibrational contrast although weak modulation and water absorption complicate chemical measurements at high spatial resolution. Ji-Xin Cheng’s group addresses these…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016015</id>
+    <title>Sub-0.1 V·cm modulation efficiency barium titanate-on-silicon heterogeneously integrated modulator</title>
+    <updated>2026-12-27T19:17:17+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016015"/>
+    <summary>Shihuan Ran, Yuyao Guo, Liangjun Lu, Jianping Chen, Linjie Zhou
+
+Vol. 9 · Issue 01 · 2026-12-27 · DOI 10.1117/1.ap.9.1.016015
+
+Driven by the rapid evolution of artificial intelligence and cloud computing, ferroelectric materials have emerged as pivotal building blocks for next-generation large-capacity optical interconnects. Although platforms such as lithium niobate and lithium tantalate have established foundational roles, the demand for AI-driven, ultra-dense photonic links in future GPU/XPU fabric connections calls…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.2.026005</id>
+    <title>Dispersion-engineered vectorial meta-holography via full-Stokes optimization</title>
+    <updated>2026-12-27T19:01:58+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.2.026005"/>
+    <summary>Kai Pan, Sheng Liu, Dandan Wen
+
+Vol. 9 · Issue 02 · 2026-12-27 · DOI 10.1117/1.ap.9.2.026005
+
+Incorporating spatially programmable polarization into wavelength-multiplexed meta-holography is essential for extending optical information encoding from scalar image reconstruction to vectorial light-field control. However, existing wavelength–polarization multiplexed inverse-design approaches predominantly optimize reconstructed intensity distributions, allowing different channels to address…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016014</id>
+    <title>Observation of degenerate merging bound states in the continuum in photonic crystal slabs</title>
+    <updated>2026-12-19T04:50:47+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016014"/>
+    <summary>Chaobiao Zhou, Jing Huang, Xiaoshuang Chen, Wei Lu
+
+Vol. 9 · Issue 01 · 2026-12-18 · DOI 10.1117/1.ap.9.1.016014
+
+Merging bound states in the continuum (BICs) provide a pathway to ultrahigh-Q resonances in free-space, yet experimental realizations have so far been restricted to single-mode scenario. We theoretically propose and experimentally demonstrate degenerate merging BICs in a photonic crystal slab (PCS) with C4v symmetry, in a regime without any symmetry-protected BIC at Γ. We show that such merging…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.060502</id>
+    <title>Light and life’s handedness: from homochirality to chiral photonics</title>
+    <updated>2026-12-18T17:42:46+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.060502"/>
+    <summary>Kayn A. Forbes
+
+Vol. 8 · Issue 06 · 2026-12-18 · DOI 10.1117/1.ap.8.6.060502
+
+The 2026 Nobel Prize in Chemistry highlights how nonlinear selectivity and asymmetric autocatalysis can amplify minute enantiomeric imbalances. These discoveries provide a compelling context for recent advances in chiral photonics. Circularly polarized light and structured fields offer ways to introduce and probe molecular asymmetry, while chiral materials turn chemical handedness into photonic…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016013</id>
+    <title>Architected metasurfaces enable compensation-free multidimensional visible light communication through complex underwater turbulence</title>
+    <updated>2026-12-13T23:37:42+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016013"/>
+    <summary>Baichuan Bo, Zhilan Lu, Zengyi Xu, Junwen Zhang, Ziwei Li, Zhixue He, Lai Wang, Shumin Xiao, Nan Chi
+
+Vol. 9 · Issue 01 · 2026-12-11 · DOI 10.1117/1.ap.9.1.016013
+
+Visible light communication has emerged as a pivotal technology for integrated space-air-ground-sea networks owing to its ultrawide bandwidth and abundant unlicensed spectrum. However, sustaining high-quality information transmission in harsh environments is severely compromised by coupled dynamic turbulence and static channel impairments. Here, we report a multidimensional meta-optical…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066005</id>
+    <title>Strong epsilon-near-zero confinement and interface-controlled dynamics in inverse-designed transparent conducting oxide cavities</title>
+    <updated>2026-12-11T23:26:44+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066005"/>
+    <summary>Jae-Ik Choi, Ludmila J. Prokopeva, Vahagn V. Mkhitaryan, Yuheng Chen, Alexander V. Kildishev, Vladimir M. Shalaev, Alexandra Boltasseva
+
+Vol. 8 · Issue 06 · 2026-12-11 · DOI 10.1117/1.ap.8.6.066005
+
+Achieving optical modulation that is both strong and ultrafast remains a central challenge in time-varying photonics. We theoretically demonstrate that combining inverse-designed cavities that utilize transparent conducting oxides (TCOs) operating at the epsilon-near-zero (ENZ) point with boundaries that support carrier transport can meet this requirement. This is achieved by leveraging ENZ-…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.060503</id>
+    <title>From quantum cascade lasers to flat optics: a conversation with Federico Capasso</title>
+    <updated>2026-12-10T18:14:38+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.060503"/>
+    <summary>Vol. 8 · Issue 06 · 2026-12-10 · DOI 10.1117/1.ap.8.6.060503
+
+On behalf of Advanced Photonics, Antonio Ambrosio interviewed Federico Capasso, the Robert L. Wallace Professor of Applied Physics and Vinton Hayes Senior Research Fellow in Electrical Engineering at Harvard Universitys John A. Paulson School of Engineering and Applied Sciences, where he leads the Capasso Group and researches advanced photonics, nanotechnology, and metasurfaces.</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066004</id>
+    <title>Recurrent wave computing in space–time metamaterials</title>
+    <updated>2026-12-10T15:52:07+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066004"/>
+    <summary>Massimo Moccia, Vincenzo Galdi
+
+Vol. 8 · Issue 06 · 2026-12-10 · DOI 10.1117/1.ap.8.6.066004
+
+Wave-based analog computing relies on physical propagation and scattering to solve mathematical problems, but existing metamaterial-based equation-solving architectures have mostly focused on stationary spatial operators. Here, we put forward a recurrent wave-computing framework based on space–time metamaterials for solving linear Volterra integral equations of the second kind. The computation is…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016012</id>
+    <title>Multi-order diffraction decoupled on-chip metasurface with expanded functionalities</title>
+    <updated>2026-12-10T07:48:19+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016012"/>
+    <summary>Jiacheng Sun, Tao Li
+
+Vol. 9 · Issue 01 · 2026-12-10 · DOI 10.1117/1.ap.9.1.016012
+
+Diffraction gratings distribute the optical energy across distinct orders but intrinsically lack the ability to encode arbitrary phase profiles and polarization states. By contrast, metasurfaces offer exceptional versatility for multidimensional light field manipulation, whereas they fall short in simultaneously tailoring multiple diffraction orders. A multi-order Jones matrix framework of on-…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016011</id>
+    <title>Integrated framework for photon-efficient ROI-selective three-photon imaging in the awake deep brain</title>
+    <updated>2026-12-03T13:20:57+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016011"/>
+    <summary>Vol. 9 · Issue 01 · 2026-12-03 · DOI 10.1117/1.ap.9.1.016011
+
+Three-photon microscopy (3PM) extends in vivo optical imaging beyond the depth range of two-photon microscopy, yet deep functional imaging in awake animals remains limited by inefficient use of a thermally constrained photon budget. Under conventional full-field scanning, substantial excitation is deposited into noninformative background, reducing photon efficiency and compromising signal…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016010</id>
+    <title>Monolithic optics-electronics integration of codesigned metasurface with colloidal quantum dot image sensor</title>
+    <updated>2026-11-28T20:40:27+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016010"/>
+    <summary>Xuhao Luo, Siyu Dong, Jing Liu, Yilong Zhou, Hongyi Xie, Liang Gao, Leimeng Sun, Jiang Tang, Boxiang Song
+
+Vol. 9 · Issue 01 · 2026-11-28 · DOI 10.1117/1.ap.9.1.016010
+
+Metasurface-integrated photodetectors (MIPDs) have been demonstrated to significantly enhance photoelectric conversion efficiency and enable multifunctional detection. However, challenges in codesign, material compatibility, and large-scale fabrication restrict the monolithic integration of metasurfaces with image sensors. Existing approaches largely rely on physical mounting of the metasurface,…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016009</id>
+    <title>High-speed photonic solver for Fredholm integral equations enabled by a soliton comb</title>
+    <updated>2026-11-28T20:36:06+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016009"/>
+    <summary>Shanshan Cheng, Yiran Guan, Kunpeng Jia, Jianping Yao
+
+Vol. 9 · Issue 01 · 2026-11-28 · DOI 10.1117/1.ap.9.1.016009
+
+The Fredholm integral equation serves as a mathematical framework to formulate physical phenomena, mechanical systems, and problems arising in computer graphics. However, the physical realization of solving the Fredholm integral equation typically involves a long execution time and high computational complexity, as the standard solution approach relies on iterative matrix operations involving…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.060501</id>
+    <title>2026 Nobel Prize for optogenetics: new frontiers for advanced microscopy and smart photonics</title>
+    <updated>2026-11-20T19:18:27+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.060501"/>
+    <summary>Juergen W. Czarske
+
+Vol. 8 · Issue 06 · 2026-11-20 · DOI 10.1117/1.ap.8.6.060501
+
+The 2026 Nobel Prize in Physiology or Medicine, awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel, recognizes optogenetics as a revolutionary technology for controlling genetically selected cells with light toward brain–machine interfaces. Light has evolved from a mere observation tool into an actuator for controlling action potentials, offering a programmable interface capable of…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.010502</id>
+    <title>Turning crosstalk into signal: cascaded propagation unleashes volumetrically continuous 3D holographic display</title>
+    <updated>2026-11-20T19:15:47+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.010502"/>
+    <summary>Haomiao Zhang
+
+Vol. 9 · Issue 01 · 2026-11-20 · DOI 10.1117/1.ap.9.1.010502
+
+Three-dimensional (3D) dynamic display capable of rendering true-to-life volumetric scenes has long been considered the holy grail for virtual reality, augmented reality, and interactive human–computer systems. Computer-generated holography stands out as the most promising framework to achieve this vision as it allows full control over the amplitude and phase of optical wavefields. However,…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016008</id>
+    <title>Engineering photoluminescence with Mie voids</title>
+    <updated>2026-11-18T21:03:11+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016008"/>
+    <summary>Yuchao Fu, Makhlad Chahid, Olivier J. F. Martin
+
+Vol. 9 · Issue 01 · 2026-11-18 · DOI 10.1117/1.ap.9.1.016008
+
+Spontaneous emission, as a fundamental radiative process and a versatile information carrier, plays a vital role in light-emitting devices, optical information modulation, encryption, and super-resolution fluorescence imaging. Engineering the photonic environment surrounding emitters enables control over their emission properties. However, simultaneously achieving precise engineering of both…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016007</id>
+    <title>Vectorial field reconstruction without detecting the field</title>
+    <updated>2026-11-17T19:56:58+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016007"/>
+    <summary>Vol. 9 · Issue 01 · 2026-11-17 · DOI 10.1117/1.ap.9.1.016007
+
+Vector beams, with polarization that varies across the transverse profile, are a central resource in structured-light optics and quantum photonics. Their characterization, however, becomes challenging when the field lies in a spectral region for which efficient spatially resolving detectors are unavailable. Here, we demonstrate the spatially resolved reconstruction of an undetected vector beam by…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016006</id>
+    <title>All-optical programmable liquid crystal photonic circuits</title>
+    <updated>2026-11-17T06:43:06+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016006"/>
+    <summary>Peter Ropač
+
+Vol. 9 · Issue 01 · 2026-11-17 · DOI 10.1117/1.ap.9.1.016006
+
+Liquid crystals (LCs) have a unique position in optics, combining long-range molecular order with fluidity and strong optical anisotropy. Despite enabling various tunable optical elements, including displays, LCs have not been exploited to realize fully programmable, fabrication-free in-plane photonic circuits. Existing LC waveguides and optical elements typically rely on permanent photoalignment…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.010501</id>
+    <title>Fourier pixels: unifying bidirectional vectorial light-field generation and sensing at the microscale</title>
+    <updated>2026-11-16T19:07:27+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.010501"/>
+    <summary>Haofan Huang, Zechen Wei, Puxiang Lai
+
+Vol. 9 · Issue 01 · 2026-11-16 · DOI 10.1117/1.ap.9.1.010501
+
+This commentary highlights Fourier pixels, a recent advance in planar optics that enables continuous momentum space engineering and full vectorial light-field manipulation. By replacing discrete resonators with continuous surface topographies, Fourier pixels overcome the near-field coupling and phase discretization limits of classical metasurfaces, providing an alternative route to monolithic on-…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016005</id>
+    <title>Chip-scale differential near-infrared spectroscopy in strongly water-absorbing environments</title>
+    <updated>2026-11-09T09:05:21+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016005"/>
+    <summary>Chunhui Yao, Tongyun Li, Richard Penty
+
+Vol. 9 · Issue 01 · 2026-11-09 · DOI 10.1117/1.ap.9.1.016005
+
+Near-infrared (NIR) spectroscopy enables nondestructive chemical analysis, yet quantitative measurements in aqueous environments are fundamentally hindered by water’s dominant, broadband absorption. This strong background obscures weak analyte signatures and can destabilize spectral inference in chip-scale spectrometers. Here, we demonstrate a chip-scale differential NIR spectrometer based on an…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.014001</id>
+    <title>Compressed sensing-enabled super-resolution fluorescence microscopy: a comprehensive review</title>
+    <updated>2026-11-09T09:01:37+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.014001"/>
+    <summary>Yunhua Yao, Dalong Qi, Yuecheng Shen, Hongmei Ma, Zhenrong Sun, Shian Zhang
+
+Vol. 9 · Issue 01 · 2026-11-09 · DOI 10.1117/1.ap.9.1.014001
+
+By overcoming the diffraction limit of light, super-resolution fluorescence microscopy has become an indispensable tool for visualizing subcellular structures and dynamic biological processes. Nevertheless, conventional super-resolution techniques generally require extensive spatial or temporal sampling, resulting in prolonged acquisition times, increased photobleaching and phototoxicity, and…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016004</id>
+    <title>Off-axis compressed encoding microscopy for high-resolution, high-throughput, high-contrast volumetric imaging</title>
+    <updated>2026-11-09T08:57:25+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016004"/>
+    <summary>Dejie Zhang, Tao Jiang, Hui Gong
+
+Vol. 9 · Issue 01 · 2026-11-09 · DOI 10.1117/1.ap.9.1.016004
+
+High-throughput volumetric fluorescence microscopy requires depth-dependent information to be preserved while maintaining lateral resolution, optical-sectioning contrast, and acquisition speed. Here, we introduce off-axis compressed encoding microscopy (OCEM), a volumetric imaging method that encodes depth-dependent information directly into accelerated two-dimensional measurements. OCEM achieves…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016003</id>
+    <title>Direct observation of photonic spin Hall shift in Mie scattering</title>
+    <updated>2026-11-03T06:57:47+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016003"/>
+    <summary>Lei Gao
+
+Vol. 9 · Issue 01 · 2026-11-03 · DOI 10.1117/1.ap.9.1.016003
+
+The photonic spin Hall shift is an optical equivalent of the celebrated electron transport phenomenon in solid-state physics. Although the latter results in the lateral separation of electrons with opposite spins within a current flow, the former refers to a splitting of circularly polarized photons of opposite handedness upon reflection or refraction at material interfaces. Intriguingly, due to…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016002</id>
+    <title>UV Mie-void reflective metasurfaces in silicon</title>
+    <updated>2026-11-02T07:28:57+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016002"/>
+    <summary>Julian Schwab
+
+Vol. 9 · Issue 01 · 2026-11-02 · DOI 10.1117/1.ap.9.1.016002
+
+Reflective and folded optical architectures are attracting growing interest for compact photonic systems, whereas ultraviolet (UV) nanophotonics offer unique opportunities enabled by higher photon energies and the intrinsically reduced diffraction limit at shorter wavelengths. However, extending resonant metasurfaces into the UV regime remains fundamentally challenging due to material absorption…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.059901</id>
+    <title>About the cover: Advanced Photonics Volume 8 Issue 5</title>
+    <updated>2026-10-30T17:16:48+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.059901"/>
+    <summary>Vol. 8 · Issue 05 · 2026-10-30 · DOI 10.1117/1.ap.8.5.059901
+
+The article provides information about the image on the cover of Advanced Photonics, Volume 8 Issue 5.</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.050503</id>
+    <title>Better than ourselves: a conversation with Roel Baets</title>
+    <updated>2026-10-29T05:44:00+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.050503"/>
+    <summary>Tawfique Hasan
+
+Vol. 8 · Issue 05 · 2026-10-29 · DOI 10.1117/1.ap.8.5.050503
+
+Roel Baets helped turn silicon photonics from scientific curiosity into industrial platform, then built the foundry access, education, and spin-off ecosystem that let the field flourish. The Ghent University emeritus talks to Advanced Photonics about showstoppers, supply chains, and why his group never wanted to be the best. Watch the full interview at https://doi.org/10.1117/1.AP.8.5.050503.</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.050504</id>
+    <title>Photon forging digitizes cold strain</title>
+    <updated>2026-10-29T04:54:20+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.050504"/>
+    <summary>Vol. 8 · Issue 05 · 2026-10-29 · DOI 10.1117/1.ap.8.5.050504
+
+The article comments on a recent development in digital cold strain engineering, highlighting a new strategy that uses ultrafast light as a programmable tool for tailoring amorphous materials and device functionality.</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.050502</id>
+    <title>Motion-compensated single-photon lidar at long range</title>
+    <updated>2026-10-28T17:40:53+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.050502"/>
+    <summary>Vol. 8 · Issue 05 · 2026-10-28 · DOI 10.1117/1.ap.8.5.050502
+
+Direct time-of-flight single-photon lidar uses a collection of quantized photon detection times to form each pixel of a scene depth map. The depth accuracy depends on many factors, including illumination pulse width, detection time resolution, signal-to-background ratio, and scene motion during the acquisition. The trade-off between noise and motion blur is especially noticeable at long range,…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056015</id>
+    <title>Digital cold strain engineering: photon forging via GHz sub-pulse programming</title>
+    <updated>2026-10-28T17:10:56+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056015"/>
+    <summary>Mengyun Hu
+
+Vol. 8 · Issue 05 · 2026-10-28 · DOI 10.1117/1.ap.8.5.056015
+
+The application of strain engineering in amorphous oxides is fundamentally impeded by crystallization and mechanical damage, thereby limiting device performance. To overcome this, we introduce digital cold strain engineering (DCSE), which utilizes GHz-frequency femtosecond pulse-sequenced photonic forging for nonthermal dominant, stress-mediated modification. By programming the sub-pulse number…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016001</id>
+    <title>Quantum high-harmonic generation with entangled photon pairs</title>
+    <updated>2026-10-22T16:05:57+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016001"/>
+    <summary>Qiongyi He, Qihuang Gong, Yunquan Liu
+
+Vol. 9 · Issue 01 · 2026-10-22 · DOI 10.1117/1.ap.9.1.016001
+
+Bright squeezed light from parametric down-conversion in the infrared (IR) frequency range has triggered the emergence of attosecond quantum optics, a new research field at the interface of quantum optics, strong-field physics, and attosecond technology. Two challenges arise at this interface: transferring quantum features of the IR light sources to the ultraviolet (UV) and extreme ultraviolet…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.054005</id>
+    <title>Local resonances in nanostructures for strong light–matter interaction: from principles to applications</title>
+    <updated>2026-10-13T20:18:39+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.054005"/>
+    <summary>Zhuo Wang, Sheng Lan
+
+Vol. 8 · Issue 05 · 2026-10-13 · DOI 10.1117/1.ap.8.5.054005
+
+Local resonances in nanostructures provide a versatile platform for tailoring light–matter interactions at the subwavelength scale. Although individual nanoantennas harness local resonances to achieve extreme near-field confinement and boosted light–matter coupling, periodic arrays utilize their intrinsically weak spatial dispersion to realize compact-sized, flatband high-Q resonances that remain…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.054004</id>
+    <title>Thermal radiation metamaterials for on-demand control of thermal emission: principles, designs, and applications</title>
+    <updated>2026-10-10T22:56:43+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.054004"/>
+    <summary>Vol. 8 · Issue 05 · 2026-10-10 · DOI 10.1117/1.ap.8.5.054004
+
+Thermal radiation is a fundamental channel for energy transfer and dissipation, playing a critical role in energy technologies, electronic thermal management, and defense-related applications. However, the intrinsically incoherent, broadband, and omnidirectional nature of conventional thermal radiation, typified by blackbody emission, makes it difficult to meet the growing demands of high-…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056013</id>
+    <title>Waveguide-array optical neural network on thin-film lithium niobate platform</title>
+    <updated>2026-10-08T16:43:32+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056013"/>
+    <summary>Jiacheng Sun, Jian Li, Tao Li
+
+Vol. 8 · Issue 05 · 2026-10-08 · DOI 10.1117/1.ap.8.5.056013
+
+Photonic parallel computing inspires important approaches to artificial intelligence, promising substantial gains in processing speed, energy efficiency, and latency. Nevertheless, the integration density and robustness of most optical computing architectures continue to pose significant challenges. Here, we report a waveguide-array optical neural network based on thin-film lithium niobate…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056014</id>
+    <title>Persistent homology reveals the critical spatial scale governing rare-earth luminescence in amorphous oxides</title>
+    <updated>2026-10-06T21:33:16+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056014"/>
+    <summary>Zhongmin Yang
+
+Vol. 8 · Issue 05 · 2026-10-06 · DOI 10.1117/1.ap.8.5.056014
+
+The design of rare-earth-doped amorphous materials has traditionally emphasized local atomic coordination, or short-range order, as the primary structural determinant of luminescent properties. Here, we combine persistent homology and interpretable machine learning to quantify how structural order at different length scales relates to luminescent properties in rare-earth-doped amorphous oxides.…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066003</id>
+    <title>Single-pump hybrid nonlinearities in transparent conductors</title>
+    <updated>2026-10-02T12:11:12+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066003"/>
+    <summary>Alexandra Boltasseva, Vladimir M. Shalaev, Marcello Ferrera
+
+Vol. 8 · Issue 06 · 2026-10-02 · DOI 10.1117/1.ap.8.6.066003
+
+Low-index transparent conducting oxides have attracted significant attention because ultrafast optical excitation in these materials can induce exceptionally large temporal index gradients. Due to this remarkable nonlinear optical behavior, this material platform enables sub-picosecond, all-optical control of photon energy and momentum, with growing relevance for integrated photonics, quantum…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.053001</id>
+    <title>Augmented reality displays: from fundamentals to AI integration</title>
+    <updated>2026-10-01T11:34:29+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.053001"/>
+    <summary>Yuge Huang, Yizhou Qian, Yefu Zhang, Ziyang Shen, Po-Sheng Chiu, Chih-Lung Lin, Shin-Tson Wu
+
+Vol. 8 · Issue 05 · 2026-10-01 · DOI 10.1117/1.ap.8.5.053001
+
+In this tutorial, we introduce the key components of augmented reality (AR) glasses, an emerging platform for information display and artificial intelligence (AI) assistants that benefit users across daily life, education, healthcare, and manufacturing. We begin with perceptual metrics as key considerations in AR glasses design and then introduce light engines for image generation, including…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.050501</id>
+    <title>Toward label-free ultra-high-resolution imaging via wavevector resonance</title>
+    <updated>2026-09-30T18:13:03+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.050501"/>
+    <summary>Xiangang Luo
+
+Vol. 8 · Issue 05 · 2026-09-30 · DOI 10.1117/1.ap.8.5.050501
+
+Label-free spatial-frequency-shift (SFS) super-resolution imaging enables nanoscale visualization but fundamentally suffers from a severe trade-off between ultra-high resolution and high signal-to-noise ratio (SNR) when utilizing high-wavevector illumination. To overcome this limitation, recent advancements have introduced an enhanced deep spatial-frequency-shift (EDSFS) mechanism that engineers…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066002</id>
+    <title>Intelligent control of 3D soliton molecules in spatiotemporal ultrafast fiber lasers</title>
+    <updated>2026-09-30T18:04:27+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066002"/>
+    <summary>Yi Zhou, Zhiwen He
+
+Vol. 8 · Issue 06 · 2026-09-30 · DOI 10.1117/1.ap.8.6.066002
+
+Three-dimensional (3D) soliton molecules (SMs), bounded and self-assembled from particle-like dissipative solitons, have inherent multidimensional properties that give them substantial potential for use in optical communications and optical data storage. However, systemically controlling the 3D soliton molecule over multiple dimensions remains challenging and has largely been unexplored. Here, an…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056012</id>
+    <title>Freestanding BaTiO3 membranes for electro-optic performance enhancement and hybrid integration with silicon photonics</title>
+    <updated>2026-09-26T15:15:06+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056012"/>
+    <summary>Han Yu, Jinze He
+
+Vol. 8 · Issue 05 · 2026-09-26 · DOI 10.1117/1.ap.8.5.056012
+
+Integrating electro-optic thin films with silicon photonics holds great promise for advancing integrated photonic devices by combining the unique properties of functional materials with existing platforms. However, achieving efficient hybrid integration while improving material performance remains a challenge. Herein, freestanding BaTiO3 membranes, a typical ferroelectric electro-optic material,…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056011</id>
+    <title>Topological preservation of quantum skyrmions in perturbed biphoton channels</title>
+    <updated>2026-09-24T19:00:25+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056011"/>
+    <summary>Xi Xie, Pei Zhang, Yijie Shen
+
+Vol. 8 · Issue 05 · 2026-09-24 · DOI 10.1117/1.ap.8.5.056011
+
+Skyrmionic topologies offer a promising strategy for encoding optical information in robust topological quantities against perturbations and have been demonstrated in free-space quantum systems. Here, we construct non-local skyrmions in a biphoton spin–orbit entangled system and experimentally investigate the preservation of their skyrmion number under controlled channel perturbations. Using a…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.054003</id>
+    <title>Comprehensive review of large language models for nanophotonics: from surrogate modeling to autonomous design</title>
+    <updated>2026-09-24T12:44:03+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.054003"/>
+    <summary>Huanshu Zhang, Kegeng Tang, Lei Kang, Sawyer D. Campbell, Zihao Wang, Douglas H. Werner
+
+Vol. 8 · Issue 05 · 2026-09-24 · DOI 10.1117/1.ap.8.5.054003
+
+Metasurfaces have revolutionized the development of photonic devices by enabling unprecedented precision in light manipulation. However, their design processes are often constrained by computationally expensive simulations and complex high-dimensional design spaces. Although deep learning has accelerated the design process by serving as a surrogate model, it remains constrained by task-specific…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.4.044004</id>
+    <title>Recent developments in deep-ultraviolet phosphors for multistimulated luminescence</title>
+    <updated>2026-09-23T19:59:59+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.4.044004"/>
+    <summary>Leipeng Li, Yanyan Gao, Zhiting Jiang, Yanmin Yang, Feng Wang
+
+Vol. 8 · Issue 04 · 2026-07-24 · DOI 10.1117/1.ap.8.4.044004
+
+Inorganic optical materials capable of emitting ultraviolet photons, especially in the deep-ultraviolet (DUV) regions spanning ultraviolet-C (UVC: 100 to 280 nm) and ultraviolet-B (UVB: 280 to 315 nm), have gained ever-increasing attention recently due to their potential applications in sterilization, disease treatment, covert communication, and background-free imaging. We highlight the rapid…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056001</id>
+    <title>Experimental verification for the feasibility of satellite-to-ground continuous-variable quantum key distribution</title>
+    <updated>2026-09-23T19:59:30+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056001"/>
+    <summary>Mingxuan Guo, Peng Huang, Bangde Zhu, Kuntuo Zhu, Tao Wang, Guihua Zeng
+
+Vol. 8 · Issue 05 · 2026-07-28 · DOI 10.1117/1.ap.8.5.056001
+
+As a key branch of satellite-to-ground quantum key distribution, satellite-to-ground continuous-variable quantum key distribution (CVQKD) possesses distinctive characteristics including high channel capacity, low cost, strong suppression of background light noise, and capability of all-day operation. However, although several theoretical studies have demonstrated its feasibility, there has been…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.056010</id>
+    <title>Photonic neuromorphic computing enabled by a BIC metasurface</title>
+    <updated>2026-09-15T19:06:11+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.056010"/>
+    <summary>Jingsong Fu, Ruiheng Jin, Zhaohui Xie, Haijun Tang, Xiong Jiang, Yue Cui, Xiangtong Kong, Wentao Hao, Geyang Qu, Yuanqing Li, Can Huang, Qinghai Song
+
+Vol. 8 · Issue 05 · 2026-09-15 · DOI 10.1117/1.ap.8.5.056010
+
+Photonic neuromorphic computing promises revolutionary advances in parallel and high-speed processing, yet a key challenge persists: co-integrating nonlinearity, dense connectivity, and intrinsic memory monolithically to enable brain-inspired, spatiotemporal information processing. We overcome this challenge by introducing a monolithic photonic neural network based on a metasurface operating at…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.5.054002</id>
+    <title>Tight-binding photonics</title>
+    <updated>2026-09-12T21:20:26+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.5.054002"/>
+    <summary>Jing Li, Aodong Li, Yutao Chen, Tao Xiao, Renwen Huang, Xiaolu Zhuo, Jun Guan, Zhen Gao, Peng Zhan, Minghui Lu, Biye Xie
+
+Vol. 8 · Issue 05 · 2026-09-12 · DOI 10.1117/1.ap.8.5.054002
+
+Photonics, the science and technology of generating, manipulating, and detecting light, underpins many advanced technologies. A central challenge in photonics is understanding how photons propagate through complex media, including periodic and aperiodic photonic crystals. Traditionally, this requires solving Maxwell's equations using specialized numerical methods or computationally intensive…</summary>
+  </entry>
+</feed>
