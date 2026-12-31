@@ -2,12 +2,13 @@
   "version": 1,
   "source": "sz-stic",
   "homepage": "https://stic.sz.gov.cn/xxgk/tzgg/index.html",
-  "last_success": "2026-12-30T12:08:50.965938+00:00",
+  "last_success": "2026-12-31T07:52:19.967453+00:00",
   "anchor_ids": [
     "post:12671800",
     "post:11958788",
     "post:12158603",
     "post:10569722",
+    "post:13137722",
     "post:13130703",
     "post:13128589",
     "post:13128463",
@@ -22,10 +23,16 @@
     "post:13098701",
     "post:13092244",
     "post:13092227",
-    "post:13090105",
-    "post:13090094"
+    "post:13090105"
   ],
   "entries": [
+    {
+      "key": "post:13137722",
+      "title": "深圳市科技创新局关于发布《2027年度深圳市重点产业研发计划“深圳-新加坡联合研发资助项目”申请指南》的通知",
+      "link": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_13137722.html",
+      "published": "2026-12-30T00:00:00+08:00",
+      "first_seen": "2026-12-31T07:52:19.967453+00:00"
+    },
     {
       "key": "post:13130703",
       "title": "关于深圳市高新技术企业联合总部大厦2026年第7批创新型产业用房拟入驻名单的公示",
@@ -566,5 +573,5 @@
       "first_seen": "2026-10-20T02:56:31.457212+00:00"
     }
   ],
-  "feed_sha256": "b0bfe1f7937dd9194d3149d48d6ad7aaf56e7f998db7ffcb4db5ffc1b2dd37b7"
+  "feed_sha256": "eabb5657a9889d9dc06d6f61dfa1f2808eca9f260eb089380a5d31f03d338a90"
 }

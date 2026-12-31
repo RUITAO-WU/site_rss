@@ -2,13 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml</id>
   <title>Advanced Photonics</title>
-  <updated>2026-12-30T12:04:58.814641+00:00</updated>
+  <updated>2026-12-31T07:48:15.682079+00:00</updated>
   <author>
     <name>advanced-photonics</name>
   </author>
   <link href="https://www.spiedigitallibrary.org/journals/advanced-photonics" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.9.1.016017</id>
+    <title>Temperature-confined thermal emitter</title>
+    <updated>2026-12-30T19:35:46+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.9.1.016017"/>
+    <summary>Xin Hu, Yao Li, Chinhua Wang
+
+Vol. 9 · Issue 01 · 2026-12-30 · DOI 10.1117/1.ap.9.1.016017
+
+The Stefan–Boltzmann law dictates that radiated power rises monotonically with temperature for static thermal emitters with fixed emissivity, which limits the complexity of infrared signal modulation. Even state-of-the-art tunable materials still generally limit emissivity to a monotonic tunable path within their transition regions due to their binary-state nature. Here, we report a temperature-…</summary>
+  </entry>
   <entry>
     <id>https://doi.org/10.1117/1.ap.9.2.026001</id>
     <title>Chip-scale optical engine for active spectroscopic sensing</title>
@@ -531,16 +542,5 @@ As a key branch of satellite-to-ground quantum key distribution, satellite-to-gr
 Vol. 8 · Issue 05 · 2026-09-15 · DOI 10.1117/1.ap.8.5.056010
 
 Photonic neuromorphic computing promises revolutionary advances in parallel and high-speed processing, yet a key challenge persists: co-integrating nonlinearity, dense connectivity, and intrinsic memory monolithically to enable brain-inspired, spatiotemporal information processing. We overcome this challenge by introducing a monolithic photonic neural network based on a metasurface operating at…</summary>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1117/1.ap.8.5.054002</id>
-    <title>Tight-binding photonics</title>
-    <updated>2026-09-12T21:20:26+00:00</updated>
-    <link href="https://doi.org/10.1117/1.ap.8.5.054002"/>
-    <summary>Jing Li, Aodong Li, Yutao Chen, Tao Xiao, Renwen Huang, Xiaolu Zhuo, Jun Guan, Zhen Gao, Peng Zhan, Minghui Lu, Biye Xie
-
-Vol. 8 · Issue 05 · 2026-09-12 · DOI 10.1117/1.ap.8.5.054002
-
-Photonics, the science and technology of generating, manipulating, and detecting light, underpins many advanced technologies. A central challenge in photonics is understanding how photons propagate through complex media, including periodic and aperiodic photonic crystals. Traditionally, this requires solving Maxwell's equations using specialized numerical methods or computationally intensive…</summary>
   </entry>
 </feed>
