@@ -2,13 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml</id>
   <title>Advanced Photonics</title>
-  <updated>2026-12-31T15:56:17.266535+00:00</updated>
+  <updated>2027-01-01T07:58:30.102649+00:00</updated>
   <author>
     <name>advanced-photonics</name>
   </author>
   <link href="https://www.spiedigitallibrary.org/journals/advanced-photonics" rel="alternate"/>
   <link href="https://ruitao-wu.github.io/site_rss/feeds/advanced-photonics.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.064001</id>
+    <title>Time-varying photonics: a review of theory, phenomena, and experimental platforms</title>
+    <updated>2026-12-31T21:40:24+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.064001"/>
+    <summary>Vol. 8 · Issue 06 · 2026-12-31 · DOI 10.1117/1.ap.8.6.064001
+
+Time-varying photonics opens new avenues for controlling waves through engineering material properties in time. In this review, we introduce the basic concepts and theoretical tools for describing temporal interfaces, time-periodic systems, and space-time media, and review representative experimental approaches across different photonic and wave platforms. We further discuss characteristic…</summary>
+  </entry>
+  <entry>
+    <id>https://doi.org/10.1117/1.ap.8.6.066007</id>
+    <title>Third harmonic enhancement exploiting photoexcitation by ultrashort pulses in zinc oxide unveils new nonlinearities</title>
+    <updated>2026-12-31T16:22:30+00:00</updated>
+    <link href="https://doi.org/10.1117/1.ap.8.6.066007"/>
+    <summary>Benjamin T. Diroll, Alexander V. Kildishev, Alexandra Boltasseva, Richard D. Schaller
+
+Vol. 8 · Issue 06 · 2026-12-31 · DOI 10.1117/1.ap.8.6.066007
+
+Nonlinear optics serves as one of the core foundations of light–matter interactions, typically characterized by ultrafast phenomena with instantaneous responses due to virtual energy level transitions. However, controlling these material nonlinearities in real-time remains a challenge. We report the discovery of a nonlinear optical mechanism in solids, arising from abrupt changes in the density…</summary>
+  </entry>
   <entry>
     <id>https://doi.org/10.1117/1.ap.9.1.016017</id>
     <title>Temperature-confined thermal emitter</title>
@@ -520,27 +540,5 @@ Metasurfaces have revolutionized the development of photonic devices by enabling
 Vol. 8 · Issue 04 · 2026-07-24 · DOI 10.1117/1.ap.8.4.044004
 
 Inorganic optical materials capable of emitting ultraviolet photons, especially in the deep-ultraviolet (DUV) regions spanning ultraviolet-C (UVC: 100 to 280 nm) and ultraviolet-B (UVB: 280 to 315 nm), have gained ever-increasing attention recently due to their potential applications in sterilization, disease treatment, covert communication, and background-free imaging. We highlight the rapid…</summary>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1117/1.ap.8.5.056001</id>
-    <title>Experimental verification for the feasibility of satellite-to-ground continuous-variable quantum key distribution</title>
-    <updated>2026-09-23T19:59:30+00:00</updated>
-    <link href="https://doi.org/10.1117/1.ap.8.5.056001"/>
-    <summary>Mingxuan Guo, Peng Huang, Bangde Zhu, Kuntuo Zhu, Tao Wang, Guihua Zeng
-
-Vol. 8 · Issue 05 · 2026-07-28 · DOI 10.1117/1.ap.8.5.056001
-
-As a key branch of satellite-to-ground quantum key distribution, satellite-to-ground continuous-variable quantum key distribution (CVQKD) possesses distinctive characteristics including high channel capacity, low cost, strong suppression of background light noise, and capability of all-day operation. However, although several theoretical studies have demonstrated its feasibility, there has been…</summary>
-  </entry>
-  <entry>
-    <id>https://doi.org/10.1117/1.ap.8.5.056010</id>
-    <title>Photonic neuromorphic computing enabled by a BIC metasurface</title>
-    <updated>2026-09-15T19:06:11+00:00</updated>
-    <link href="https://doi.org/10.1117/1.ap.8.5.056010"/>
-    <summary>Jingsong Fu, Ruiheng Jin, Zhaohui Xie, Haijun Tang, Xiong Jiang, Yue Cui, Xiangtong Kong, Wentao Hao, Geyang Qu, Yuanqing Li, Can Huang, Qinghai Song
-
-Vol. 8 · Issue 05 · 2026-09-15 · DOI 10.1117/1.ap.8.5.056010
-
-Photonic neuromorphic computing promises revolutionary advances in parallel and high-speed processing, yet a key challenge persists: co-integrating nonlinearity, dense connectivity, and intrinsic memory monolithically to enable brain-inspired, spatiotemporal information processing. We overcome this challenge by introducing a monolithic photonic neural network based on a metasurface operating at…</summary>
   </entry>
 </feed>

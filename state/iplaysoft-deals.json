@@ -3,7 +3,7 @@
   "source": "iplaysoft-deals",
   "homepage": "https://deals.iplaysoft.com/",
   "instance": "5c8fb99572f34b16ad7f9bb66d6c6dc5",
-  "last_success": "2026-12-31T15:58:27.937419+00:00",
+  "last_success": "2027-01-01T08:00:26.280910+00:00",
   "offers": {
     "56fd35a6d5e95d8e2b751dac903e8fbabfca60db2bd25df4252b89649ad563ad": {
       "product_url": "https://deals.iplaysoft.com/vip/baiduwangpan",
@@ -219,7 +219,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "105.00",
+      "price": "95.00",
       "currency": "CNY"
     },
     "dd246c18dcfa50bf99c27d9b087c58cd8e3770b134bce7fff74d2e29fc85ab3a": {
@@ -240,7 +240,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "240.00",
+      "price": "220.00",
       "currency": "CNY"
     },
     "73f48296ad8eae30c6bc385ad1f49082f6f52f595b5426b251f7f3537258a7ce": {
@@ -713,7 +713,7 @@
       "note": "",
       "device": "mobile",
       "kind": "link",
-      "price": "167.20",
+      "price": "152.10",
       "currency": "CNY"
     },
     "db0bd4c4d97690f77593ebd93fe466ab1c014183b983ec05f8881caa666107ed": {
@@ -793,7 +793,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "80.00",
+      "price": "83.00",
       "currency": "CNY"
     },
     "50c4409d9b274b3cc5948f5f81923343cc76f63855f7223009c7d41775df9579": {
@@ -814,7 +814,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "140.00",
+      "price": "143.00",
       "currency": "CNY"
     },
     "928c588bcb4c41c9618d617b4f4c4b89fcc7c3f4f9c94e91e5f0cb453f5042d6": {
@@ -830,7 +830,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "125.00",
+      "price": "118.00",
       "currency": "CNY"
     },
     "cc70ef74f38a71285ade5811569b3652644916e507a889019f34229c4f6a6855": {
@@ -851,7 +851,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "208.00",
+      "price": "188.00",
       "currency": "CNY"
     },
     "2f039d6d211594be2d0cc963cfc4daac364b3c4c6e92ac0fcc0e87e96a41c193": {
@@ -968,7 +968,7 @@
       "note": "畅享专属课程计划 、运动健身 VIP 年卡",
       "device": "none",
       "kind": "link",
-      "price": "138.00",
+      "price": "228.00",
       "currency": "CNY"
     },
     "25d8ce5713afabf884774d924221f7f260fc9c4e51ad50727ec43efb88b6e515": {
@@ -1148,7 +1148,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "248.00",
+      "price": "258.00",
       "currency": "CNY"
     },
     "09a5bec1726272bd31259ac7e3d5f67f2986839e1d8bb0e2e41998ceae03ff80": {
@@ -1164,7 +1164,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "198.00",
+      "price": "248.00",
       "currency": "CNY"
     },
     "9404f7e784359c919938650450b6db46457c9f510801bf58c54c7adb1c1281c5": {
@@ -1885,7 +1885,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "288.00",
+      "price": "298.00",
       "currency": "CNY"
     },
     "b30fa3e2106bf317647029e6a645dae91fbfe89556c7639ee9b978c2c2dc4e8c": {
@@ -1917,7 +1917,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "388.00",
+      "price": "398.00",
       "currency": "CNY"
     },
     "589c5603750df4e061a979dccaf4876804b6d41068508319c3f65f6ad08ce363": {
@@ -2416,7 +2416,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "55.00",
+      "price": "58.00",
       "currency": "CNY"
     },
     "0019299956ca99ed5a2a3a0b52d58279090517e0a5374779afa242a2427e9564": {
@@ -2441,7 +2441,7 @@
       "note": "",
       "device": "none",
       "kind": "link",
-      "price": "68.00",
+      "price": "78.00",
       "currency": "CNY"
     },
     "1f3295adf68850a087e4fb5abeb95472c023be3fba451f7334537e733bc47f1a": {
@@ -5095,7 +5095,42 @@
       "title": "[降价] WPS 超级会员 4 年卡｜¥398.00 → ¥388.00/4年",
       "link": "https://deals.iplaysoft.com/vip/wps",
       "summary": "同一方案上次成功观测报价 ¥398.00/4年，本次 ¥388.00/4年。WPS；WPS 超级会员 4 年卡；¥388.00/4年；京东旗舰店；WPS旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2027-01-01T08:00:26.280910+00:00",
+      "title": "[降价] 得到电子书会员 VIP 年卡｜¥167.20 → ¥152.10/年",
+      "link": "https://deals.iplaysoft.com/vip/dedao",
+      "summary": "同一方案上次成功观测报价 ¥167.20/年，本次 ¥152.10/年。得到电子书；得到电子书会员 VIP 年卡；¥152.10/年；京东旗舰店；得到旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2027-01-01T08:00:26.280910+00:00",
+      "title": "[降价] 美图秀秀粉钻 VIP 会员年卡｜¥125.00 → ¥118.00/年",
+      "link": "https://deals.iplaysoft.com/vip/meitu",
+      "summary": "同一方案上次成功观测报价 ¥125.00/年，本次 ¥118.00/年。美图秀秀；美图秀秀粉钻 VIP 会员年卡；¥118.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证"
+    },
+    {
+      "kind": "drop",
+      "at": "2027-01-01T08:00:26.280910+00:00",
+      "title": "[降价] 美图秀秀粉钻 SVIP 超级会员年卡｜¥208.00 → ¥188.00/年",
+      "link": "https://deals.iplaysoft.com/vip/meitu",
+      "summary": "同一方案上次成功观测报价 ¥208.00/年，本次 ¥188.00/年。美图秀秀；美图秀秀粉钻 SVIP 超级会员年卡；¥188.00/年；京东旗舰店；美图（meitu）官方旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员"
+    },
+    {
+      "kind": "drop",
+      "at": "2027-01-01T08:00:26.280910+00:00",
+      "title": "[降价] 剪映 VIP 会员年卡 (支持移动端)｜¥105.00 → ¥95.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥105.00/年，本次 ¥95.00/年。剪映；剪映 VIP 会员年卡 (支持移动端)；¥95.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：VIP 会员"
+    },
+    {
+      "kind": "drop",
+      "at": "2027-01-01T08:00:26.280910+00:00",
+      "title": "[降价] 剪映 SVIP 会员年卡 (支持电脑/移动端)｜¥240.00 → ¥220.00/年",
+      "link": "https://deals.iplaysoft.com/vip/jianying",
+      "summary": "同一方案上次成功观测报价 ¥240.00/年，本次 ¥220.00/年。剪映；剪映 SVIP 会员年卡 (支持电脑/移动端)；¥220.00/年；京东旗舰店；剪映旗舰店；店铺类型由编辑标记，不代表本站认证；会员等级：SVIP 超级会员；支持电脑端"
     }
   ],
-  "feed_sha256": "e969f288ef84aa6d8b16d471cbc5dd3158fe0ac928bf6cb79961b52ea531467c"
+  "feed_sha256": "5d01fbd042a549cf847e4dbd18b182cefb646ae28b60e30647f86c34a18b3db7"
 }
